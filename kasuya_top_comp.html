@@ -1,0 +1,1086 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>名古屋でインプラントの専門治療なら「かすや歯科医院」｜4,000症例以上の治療実績</title>
+<meta name="description" content="【カンプ】名古屋市瑞穂区のかすや歯科医院。元市民病院歯科口腔外科部長・医学博士の院長が全症例を執刀。インプラント無料相談を毎日受付、レントゲン・CT撮影も無料。1歯35万円（税込38万5,000円）、10年保証。妙音通駅から徒歩7分、駐車場あり。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   かすや歯科医院 TOPリニューアル カンプ
+   トンマナ：現サイト（ブルー×ホワイト、CTAオレンジ、明朝見出し）
+   レイアウト参考：smile-dc.com（大型欧文・01/02/03・余白）
+                   akaogi-dental.com/implant（濃色帯の見出し・お悩みチェック・CTA帯）
+   ========================================================= */
+:root{
+  --navy:#0b2f4c;      /* 濃色帯（akaogiのボルドーを現サイトの紺に置換） */
+  --navy2:#123f63;
+  --blue:#0969aa;      /* 現サイトのメインブルー */
+  --sky:#4c9ad6;       /* 現サイトのサブブルー */
+  --pale:#e1ecf7;      /* 現サイトの淡青 */
+  --pale2:#f3f8fc;
+  --orange:#ff6200;    /* 現サイトのCTA色 */
+  --orange2:#ff8a3d;
+  --text:#2b3640;
+  --muted:#6b7884;
+  --line:#d5e2ee;
+  --white:#fff;
+  --serif:"Shippori Mincho","Yu Mincho","Hiragino Mincho ProN",serif;
+  --en:"Cormorant Garamond","Times New Roman",serif;
+  --sans:"Noto Sans JP","Yu Gothic Medium","Hiragino Kaku Gothic ProN",sans-serif;
+  --img:"https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/";
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:var(--sans);color:var(--text);background:#fff;font-size:16px;line-height:1.9;letter-spacing:.04em;-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;font-weight:600}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.inner{width:min(1160px,100% - 48px);margin-inline:auto}
+.pc{display:block}.sp{display:none}
+@media (max-width:767px){.pc{display:none}.sp{display:block}.inner{width:calc(100% - 32px)}}
+
+/* ---------- 共通：セクション見出し（大型欧文＋明朝） ---------- */
+.sec{padding:120px 0}
+.sec-ttl{text-align:center;margin-bottom:64px}
+.sec-ttl .en{display:block;font-family:var(--en);font-weight:500;font-size:clamp(48px,7vw,96px);line-height:1;letter-spacing:.12em;
+  background:linear-gradient(90deg,var(--blue),var(--sky) 60%,#9cc7ea);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sec-ttl h2{font-family:var(--serif);font-size:clamp(22px,2.6vw,32px);letter-spacing:.12em;margin-top:18px;line-height:1.6}
+.sec-ttl .lead{margin-top:20px;color:var(--muted);font-size:15px}
+.sec-ttl.left{text-align:left}
+/* 濃色帯タイプの見出し（akaogi型） */
+.band-ttl{background:var(--navy);color:#fff;text-align:center;padding:72px 0 64px;position:relative;overflow:hidden}
+.band-ttl::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(120deg,rgba(255,255,255,.035) 0 2px,transparent 2px 46px),
+  radial-gradient(ellipse at 50% 120%,rgba(76,154,214,.35),transparent 60%)}
+.band-ttl .en{position:relative;display:block;font-family:var(--en);font-size:clamp(52px,8vw,104px);line-height:1;letter-spacing:.14em;color:#fff}
+.band-ttl .en b{font-weight:500;color:#8cc3ee}
+.band-ttl h2{position:relative;font-family:var(--serif);font-size:clamp(20px,2.4vw,28px);letter-spacing:.14em;margin-top:22px}
+.band-ttl::after{content:"";position:absolute;left:50%;bottom:0;width:1px;height:36px;background:rgba(255,255,255,.6)}
+
+/* ---------- ボタン ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;font-weight:700;border-radius:999px;transition:.25s;letter-spacing:.08em}
+.btn-cta{background:linear-gradient(90deg,var(--orange),var(--orange2));color:#fff;padding:20px 40px;font-size:18px;box-shadow:0 10px 24px -10px rgba(255,98,0,.7)}
+.btn-cta:hover{transform:translateY(-2px);box-shadow:0 14px 28px -10px rgba(255,98,0,.8)}
+.btn-cta small{display:block;font-size:12px;font-weight:500;opacity:.95;letter-spacing:.04em}
+.mv-cta .btn-cta{flex-direction:column;gap:2px;line-height:1.4}
+.btn-line{border:1px solid var(--blue);color:var(--blue);padding:12px 32px;font-size:14px;background:#fff}
+.btn-line:hover{background:var(--blue);color:#fff}
+.more{display:inline-flex;align-items:center;gap:10px;color:var(--blue);font-weight:700;font-size:14px;border-bottom:1px solid currentColor;padding-bottom:4px}
+.more::after{content:"→";transition:.2s}.more:hover::after{transform:translateX(4px)}
+.ico-tel{width:1em;height:1em;flex:none}
+
+/* ---------- 構成No.ラベル（確認用。本番では削除） ---------- */
+.note{display:none;position:absolute;z-index:50;top:12px;left:12px;background:#e6007e;color:#fff;font:700 12px/1.4 var(--sans);padding:4px 10px;border-radius:3px;letter-spacing:0}
+body.show-note .note{display:block}
+.note-wrap{position:relative}
+.hd .note{top:auto;left:50%;bottom:-30px}
+.note-toggle{position:fixed;left:16px;bottom:16px;z-index:200;background:#e6007e;color:#fff;border:0;border-radius:999px;padding:10px 16px;font:700 12px var(--sans);cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.2)}
+.tbc{background:#fff3c4;color:#8a5a00;padding:0 .4em;border-radius:3px;font-size:.92em;white-space:nowrap}
+
+/* =========================================================
+   1. ヘッダー／固定CTA
+   ========================================================= */
+.hd{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);transition:.3s}
+.hd-in{display:flex;align-items:center;gap:28px;height:96px;width:min(1320px,100% - 48px);margin-inline:auto;transition:.3s}
+.hd-logo img{height:48px;width:auto;transition:.3s}
+.gnav{display:flex;gap:28px;margin-left:auto;font-size:14px;font-weight:700}
+.gnav a{position:relative;padding:6px 0}
+.gnav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--blue);transition:.25s}
+.gnav a:hover::after{width:100%}
+.hd-tel{display:flex;flex-direction:column;align-items:flex-end;line-height:1.2}
+.hd-tel a{display:flex;align-items:center;gap:6px;font-family:var(--en);font-size:30px;font-weight:600;color:var(--blue);letter-spacing:.04em}
+.hd-tel span{font-size:11px;color:var(--muted)}
+.hd .btn-cta{padding:14px 24px;font-size:14px;box-shadow:none}
+.hd-bar{display:none;background:var(--blue);color:#fff;font-size:13px;text-align:center;padding:4px;letter-spacing:.1em}
+/* スクロール後：高さ60pxの追従バーに切替 */
+.hd.is-scrolled .hd-in{height:60px}
+.hd.is-scrolled .hd-logo img{height:34px}
+.hd.is-scrolled .hd-tel a{font-size:24px}
+.hd.is-scrolled .hd-tel span{display:none}
+.hd.is-scrolled .hd-bar{display:block}
+.hamburger{display:none}
+@media (max-width:1180px){.gnav{gap:18px;font-size:13px}.hd-tel a{font-size:24px}}
+@media (max-width:1023px){
+  .gnav,.hd-tel,.hd .btn-cta{display:none}
+  .hd-in{height:64px}.hd-logo img{height:36px}
+  .hamburger{display:grid;place-items:center;margin-left:auto;width:48px;height:48px;background:var(--blue);border:0;border-radius:6px;color:#fff;font-size:10px;gap:2px;padding:8px}
+  .hamburger i{display:block;width:22px;height:2px;background:#fff;margin:2px 0}
+  .hd.is-scrolled .hd-in{height:56px}
+}
+/* SP下部固定ボタン */
+.sp-fix{display:none}
+@media (max-width:1023px){
+  .sp-fix{display:grid;grid-template-columns:1fr 1.4fr;position:fixed;left:0;right:0;bottom:0;z-index:150;box-shadow:0 -6px 18px rgba(0,0,0,.12)}
+  .sp-fix a{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 4px;font-weight:700;font-size:15px;line-height:1.3;color:#fff}
+  .sp-fix a small{font-size:10px;font-weight:500}
+  .sp-fix .a1{background:var(--blue)}
+  .sp-fix .a2{background:linear-gradient(90deg,var(--orange),var(--orange2))}
+  body{padding-bottom:64px}
+  .note-toggle{bottom:76px}
+}
+
+/* =========================================================
+   2. メインビジュアル
+   ========================================================= */
+.mv{position:relative;overflow:hidden;background:linear-gradient(180deg,#fff 0%,var(--pale2) 100%)}
+.mv-wm{position:absolute;left:-1%;bottom:-3%;font-family:var(--en);font-size:clamp(90px,15vw,220px);letter-spacing:.12em;color:rgba(9,105,170,.06);line-height:1;pointer-events:none;white-space:nowrap}
+.mv-in{display:grid;grid-template-columns:1.02fr 1fr;align-items:center;gap:48px;min-height:620px;width:min(1320px,100% - 48px);margin-inline:auto;padding:56px 0}
+.mv-txt{position:relative;z-index:2}
+.mv-area{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--blue);letter-spacing:.2em}
+.mv-area::before{content:"";width:32px;height:1px;background:currentColor}
+.mv h1{font-family:var(--serif);font-size:clamp(26px,2.9vw,40px);line-height:1.55;letter-spacing:.06em;margin-top:18px;color:var(--navy)}
+.mv h1 .s{display:block;font-size:.62em;color:var(--blue);letter-spacing:.1em}
+.mv h1 .r{display:block;font-size:.66em;letter-spacing:.06em;color:var(--navy2)}
+.mv-sub{margin-top:20px;font-family:var(--serif);font-size:clamp(16px,1.5vw,20px);font-weight:600;color:var(--text);padding-left:16px;border-left:3px solid var(--orange)}
+.mv-nums{display:flex;gap:18px;margin-top:34px}
+.mv-num{position:relative;width:150px;height:150px;border-radius:50%;display:grid;place-items:center;text-align:center;background:#fff;box-shadow:0 10px 30px -14px rgba(9,105,170,.45)}
+.mv-num::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1px solid var(--sky);opacity:.6}
+.mv-num .t{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.06em;line-height:1.3}
+.mv-num .n{font-family:var(--en);font-size:54px;font-weight:600;color:var(--blue);line-height:1;letter-spacing:0;margin:2px 0}
+.mv-num .n.sm{font-size:42px}
+.mv-num .u{font-family:var(--serif);font-size:14px;font-weight:700;color:var(--navy);line-height:1.2}
+.mv-num .u small{display:block;font-size:10px;color:var(--muted);font-family:var(--sans)}
+.mv-title{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.mv-title li{font-size:13px;font-weight:700;background:var(--navy);color:#fff;padding:4px 14px;letter-spacing:.08em}
+.mv-cta{display:flex;align-items:center;gap:28px;margin-top:30px;flex-wrap:wrap}
+.mv-cta .tel{display:flex;flex-direction:column;line-height:1.2}
+.mv-cta .tel a{display:flex;align-items:center;gap:8px;font-family:var(--en);font-weight:600;font-size:38px;color:var(--navy)}
+.mv-cta .tel span{font-size:12px;color:var(--muted)}
+.mv-img{position:relative;height:540px}
+.mv-img .ph{position:absolute;inset:0 0 0 0;border-radius:0 0 0 160px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(11,47,76,.45)}
+.mv-img .ph img{width:100%;height:100%;object-fit:cover}
+.mv-img .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(11,47,76,.35))}
+.mv-img .deco{position:absolute;right:-24px;top:-24px;width:180px;height:180px;border:1px solid var(--sky);border-radius:0 0 0 80px;z-index:-1}
+/* ひし形バッジ（akaogi型） */
+.diamond{position:absolute;left:-58px;bottom:44px;width:150px;height:150px;transform:rotate(45deg);background:linear-gradient(135deg,var(--orange),var(--orange2));display:grid;place-items:center;box-shadow:0 14px 30px -12px rgba(255,98,0,.7);outline:1px solid rgba(255,255,255,.7);outline-offset:-8px}
+.diamond p{transform:rotate(-45deg);color:#fff;text-align:center;font-family:var(--serif);font-weight:700;font-size:20px;line-height:1.35}
+.diamond small{display:block;font-size:11px;font-family:var(--sans);font-weight:500}
+@media (max-width:1023px){
+  .mv-in{grid-template-columns:1fr;gap:28px;padding:28px 0 48px;min-height:0}
+  .mv-img{order:-1;height:300px}
+  .mv-img .ph{border-radius:0 0 0 80px}
+  .diamond{left:auto;right:18px;bottom:-40px;width:104px;height:104px}
+  .diamond p{font-size:14px}
+  .mv-img .deco{display:none}
+}
+@media (max-width:767px){
+  .mv-in{width:calc(100% - 32px)}
+  .mv-nums{gap:8px;justify-content:space-between}
+  .mv-num{width:31vw;height:31vw;max-width:120px;max-height:120px}
+  .mv-num .n{font-size:38px}.mv-num .n.sm{font-size:30px}
+  .mv-num .t{font-size:10px}.mv-num .u{font-size:11px}
+  .mv-cta{gap:14px}
+  .mv-sub{font-size:15px;padding-left:12px}
+  .hd.is-scrolled .hd-bar{font-size:11px;letter-spacing:.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .consult h2{font-size:19px}
+  .cta h2{font-size:19px;letter-spacing:.06em}
+  .mv-cta .btn-cta{width:100%;padding:16px 20px;font-size:16px}
+  .mv-cta .tel{width:100%;align-items:center}
+}
+
+/* =========================================================
+   3. 無料相談の帯（MV直下）
+   ========================================================= */
+.consult{background:var(--pale);position:relative}
+.consult-in{display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px 40px;padding:40px 0 24px}
+.consult-pts{grid-column:1/-1;grid-row:2}
+.consult h2{font-family:var(--serif);font-size:24px;line-height:1.5;color:var(--navy);letter-spacing:.08em}
+.consult h2 small{display:block;font-size:13px;color:var(--blue);font-family:var(--sans);font-weight:700;letter-spacing:.14em;margin-bottom:6px}
+.consult-pts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.consult-pts li{background:#fff;border-radius:8px;padding:16px 16px 16px 50px;position:relative;font-size:14px;font-weight:700;line-height:1.55}
+.consult-pts li::before{content:"";position:absolute;left:16px;top:18px;width:22px;height:22px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/14px no-repeat}
+.consult-pts li small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.consult-tel{text-align:center;line-height:1.2}
+.consult-tel .lb{font-size:12px;font-weight:700;color:var(--blue)}
+.consult-tel a{display:flex;align-items:center;gap:6px;font-family:var(--en);font-weight:600;font-size:40px;color:var(--navy)}
+.consult-tbl{padding:0 0 36px}
+@media (max-width:1023px){.consult-in{grid-template-columns:1fr;gap:18px;text-align:center}.consult-pts{grid-template-columns:1fr;text-align:left;grid-row:auto}.consult-tel a{justify-content:center}}
+
+/* 受付時間表（共通） */
+.tbl{width:100%;border-collapse:collapse;font-size:13px;text-align:center;background:#fff}
+.tbl th,.tbl td{border:1px solid var(--line);padding:8px 4px}
+.tbl thead th{background:var(--navy);color:#fff;font-weight:500}
+.tbl tbody th{background:var(--pale2);font-weight:700;white-space:nowrap;padding-inline:10px}
+.tbl .o{color:var(--blue);font-weight:700}
+.tbl .x{color:#b6c2cc}
+.tbl-cap{font-size:12px;color:var(--muted);margin-top:8px}
+.consult-tbl-wrap{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;background:#fff;border-radius:8px;padding:16px 24px}
+.consult-tbl-wrap h3{font-size:14px;color:var(--navy);white-space:nowrap}
+@media (max-width:767px){.consult-tbl-wrap{grid-template-columns:1fr;padding:14px}.tbl{font-size:12px}}
+
+/* =========================================================
+   4. 選ばれる理由
+   ========================================================= */
+.reason{background:#fff}
+.reason-list{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:-1px}
+.r-card{position:relative;background:#fff;border:1px solid var(--line);padding:0 0 32px;transition:.3s;display:flex;flex-direction:column}
+.r-card:hover{box-shadow:0 24px 50px -28px rgba(11,47,76,.45);transform:translateY(-4px)}
+.r-card .ph{height:220px;overflow:hidden;position:relative}
+.r-card .ph img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.r-card:hover .ph img{transform:scale(1.04)}
+.r-card .no{position:absolute;right:24px;top:228px;font-family:var(--en);font-size:76px;line-height:1;font-weight:500;background:linear-gradient(180deg,var(--blue),var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent}
+.r-card .ic{width:64px;height:64px;border-radius:50%;background:var(--pale);display:grid;place-items:center;margin:-32px 0 0 28px;position:relative;border:4px solid #fff}
+.r-card .ic svg{width:30px;height:30px;stroke:var(--blue)}
+.r-card h3{font-family:var(--serif);font-size:21px;line-height:1.6;color:var(--navy);padding:16px 28px 0;letter-spacing:.06em}
+.r-card p{padding:14px 28px 0;font-size:14.5px;color:var(--text);flex:1}
+.r-card .hl{color:var(--blue);font-weight:700}
+.r-card .more{margin:22px 28px 0;align-self:flex-start}
+.reason-band{margin-top:56px;background:var(--pale2);border-left:4px solid var(--blue);padding:28px 36px;font-family:var(--serif);font-size:clamp(17px,1.8vw,21px);font-weight:600;line-height:1.8;color:var(--navy);text-align:center}
+.reason-band em{font-style:normal;color:var(--blue);background:linear-gradient(transparent 65%,rgba(255,98,0,.18) 65%)}
+@media (max-width:1023px){.reason-list{grid-template-columns:1fr;gap:24px}}
+
+/* =========================================================
+   5. お悩みから選ぶ
+   ========================================================= */
+.trouble{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.trouble::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(120deg,rgba(255,255,255,.03) 0 2px,transparent 2px 46px)}
+.trouble .vt{position:absolute;right:24px;top:80px;writing-mode:vertical-rl;font-family:var(--en);font-size:96px;letter-spacing:.1em;color:rgba(255,255,255,.08);line-height:1}
+.trouble .sec-ttl .en{background:linear-gradient(90deg,#fff,#9cc7ea);-webkit-background-clip:text;background-clip:text}
+.trouble .sec-ttl h2{color:#fff}
+.trouble .sec-ttl .lead{color:rgba(255,255,255,.75)}
+.t-list{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.t-card{background:#fff;color:var(--text);display:flex;flex-direction:column;transition:.3s}
+.t-card:hover{transform:translateY(-4px)}
+.t-card .ph{position:relative;height:170px;overflow:hidden}
+.t-card .ph img{width:100%;height:100%;object-fit:cover}
+.t-card .chk{position:absolute;left:0;bottom:0;background:var(--blue);color:#fff;font-family:var(--en);font-size:18px;padding:2px 14px;letter-spacing:.1em}
+.t-card h3{font-family:var(--serif);font-size:18px;line-height:1.55;color:var(--navy);padding:18px 20px 0;min-height:4.4em}
+.t-card p{font-size:13.5px;line-height:1.8;padding:8px 20px 0;flex:1;color:#46525d}
+.t-card .go{display:flex;justify-content:space-between;align-items:center;margin:18px 20px 20px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;font-weight:700;color:var(--blue)}
+.t-card .go i{width:30px;height:30px;border-radius:50%;background:var(--orange);display:grid;place-items:center;color:#fff;font-style:normal;transition:.2s}
+.t-card:hover .go i{transform:translateX(4px)}
+.trouble-msg{position:relative;text-align:center;margin-top:56px;font-family:var(--serif);font-size:clamp(18px,2vw,24px);letter-spacing:.1em}
+.trouble-msg::before,.trouble-msg::after{content:"";display:inline-block;width:40px;height:1px;background:rgba(255,255,255,.5);vertical-align:middle;margin:0 18px}
+@media (max-width:1023px){.t-list{grid-template-columns:1fr 1fr}.trouble .vt{display:none}}
+@media (max-width:767px){.t-list{gap:12px}.t-card .ph{height:110px}.t-card h3{font-size:15px;padding:12px 12px 0;min-height:0}.t-card p{font-size:12px;padding:6px 12px 0}.t-card .go{margin:12px;padding-top:10px;font-size:12px}.t-card .go i{width:24px;height:24px}.trouble-msg::before,.trouble-msg::after{width:16px;margin:0 8px}}
+
+/* =========================================================
+   6. 費用と10年保証
+   ========================================================= */
+.price{background:var(--pale2)}
+.price-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:stretch}
+.p-main{background:#fff;padding:48px;position:relative;box-shadow:0 20px 50px -34px rgba(11,47,76,.4)}
+.p-main .lb{display:inline-block;background:var(--navy);color:#fff;font-size:13px;font-weight:700;padding:4px 16px;letter-spacing:.1em}
+.p-main h3{font-family:var(--serif);font-size:20px;color:var(--navy);margin-top:16px}
+.p-amount{display:flex;align-items:flex-end;gap:16px;margin:12px 0 4px;flex-wrap:wrap}
+.p-amount .big{font-family:var(--serif);font-weight:700;color:var(--orange);line-height:1}
+.p-amount .big b{font-family:var(--en);font-size:120px;font-weight:600;letter-spacing:-.02em}
+.p-amount .big span{font-size:36px}
+.p-amount .tax{font-size:18px;font-weight:700;color:var(--navy);padding-bottom:16px}
+.p-note{font-size:12px;color:var(--muted)}
+.p-inc{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:28px}
+.p-inc li{border:1px solid var(--line);background:var(--pale2);text-align:center;padding:16px 6px;font-size:13px;font-weight:700;line-height:1.5;position:relative}
+.p-inc li svg{width:30px;height:30px;stroke:var(--blue);margin:0 auto 6px;display:block}
+.p-inc li::after{content:"含む";position:absolute;right:-1px;top:-1px;background:var(--blue);color:#fff;font-size:10px;padding:1px 6px}
+.p-policy{margin-top:24px;padding:18px 20px;background:#fff8f2;border:1px solid #ffd9bf;font-size:14px;line-height:1.8}
+.p-policy b{color:var(--orange)}
+.p-side{display:flex;flex-direction:column;gap:24px}
+.warranty{background:var(--navy);color:#fff;padding:40px;position:relative;overflow:hidden;flex:1}
+.warranty::before{content:"10";position:absolute;right:-10px;bottom:-60px;font-family:var(--en);font-size:260px;line-height:1;color:rgba(255,255,255,.06)}
+.warranty .en{font-family:var(--en);font-size:18px;letter-spacing:.2em;color:#8cc3ee}
+.warranty h3{font-family:var(--serif);font-size:26px;margin-top:6px}
+.warranty h3 b{font-family:var(--en);font-size:56px;color:#fff;font-weight:600;margin-right:4px}
+.warranty p{font-size:14.5px;margin-top:14px;color:rgba(255,255,255,.9);position:relative}
+.pay{background:#fff;padding:28px 32px;box-shadow:0 20px 50px -34px rgba(11,47,76,.4)}
+.pay h3{font-size:15px;color:var(--navy);margin-bottom:14px}
+.pay ul{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.pay li{border:1px solid var(--line);border-radius:6px;padding:12px 4px;text-align:center;font-size:12px;font-weight:700}
+.pay li svg{width:26px;height:26px;stroke:var(--blue);margin:0 auto 4px;display:block}
+.price-foot{text-align:center;margin-top:44px}
+.jihi{margin-top:40px;background:#fff;border:1px solid var(--line);padding:22px 28px;font-size:12.5px;line-height:1.85;color:#46525d}
+.jihi h4{font-size:13px;color:var(--navy);margin-bottom:6px}
+@media (max-width:1023px){.price-grid{grid-template-columns:1fr}.p-main{padding:32px 20px}.p-amount .big b{font-size:88px}.p-inc{grid-template-columns:repeat(2,1fr)}.warranty{padding:32px 24px}.pay ul{grid-template-columns:repeat(2,1fr)}}
+
+/* =========================================================
+   7. 治療の流れ
+   ========================================================= */
+.flow-list{display:grid;grid-template-columns:repeat(6,1fr);gap:0;list-style:none}
+.f-step{position:relative;text-align:center;padding:0 12px}
+.f-step:not(:last-child)::after{content:"";position:absolute;top:46px;right:-8px;width:16px;height:16px;border-top:2px solid var(--sky);border-right:2px solid var(--sky);transform:rotate(45deg)}
+.f-step .circle{width:96px;height:96px;margin:0 auto;border-radius:50%;background:var(--pale);display:grid;place-items:center;position:relative}
+.f-step .circle svg{width:40px;height:40px;stroke:var(--blue)}
+.f-step .num{position:absolute;left:-6px;top:-6px;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font-family:var(--en);font-size:18px;display:grid;place-items:center;font-weight:600}
+.f-step h3{font-family:var(--serif);font-size:17px;color:var(--navy);margin-top:18px;line-height:1.5;min-height:3em;display:flex;align-items:center;justify-content:center}
+.f-step p{font-size:13px;line-height:1.75;margin-top:6px;text-align:left}
+.f-step .term{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;color:var(--blue);border:1px solid var(--sky);border-radius:999px;padding:2px 12px}
+.f-step:first-child .circle{background:var(--orange)}
+.f-step:first-child .circle svg{stroke:#fff}
+.f-step:first-child .term{color:var(--orange);border-color:var(--orange)}
+@media (max-width:1023px){
+  .flow-list{grid-template-columns:1fr;gap:0}
+  .f-step{display:grid;grid-template-columns:80px 1fr;gap:4px 18px;text-align:left;padding:0 0 32px}
+  .f-step .circle{width:72px;height:72px;grid-row:span 3}
+  .f-step .circle svg{width:30px;height:30px}
+  .f-step .num{width:28px;height:28px;font-size:14px}
+  .f-step h3{margin-top:4px;min-height:0;justify-content:flex-start}
+  .f-step p{margin-top:0}
+  .f-step .term{justify-self:start;margin-top:4px}
+  .f-step:not(:last-child)::after{top:84px;left:35px;right:auto;width:2px;height:calc(100% - 84px);border:0;background:var(--line);transform:none}
+}
+
+/* =========================================================
+   8. 院長紹介と実績（smile型：写真＋白帯見出し）
+   ========================================================= */
+.doctor{background:linear-gradient(90deg,var(--pale2) 0 42%,#fff 42%)}
+.doc-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+.doc-ph{position:relative}
+.doc-ph img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:30% center}
+.doc-ph .name{position:absolute;right:-28px;bottom:32px;background:#fff;padding:20px 28px;box-shadow:0 20px 40px -24px rgba(11,47,76,.5)}
+.doc-ph .name small{display:block;font-size:12px;color:var(--muted)}
+.doc-ph .name b{font-family:var(--serif);font-size:26px;letter-spacing:.2em;color:var(--navy)}
+.doc-ph .name i{font-style:normal;font-family:var(--en);font-size:14px;color:var(--sky);letter-spacing:.14em;display:block}
+.doc-txt .sec-ttl{margin-bottom:28px}
+.doc-txt .catch{display:inline;font-family:var(--serif);font-size:clamp(20px,2.1vw,26px);line-height:2.1;background:#fff;box-shadow:0 0 0 1px var(--line);padding:6px 14px;-webkit-box-decoration-break:clone;box-decoration-break:clone;color:var(--navy)}
+.career{margin-top:32px;border-top:1px solid var(--line)}
+.career li{display:grid;grid-template-columns:24px 1fr;gap:10px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.career li::before{content:"";width:8px;height:8px;background:var(--blue);transform:rotate(45deg);margin-top:11px;margin-left:6px}
+.doc-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+.doc-nums div{text-align:center;border:1px solid var(--line);padding:16px 8px;background:#fff}
+.doc-nums small{font-size:12px;color:var(--muted);display:block}
+.doc-nums b{font-family:var(--en);font-size:44px;font-weight:600;color:var(--blue);line-height:1.1}
+.doc-nums span{font-size:13px;font-weight:700;color:var(--navy)}
+details.safety{margin-top:24px;border:1px solid var(--line);background:#fff}
+details.safety summary{cursor:pointer;list-style:none;padding:16px 52px 16px 20px;font-weight:700;color:var(--navy);position:relative;font-size:15px}
+details.safety summary::-webkit-details-marker{display:none}
+details.safety summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:24px;color:var(--blue);font-weight:400}
+details.safety[open] summary::after{content:"−"}
+details.safety .body{padding:0 20px 20px;font-size:14px;display:grid;grid-template-columns:160px 1fr;gap:18px}
+details.safety .body img{width:100%;aspect-ratio:1;object-fit:cover}
+.doc-txt .btns{margin-top:28px}
+@media (max-width:1023px){.doctor{background:#fff}.doc-grid{grid-template-columns:1fr;gap:40px}.doc-ph .name{right:12px;bottom:-24px;padding:14px 20px}.doc-ph .name b{font-size:21px}details.safety .body{grid-template-columns:1fr}.doc-nums b{font-size:32px}}
+
+/* =========================================================
+   9. 治療の特徴（PCタブ／SPアコーディオン）
+   ========================================================= */
+.feature{background:var(--pale2)}
+.tabs{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:2px solid var(--navy)}
+.tab{appearance:none;border:0;background:#fff;font:700 15px/1.5 var(--serif);color:var(--navy);padding:22px 10px 18px;cursor:pointer;position:relative;border-right:1px solid var(--line);transition:.2s}
+.tab:last-child{border-right:0}
+.tab .n{display:block;font-family:var(--en);font-size:22px;color:var(--sky);font-weight:500;line-height:1}
+.tab[aria-selected="true"]{background:var(--navy);color:#fff}
+.tab[aria-selected="true"] .n{color:#8cc3ee}
+.panels{background:#fff}
+.panel{display:none;grid-template-columns:420px 1fr;gap:48px;padding:48px}
+.panel.is-active{display:grid}
+.panel img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.panel h3{font-family:var(--serif);font-size:24px;color:var(--navy);line-height:1.5}
+.panel h3 small{display:block;font-size:14px;color:var(--blue);font-family:var(--sans);letter-spacing:.1em;margin-bottom:6px}
+.panel p{font-size:15px;margin-top:16px}
+.panel .more{margin-top:24px}
+.panel .price-mini{margin-top:14px;font-size:14px;background:var(--pale2);padding:12px 16px;border-left:3px solid var(--orange)}
+.acc-head{display:none}
+@media (max-width:1023px){
+  .tabs{display:none}
+  .panels{background:transparent;display:grid;gap:10px}
+  .acc-head{display:flex;align-items:center;gap:14px;width:100%;appearance:none;border:0;background:#fff;text-align:left;padding:18px 48px 18px 18px;font:700 16px/1.5 var(--serif);color:var(--navy);position:relative;cursor:pointer}
+  .acc-head .n{font-family:var(--en);font-size:24px;color:var(--sky);font-weight:500}
+  .acc-head::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--blue);font-weight:400;font-family:var(--sans)}
+  .acc-item.is-open .acc-head{background:var(--navy);color:#fff}
+  .acc-item.is-open .acc-head::after{content:"−";color:#fff}
+  .panel{display:none;grid-template-columns:1fr;gap:18px;padding:20px 18px 28px;background:#fff}
+  .acc-item.is-open .panel{display:grid}
+  .panel h3{font-size:19px}
+  .panel p{font-size:14px}
+}
+
+/* =========================================================
+   10. 症例
+   ========================================================= */
+.case-list{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.c-card{border:1px solid var(--line);background:#fff;display:flex;flex-direction:column;transition:.3s}
+.c-card:hover{box-shadow:0 24px 50px -30px rgba(11,47,76,.45)}
+.c-card .ph{position:relative;aspect-ratio:16/10;background:#0e1820;overflow:hidden}
+.c-card .ph img{width:100%;height:100%;object-fit:cover;opacity:.9}
+.c-card .ph .tag{position:absolute;left:0;top:0;background:var(--blue);color:#fff;font-size:12px;font-weight:700;padding:4px 12px}
+.c-card .ph .rep{position:absolute;right:8px;bottom:8px;background:rgba(255,243,196,.95);color:#8a5a00;font-size:11px;padding:2px 8px}
+.c-card .bd{padding:22px 24px 26px;flex:1;display:flex;flex-direction:column}
+.c-card time{font-family:var(--en);color:var(--sky);font-size:15px;letter-spacing:.08em}
+.c-card h3{font-family:var(--serif);font-size:18px;color:var(--navy);line-height:1.5;margin-top:4px}
+.c-card p{font-size:13.5px;margin-top:10px;color:#46525d;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:1}
+.c-card .chips{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap}
+.c-card .chips span{font-size:11px;border:1px solid var(--line);padding:1px 8px;color:var(--muted)}
+.c-card.all{background:var(--navy);color:#fff;justify-content:center;align-items:center;text-align:center;padding:40px 24px;position:relative;overflow:hidden}
+.c-card.all::before{content:"CASE";position:absolute;bottom:-20px;right:-10px;font-family:var(--en);font-size:140px;line-height:1;color:rgba(255,255,255,.06)}
+.c-card.all .en{font-family:var(--en);font-size:20px;letter-spacing:.2em;color:#8cc3ee}
+.c-card.all b{display:block;font-family:var(--en);font-size:72px;line-height:1.1;font-weight:600}
+.c-card.all b small{font-family:var(--serif);font-size:20px;margin-left:4px}
+.c-card.all p{color:rgba(255,255,255,.85);-webkit-line-clamp:unset;flex:0;margin-bottom:24px}
+.c-card.all .btn-line{background:transparent;border-color:#fff;color:#fff}
+.c-card.all .btn-line:hover{background:#fff;color:var(--navy)}
+.case-note{font-size:12px;color:var(--muted);margin-top:18px;text-align:right}
+@media (max-width:1023px){.case-list{grid-template-columns:1fr}}
+
+/* =========================================================
+   11. 下部の大CTA（akaogi COUNSELING型）
+   ========================================================= */
+.cta{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:88px 0}
+.cta::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(120deg,rgba(255,255,255,.035) 0 2px,transparent 2px 46px),
+  radial-gradient(ellipse at 15% 0%,rgba(76,154,214,.4),transparent 55%)}
+.cta-in{position:relative;display:grid;grid-template-columns:1fr auto;gap:56px;align-items:center}
+.cta .en{font-family:var(--en);font-size:clamp(44px,6vw,80px);letter-spacing:.14em;line-height:1;color:#8cc3ee}
+.cta h2{font-family:var(--serif);font-size:clamp(22px,2.6vw,34px);letter-spacing:.1em;margin-top:14px}
+.cta-pts{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.cta-pts li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);padding:6px 16px;font-size:14px;font-weight:700}
+.cta-pts li::before{content:"✓";color:var(--orange2);margin-right:6px}
+.cta-tel{display:flex;align-items:center;justify-content:center;gap:16px;background:linear-gradient(90deg,var(--orange),var(--orange2));padding:26px 44px;border-radius:4px;box-shadow:0 16px 40px -14px rgba(255,98,0,.7);transition:.25s}
+.cta-tel:hover{transform:translateY(-2px)}
+.cta-tel .ico{width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center}
+.cta-tel .ico svg{width:28px;height:28px}
+.cta-tel small{display:block;font-size:13px;font-weight:700;letter-spacing:.1em}
+.cta-tel b{font-family:var(--en);font-size:44px;line-height:1.05;letter-spacing:.04em;font-weight:600}
+.cta-mini{margin-top:18px;background:#fff;color:var(--text);padding:12px 14px;border-radius:4px}
+.cta-mini .tbl{font-size:12px}
+.cta-mini .tbl th,.cta-mini .tbl td{padding:5px 2px}
+@media (max-width:1023px){.cta{padding:64px 0}.cta-in{grid-template-columns:1fr;gap:32px;text-align:center}.cta-pts{justify-content:center}.cta-tel{padding:20px}.cta-tel b{font-size:34px}}
+
+/* =========================================================
+   12. FAQ
+   ========================================================= */
+.faq-list{max-width:900px;margin:0 auto;display:grid;gap:14px}
+.faq-list details{border:1px solid var(--line);background:#fff}
+.faq-list summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:44px 1fr 24px;gap:14px;align-items:center;padding:20px 24px;font-weight:700;font-size:16px;color:var(--navy)}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary .q,.faq-list .a-in .a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:var(--en);font-size:24px;font-weight:600}
+.faq-list summary .q{background:var(--navy);color:#fff}
+.faq-list summary::after{content:"+";font-size:24px;color:var(--blue);font-weight:400}
+.faq-list details[open] summary::after{content:"−"}
+.faq-list .a-in{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:0 24px 24px;font-size:15px}
+.faq-list .a-in .a{background:var(--pale);color:var(--orange)}
+.faq-foot{text-align:center;margin-top:40px}
+@media (max-width:767px){.faq-list summary{grid-template-columns:36px 1fr 20px;padding:16px;font-size:15px}.faq-list summary .q,.faq-list .a-in .a{width:36px;height:36px;font-size:20px}.faq-list .a-in{grid-template-columns:36px 1fr;padding:0 16px 18px;font-size:14px}}
+
+/* =========================================================
+   13. 感染症対策・医療安全対策
+   ========================================================= */
+.safety-links{padding:0 0 100px}
+.safety-links .in{display:flex;align-items:center;justify-content:center;gap:32px;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:24px 0}
+.safety-links h2{font-size:15px;color:var(--navy)}
+.safety-links a{color:var(--blue);font-weight:700;font-size:14px}
+.safety-links a::before{content:"›";margin-right:6px}
+
+/* =========================================================
+   14. アクセス・診療時間・フッター
+   ========================================================= */
+.access{background:var(--pale2)}
+.acc-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:48px}
+.map{min-height:460px;background:#dde7f0}
+.map iframe{width:100%;height:100%;min-height:460px;border:0;display:block}
+.acc-info .ex{width:100%;aspect-ratio:16/7;object-fit:cover}
+.acc-info dl{margin:20px 0 0;display:grid;grid-template-columns:96px 1fr;border-top:1px solid var(--line)}
+.acc-info dt,.acc-info dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.acc-info dt{font-weight:700;color:var(--navy)}
+.acc-info .tbl{margin-top:20px}
+@media (max-width:1023px){.acc-grid{grid-template-columns:1fr}.map,.map iframe{min-height:300px}}
+.ft-cta{background:var(--blue);color:#fff;padding:36px 0}
+.ft-cta .in{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.ft-cta p{font-family:var(--serif);font-size:20px;letter-spacing:.08em}
+.ft-cta a{display:flex;align-items:center;gap:10px;font-family:var(--en);font-weight:600;font-size:40px}
+.ft-cta a span{font-family:var(--sans);font-size:12px;font-weight:700;background:var(--orange);padding:4px 10px;border-radius:3px}
+.ft{background:#071f33;color:rgba(255,255,255,.8);padding:64px 0 32px;font-size:13px}
+.ft-grid{display:grid;grid-template-columns:1.1fr 2fr;gap:56px}
+.ft-logo{background:#fff;display:inline-block;padding:12px 16px;border-radius:4px}
+.ft-logo img{height:40px;width:auto}
+.ft address{font-style:normal;margin-top:18px;line-height:1.9}
+.ft-nav{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.ft-nav h4{font-size:13px;color:#fff;border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:8px;margin-bottom:10px}
+.ft-nav li{margin:6px 0}
+.ft-nav a:hover{color:#fff}
+.copy{text-align:center;margin-top:56px;font-size:11px;color:rgba(255,255,255,.5)}
+@media (max-width:1023px){.ft-grid{grid-template-columns:1fr}.ft-nav{grid-template-columns:1fr 1fr}.ft-cta .in{justify-content:center;text-align:center}.ft-cta a{font-size:32px}}
+@media (max-width:767px){.sec{padding:80px 0}.sec-ttl{margin-bottom:40px}.band-ttl{padding:56px 0 48px}}
+
+/* スクロールフェード */
+.fade{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}
+.fade.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="show-note">
+
+<!-- SVGアイコン定義 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-tel" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-scalpel" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l8-8"/><path d="M11 13l8.5-8.5a2.1 2.1 0 0 1 3 3L14 16z"/><path d="M14 16l-3-3"/></symbol>
+  <symbol id="i-bone" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10l-7 7a3 3 0 1 1-4.2-1.8A3 3 0 1 1 7.6 11.4l7-7a3 3 0 1 1 4.2 1.8A3 3 0 1 1 17 10z"/></symbol>
+  <symbol id="i-cell" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7c3 3.6 6 7 6 10.3a6 6 0 0 1-12 0c0-3.3 3-6.7 6-10.3z"/><path d="M9.5 14a2.5 2.5 0 0 0 2.5 2.5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></symbol>
+  <symbol id="i-ct" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 10h2l1.5-3 3 6 1.5-3h2"/></symbol>
+  <symbol id="i-plan" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l1 2h3v16H5V5h3z"/><path d="M9 11l2 2 4-4M9 17h6"/></symbol>
+  <symbol id="i-implant" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10l-1 5H8z"/><path d="M9 8v2h6V8M8.5 12h7M9 14.5h6M9.5 17h5M10.5 19.5h3L12 22z"/><path d="M10 10v9.5M14 10v9.5"/></symbol>
+  <symbol id="i-time" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-tooth" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5C10 3.5 6.5 3 5 5s-1 5 .2 8c.8 2 1 4 1.5 6 .3 1.5 2 1.5 2.4 0l1-4c.3-1.2 1.5-1.2 1.8 0l1 4c.4 1.5 2.1 1.5 2.4 0 .5-2 .7-4 1.5-6 1.2-3 1.7-6 .2-8s-5-1.5-7 .5z"/></symbol>
+  <symbol id="i-care" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-9.3-9A5 5 0 0 1 12 6a5 5 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/><path d="M12 10v5M9.5 12.5h5"/></symbol>
+  <symbol id="i-xray" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 8c1 2 1 6 0 8M16 8c-1 2-1 6 0 8M12 7v10M9.5 10h5M9.5 14h5"/></symbol>
+  <symbol id="i-pill" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="8.5" width="20" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M9.5 9.5l5 5"/></symbol>
+  <symbol id="i-yen" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l6 8 6-8M12 11v10M8 13h8M8 17h8"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></symbol>
+  <symbol id="i-split" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4M7.5 13h2M11 13h2M14.5 13h2M7.5 17h2M11 17h2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+</svg>
+
+<!-- ============ 1. ヘッダー／固定CTA ============ -->
+<header class="hd" id="hd">
+  <div class="note">No.1 ヘッダー／固定CTA</div>
+  <div class="hd-bar">インプラント無料相談 毎日 12:15・18:45（休診日除く）／レントゲン・CT撮影も無料</div>
+  <div class="hd-in">
+    <a href="#" class="hd-logo"><img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/logo.svg" alt="かすや歯科医院 インプラント専門情報サイト"></a>
+    <nav class="gnav" aria-label="グローバルナビ">
+      <a href="#trouble">お悩みから探す</a>
+      <a href="#feature">当院の治療</a>
+      <a href="#price">費用と保証</a>
+      <a href="#case">症例</a>
+      <a href="#access">医院案内</a>
+    </nav>
+    <div class="hd-tel">
+      <a href="tel:0528513788"><svg class="ico-tel"><use href="#i-tel"/></svg>052-851-3788</a>
+      <span>受付 9:30〜19:00（日・祝休診）</span>
+    </div>
+    <a href="#consult" class="btn btn-cta">インプラント無料相談</a>
+    <button class="hamburger" aria-label="メニュー"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main>
+<!-- ============ 2. メインビジュアル ============ -->
+<section class="mv note-wrap">
+  <div class="note">No.2 メインビジュアル</div>
+  <div class="mv-wm">IMPLANT</div>
+  <div class="mv-in">
+    <div class="mv-txt">
+      <p class="mv-area">NAGOYA ／ MIZUHO</p>
+      <h1><span class="s">名古屋でインプラントの専門治療なら</span>「かすや歯科医院」<span class="r">｜4,000症例以上の治療実績</span></h1>
+      <p class="mv-sub">口腔外科部長を務めた医学博士が全症例を執刀</p>
+      <div class="mv-nums">
+        <div class="mv-num"><div><p class="t">インプラント<br>治療</p><p class="n">35</p><p class="u">年以上</p></div></div>
+        <div class="mv-num"><div><p class="t">累計症例数</p><p class="n sm">4,000</p><p class="u">症例以上</p></div></div>
+        <div class="mv-num"><div><p class="t">年間手術数</p><p class="n">250</p><p class="u">症例以上</p></div></div>
+      </div>
+      <ul class="mv-title">
+        <li>元市民病院 歯科口腔外科部長</li>
+        <li>医学博士</li>
+      </ul>
+      <div class="mv-cta">
+        <a href="#consult" class="btn btn-cta">インプラント無料相談<small>レントゲン・CT撮影も無料</small></a>
+        <div class="tel">
+          <a href="tel:0528513788"><svg class="ico-tel"><use href="#i-tel"/></svg>052-851-3788</a>
+          <span>相談のご予約はお電話で受け付けています</span>
+        </div>
+      </div>
+    </div>
+    <div class="mv-img">
+      <div class="deco"></div>
+      <div class="ph"><img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_record_img01.jpg" alt="院長によるインプラント手術の様子"></div>
+      <div class="diamond"><p>無料相談<br>毎日実施<small>休診日を除く</small></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. 無料相談の帯（MV直下） ============ -->
+<section class="consult note-wrap" id="consult">
+  <div class="note">No.3 無料相談の帯</div>
+  <div class="inner">
+    <div class="consult-in">
+      <h2><small>FREE CONSULTATION</small>インプラント無料相談を毎日受付（レントゲン・CT撮影も無料）</h2>
+      <ul class="consult-pts">
+        <li>相談のみなら費用なし<small>レントゲン・CT撮影をしても費用はかかりません</small></li>
+        <li>毎日 12:15／18:45<small>休診日を除く・昼夜お一人様ずつ</small></li>
+        <li>セカンドオピニオン<small>他院の説明や費用に不安がある方もどうぞ</small></li>
+      </ul>
+      <div class="consult-tel">
+        <p class="lb">相談のご予約はお電話で</p>
+        <a href="tel:0528513788"><svg class="ico-tel"><use href="#i-tel"/></svg>052-851-3788</a>
+      </div>
+    </div>
+    <div class="consult-tbl">
+      <div class="consult-tbl-wrap">
+        <h3>インプラント相談<br class="pc">受付時間</h3>
+        <div>
+          <table class="tbl">
+            <thead><tr><th></th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日/祝</th></tr></thead>
+            <tbody>
+              <tr><th>昼</th><td class="o">12:15</td><td class="o">12:15</td><td class="o">12:15</td><td class="x">休</td><td class="o">12:15</td><td class="o">12:15</td><td class="x">休</td></tr>
+              <tr><th>夕</th><td class="x">–</td><td class="x">–</td><td class="x">–</td><td class="x">休</td><td class="x">–</td><td class="o">16:45</td><td class="x">休</td></tr>
+              <tr><th>夜</th><td class="o">18:45</td><td class="o">18:45</td><td class="o">18:45</td><td class="x">休</td><td class="o">18:45</td><td class="x">–</td><td class="x">休</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. 選ばれる理由 ============ -->
+<section class="reason note-wrap" id="reason">
+  <div class="note">No.4 選ばれる理由（3カード）</div>
+  <div class="band-ttl">
+    <span class="en"><b>R</b>EASON</span>
+    <h2>かすや歯科医院のインプラント治療が<br class="sp">選ばれる理由</h2>
+  </div>
+  <div class="sec" style="padding-top:80px">
+    <div class="inner">
+      <div class="reason-list">
+        <article class="r-card fade">
+          <div class="ph"><img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_point03.jpg" alt="口腔外科医によるインプラント手術"></div>
+          <span class="no">01</span>
+          <div class="ic"><svg><use href="#i-scalpel"/></svg></div>
+          <h3>口腔外科医による<br>インプラント手術</h3>
+          <p>長年、病院口腔外科部長として勤務した口腔外科医が執刀します。<span class="hl">年間250症例以上、累計4,000症例以上</span>の実績があります。</p>
+          <a href="https://kasuyashika.com/reason" class="more">詳しく見る</a>
+        </article>
+        <article class="r-card fade">
+          <div class="ph"><img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_implant_img01.jpg" alt="骨造成術の様子"></div>
+          <span class="no">02</span>
+          <div class="ic"><svg><use href="#i-bone"/></svg></div>
+          <h3>骨造成術で<br>難症例にも対応</h3>
+          <p>自家骨移植術を含む様々な骨造成術に対応し、骨量が不足している難症例も治療可能に。骨造成術は<span class="hl">累計500症例以上</span>です。</p>
+          <a href="https://kasuyashika.com/surgery" class="more">詳しく見る</a>
+        </article>
+        <article class="r-card fade">
+          <div class="ph"><img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_regeneration_img03.jpg" alt="患者様ご自身の血液から作製するジェル"></div>
+          <span class="no">03</span>
+          <div class="ic"><svg><use href="#i-cell"/></svg></div>
+          <h3>再生医療で<br>治療結果を高める</h3>
+          <p>患者様ご自身の血液から作製したジェルを用い、より良い治療結果を目指します。<span class="hl">毎年、厚生労働省に届け出・報告</span>を行っています。</p>
+          <a href="https://kasuyashika.com/regeneration" class="more">詳しく見る</a>
+        </article>
+      </div>
+      <p class="reason-band fade">35年以上の実績・経験・技術力を持ちながら、<br class="pc"><em>価格を抑えて、多くの患者様にインプラント治療を</em>受けていただきたいと考えています。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. お悩みから選ぶ ============ -->
+<section class="trouble sec note-wrap" id="trouble">
+  <div class="note">No.5 お悩みから選ぶ（4カード）</div>
+  <div class="inner">
+    <div class="sec-ttl">
+      <span class="en">TROUBLE</span>
+      <h2>こんなお悩みの方へ</h2>
+      <p class="lead">お悩みに近いものを選んでください。それぞれの治療方法をご案内します。</p>
+    </div>
+    <div class="t-list">
+      <a href="#denture" class="t-card fade" data-open="3">
+        <div class="ph"><img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/nav_denture.jpg" alt=""><span class="chk">CASE 01</span></div>
+        <h3>入れ歯が合わない・<br>入れ歯が嫌</h3>
+        <p>インプラントを2〜4本だけ埋入し、入れ歯を安定させる方法もあります。体への負担と費用を抑えた選択肢です。</p>
+        <span class="go">入れ歯を安定させる治療へ<i>→</i></span>
+      </a>
+      <a href="https://kasuyashika.com/surgery" class="t-card fade">
+        <div class="ph"><img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_point03.jpg" alt=""><span class="chk">CASE 02</span></div>
+        <h3>骨が足りない・<br>他院で断られた</h3>
+        <p>骨量が不足していても、骨を増やす骨造成術でインプラント治療が可能になる場合があります。</p>
+        <span class="go">骨造成術・骨移植術へ<i>→</i></span>
+      </a>
+      <a href="https://kasuyashika.com/immediate" class="t-card fade">
+        <div class="ph"><img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_immediate_img.jpg" alt=""><span class="chk">CASE 03</span></div>
+        <h3>早く治したい<br>（抜歯即時埋入）</h3>
+        <p>歯を抜くと同時にインプラントを埋入し、治療期間の短縮を目指します。骨の状態により適応を判断します。</p>
+        <span class="go">抜歯即時インプラントへ<i>→</i></span>
+      </a>
+      <a href="#consult" class="t-card fade">
+        <div class="ph"><img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_consultation_img01.jpg" alt=""><span class="chk">CASE 04</span></div>
+        <h3>他院の説明や<br>費用に不安がある</h3>
+        <p>セカンドオピニオンも受け付けています。CTで診査したうえで、治療計画と費用を分かりやすくご説明します。</p>
+        <span class="go">無料相談について<i>→</i></span>
+      </a>
+    </div>
+    <p class="trouble-msg">院長が一人ひとり、丁寧にご相談をお受けします</p>
+  </div>
+</section>
+
+<!-- ============ 6. 費用と10年保証 ============ -->
+<section class="price sec note-wrap" id="price">
+  <div class="note">No.6 費用と10年保証</div>
+  <div class="inner">
+    <div class="sec-ttl">
+      <span class="en">PRICE</span>
+      <h2>インプラントの費用と10年保証</h2>
+    </div>
+    <div class="price-grid">
+      <div class="p-main fade">
+        <span class="lb">インプラント 1歯</span>
+        <h3>1歯35万円（税込38万5,000円）に含まれるもの</h3>
+        <div class="p-amount">
+          <p class="big"><b>35</b><span>万円</span></p>
+          <p class="tax">（税込 38万5,000円）</p>
+        </div>
+        <p class="p-note">※インプラントは自由診療です。骨造成術などを伴う場合は別途費用がかかります。</p>
+        <ul class="p-inc">
+          <li><svg><use href="#i-chat"/></svg>治療相談</li>
+          <li><svg><use href="#i-xray"/></svg>レントゲン</li>
+          <li><svg><use href="#i-ct"/></svg>CT撮影</li>
+          <li><svg><use href="#i-implant"/></svg>手術</li>
+          <li><svg><use href="#i-pill"/></svg>投薬</li>
+          <li><svg><use href="#i-tooth"/></svg>セラミック冠<br><small>（ジルコニアボンド冠）</small></li>
+        </ul>
+        <p class="p-policy">インプラント費用を安くするために、<b>劣化しやすい樹脂や銀合金製の上部構造（被せもの）は、当院では使用しません。</b>上部構造に使用するのは、耐久性・審美性に優れたオールセラミックのみです。</p>
+      </div>
+      <div class="p-side">
+        <div class="warranty fade">
+          <p class="en">WARRANTY</p>
+          <h3><b>10</b>年保証</h3>
+          <p>かすや歯科医院のインプラント治療は10年間保証です。患者様に十分な説明、十分なお話し合いをさせていただきます。そして、患者様に納得していただける方法で、補償をします。</p>
+        </div>
+        <div class="pay fade">
+          <h3>お支払い方法</h3>
+          <ul>
+            <li><svg><use href="#i-yen"/></svg>現金</li>
+            <li><svg><use href="#i-card"/></svg>クレジット<br>カード</li>
+            <li><svg><use href="#i-split"/></svg>院内分割</li>
+            <li><svg><use href="#i-phone"/></svg>PayPay</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="jihi">
+      <h4>自由診療に関する表記（医療広告ガイドライン対応）</h4>
+      標準的な費用：1歯35万円（税込38万5,000円）／治療期間・回数の目安：<span class="tbc">【要院長確認】約○か月・○回</span>／主なリスク・副作用：手術後に腫れ・痛み・内出血が生じることがあります。骨や全身の状態によっては治療をお受けいただけない場合や、骨造成術が必要になる場合があります。喫煙や歯周病はインプラントの長期安定に影響します。
+    </div>
+    <div class="price-foot"><a href="https://kasuyashika.com/costs" class="btn btn-line">費用の詳細を見る</a></div>
+  </div>
+</section>
+
+<!-- ============ 7. 治療の流れ ============ -->
+<section class="flow sec note-wrap" id="flow">
+  <div class="note">No.7 治療の流れ</div>
+  <div class="inner">
+    <div class="sec-ttl">
+      <span class="en">FLOW</span>
+      <h2>治療の流れ</h2>
+      <p class="lead">無料相談から治療後のメンテナンスまで、院長と歯科衛生士がサポートします。</p>
+    </div>
+    <ol class="flow-list" style="padding:0;margin:0">
+      <li class="f-step fade"><div class="circle"><span class="num">01</span><svg><use href="#i-chat"/></svg></div><h3>無料相談</h3><p>お悩みやご希望をお伺いします。必要に応じてレントゲン・CTを撮影します（無料）。</p><span class="term">30〜60分</span></li>
+      <li class="f-step fade"><div class="circle"><span class="num">02</span><svg><use href="#i-plan"/></svg></div><h3>診断・治療計画</h3><p>CTをもとに治療計画とお見積りをご説明。ご納得いただいてから進めます。</p><span class="term tbc">【要確認】</span></li>
+      <li class="f-step fade"><div class="circle"><span class="num">03</span><svg><use href="#i-implant"/></svg></div><h3>埋入手術</h3><p>院長がインプラントを埋入します。ご希望により静脈内鎮静法も選べます。</p><span class="term tbc">【要確認】</span></li>
+      <li class="f-step fade"><div class="circle"><span class="num">04</span><svg><use href="#i-time"/></svg></div><h3>治癒期間</h3><p>インプラントと骨が結合するのを待ちます。仮歯の装着も可能です。</p><span class="term tbc">【要確認】約○〜○か月</span></li>
+      <li class="f-step fade"><div class="circle"><span class="num">05</span><svg><use href="#i-tooth"/></svg></div><h3>上部構造<br>（被せもの）の装着</h3><p>口腔内スキャナーで型取りし、セラミックの被せものを装着します。</p><span class="term tbc">【要確認】</span></li>
+      <li class="f-step fade"><div class="circle"><span class="num">06</span><svg><use href="#i-care"/></svg></div><h3>メンテナンス</h3><p>歯科衛生士が定期的にチェック・クリーニングを行います。</p><span class="term">初年度 年3〜4回</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 8. 院長紹介と実績 ============ -->
+<section class="doctor sec note-wrap" id="doctor">
+  <div class="note">No.8 院長紹介と実績</div>
+  <div class="inner">
+    <div class="doc-grid">
+      <div class="doc-ph fade">
+        <img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_surgery_img01.jpg" alt="院長 粕谷幸生">
+        <div class="name"><small>かすや歯科医院 院長</small><b>粕谷 幸生</b><i>YUKIO KASUYA</i></div>
+      </div>
+      <div class="doc-txt">
+        <div class="sec-ttl left">
+          <span class="en">DOCTOR</span>
+          <h2>院長紹介と実績</h2>
+        </div>
+        <p><span class="catch">名古屋大学で医学博士、<br>病院口腔外科部長を経て35年</span></p>
+        <ul class="career">
+          <li>名古屋大学医学部より医学博士を授与</li>
+          <li>関連病院の口腔外科部長として長年勤務し、インプラントを含む多くの手術・骨造成術・難症例を経験</li>
+          <li>口腔腫瘍の手術など、インプラント手術よりも難易度の高い口腔外科手術の実績</li>
+          <li>開業後は病院勤務時代よりもさらに多くのインプラント治療を手がける</li>
+        </ul>
+        <div class="doc-nums">
+          <div><small>年間手術</small><b>250</b><span>症例以上</span></div>
+          <div><small>累計</small><b>4,000</b><span>症例以上</span></div>
+          <div><small>骨造成術 累計</small><b>500</b><span>症例以上</span></div>
+        </div>
+        <details class="safety">
+          <summary>院内の安全管理 ― 外科手術の基本手技とクラスB滅菌の徹底</summary>
+          <div class="body">
+            <img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_record_img02.jpg" alt="クラスB高圧蒸気滅菌器">
+            <p>インプラント手術は外科手術です。このために、当院では当たり前のこととして、外科手術に必要な基本手技である手洗い、術衣の着用を徹底しています。また、インプラントに必要なパックされた手術用器具を確実に滅菌するためには、ヨーロッパ基準（EN13060・クラスB基準）の高圧蒸気滅菌器（オートクレーブ）が必要です。当院ではこの基準に適応したオートクレーブを導入しています。</p>
+          </div>
+        </details>
+        <div class="btns"><a href="https://kasuyashika.com/introduction" class="btn btn-line">院長紹介を詳しく見る</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 9. 治療の特徴（タブ／アコーディオン） ============ -->
+<section class="feature sec note-wrap" id="feature">
+  <div class="note">No.9 治療の特徴（PCタブ／SPアコーディオン）</div>
+  <div class="inner">
+    <div class="sec-ttl">
+      <span class="en">FEATURE</span>
+      <h2>当院のインプラント治療の特徴</h2>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-i="0"><span class="n">01</span>抜歯即時<br>インプラント埋入術</button>
+      <button class="tab" role="tab" aria-selected="false" data-i="1"><span class="n">02</span>再生医療</button>
+      <button class="tab" role="tab" aria-selected="false" data-i="2"><span class="n">03</span>口腔内スキャナーによる<br>デジタル印象</button>
+      <button class="tab" role="tab" aria-selected="false" data-i="3"><span class="n">04</span>入れ歯を安定させる<br>インプラント</button>
+      <button class="tab" role="tab" aria-selected="false" data-i="4"><span class="n">05</span>治療後の<br>メンテナンス</button>
+    </div>
+    <div class="panels">
+      <div class="acc-item is-open">
+        <button class="acc-head"><span class="n">01</span>抜歯即時インプラント埋入術</button>
+        <div class="panel is-active">
+          <img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_immediate_img.jpg" alt="抜歯即時インプラント埋入術">
+          <div>
+            <h3><small>治療期間の短縮をめざして</small>抜歯即時インプラント埋入術</h3>
+            <p>インプラント治療が導入され始めた頃は、ダメになった歯を抜歯して、その部位の治癒を3～6か月ぐらい待ってから、インプラント埋入手術を行っていました。その何か月かを短縮するために、歯を抜くと同時にインプラント埋入術も行ってしまう、抜歯即時埋入術という方法があります。</p>
+            <p>歯の状態や、周囲の骨の状態によっては、やはり十分治癒を待たなければならないこともありますが、可能な状況であればこの抜歯即時埋入術を行うようにしております。</p>
+            <a href="https://kasuyashika.com/immediate" class="more">抜歯即時インプラント埋入術について</a>
+          </div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head"><span class="n">02</span>再生医療（自己血由来のジェル）</button>
+        <div class="panel">
+          <img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_regeneration_img01.jpg" alt="再生医療に用いる遠心分離機">
+          <div>
+            <h3><small>より良好な治療結果を目指す</small>再生医療（自己血由来のジェル）</h3>
+            <p>インプラント手術を行う際、患者様ご自身の血液からこのジェルを作製し有効に利用することにより、インプラント治療の成功をより確実なものにするようにと行っております。</p>
+            <p>人工材料を用いて骨造成を行う場合や、抜歯と同時にインプラント埋入術を行う場合など、多くの利用方法があり、良好な効果を得て、iPS細胞などの非常に高度な再生医療ではありませんが、これも再生医療のひとつとされており、毎年、厚生労働省に届け出・報告を行っております。</p>
+            <a href="https://kasuyashika.com/regeneration" class="more">再生医療・CGFについて</a>
+          </div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head"><span class="n">03</span>口腔内スキャナーによるデジタル印象</button>
+        <div class="panel">
+          <img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_scanner_img.jpg" alt="口腔内スキャナー">
+          <div>
+            <h3><small>不快な歯型採りが不要に</small>口腔内スキャナーによるデジタル印象</h3>
+            <p>歯の被せものや詰めもの、インプラントの上部構造を作製するために、歯型を採るというステップが必要です。従来は、シリコンやアルジネートと言われる粘土のようなものをお口の中に入れて、固まるまで待つという方法で行っており、早くて1分、長いと5分ほど我慢しなければなりませんでした。</p>
+            <p>それを口腔内スキャナーという装置で、口腔内の状態をデジタル画像として読み取る方法で行えるようになりました。小型・高性能のカメラで口腔内をスキャニングして、デジタルデータとして記録するのです。そのため、不快な歯型採りが不要になるのです。</p>
+            <a href="https://kasuyashika.com/scanner" class="more">口腔内スキャナーについて</a>
+          </div>
+        </div>
+      </div>
+      <div class="acc-item" id="denture">
+        <button class="acc-head"><span class="n">04</span>入れ歯を安定させるインプラント</button>
+        <div class="panel">
+          <img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_implant_img02.jpg" alt="義歯を安定させるためのインプラント">
+          <div>
+            <h3><small>インプラントを2〜4本だけ埋入</small>入れ歯を安定させるインプラント</h3>
+            <p>高齢者の方、総義歯になってしまった方で、固定式の歯をインプラントで回復しようとする場合、4～8本ぐらい埋入しなければなりません。手術も大変ですし、費用もかなり高額になります。体力的にもためらわれる方も多いと思います。</p>
+            <p>そんな場合に、インプラントを2～4本だけ埋入して、これに義歯の維持装置を付け、入れ歯を安定させる治療方法があります。インプラント治療をすべて行うより体への負担が少なく、費用も少なくて済み、義歯ではありますが安定が良く、おいしく食事をお召し上がれるようになります。</p>
+            <p class="price-mini">義歯の維持装置のためのインプラント：1本20万円（税込22万円）<br>治療費用：40万円（税込44万円）～80万円（税込88万円）</p>
+            <a href="https://kasuyashika.com/plastic" class="more">インプラント義歯について</a>
+          </div>
+        </div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head"><span class="n">05</span>治療後のメンテナンス</button>
+        <div class="panel">
+          <img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_implant_scanner_img.jpg" alt="歯科衛生士によるメンテナンス">
+          <div>
+            <h3><small>責任をもって行います</small>治療後のメンテナンス</h3>
+            <p>インプラント治療は、埋入手術を行い歯が装着されたらすべて終了ではありません。インプラント治療後のメンテナンスが治療と同じぐらい重要であり、長い道のりなのです。メンテナンスを怠れば、歯が歯周病にかかりダメになるように、周囲の歯肉やインプラントを支える骨が炎症を起こし、ダメになってしまいます。</p>
+            <p>当院では、口腔内クリーニング・経過観察をとても重要と考え、確実に行ってまいります。そのため、インプラント治療後も当院自慢の歯科衛生士が、患者様の口腔内の状態のチェック・クリーニングなど、アフターケアを担当いたします。</p>
+            <a href="https://kasuyashika.com/treatment" class="more">当院のインプラント治療について</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10. 症例 ============ -->
+<section class="case sec note-wrap" id="case">
+  <div class="note">No.10 インプラント治療症例</div>
+  <div class="inner">
+    <div class="sec-ttl">
+      <span class="en">CASE</span>
+      <h2>インプラント治療症例</h2>
+    </div>
+    <div class="case-list">
+      <a href="https://kasuyashika.com/case20261016/" class="c-card fade">
+        <div class="ph"><img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_consultation_img02.jpg" alt=""><span class="tag">抜歯即時埋入</span><span class="rep">パノラマ/CT画像に差し替え</span></div>
+        <div class="bd">
+          <time>2026.10.16</time>
+          <h3>下顎大臼歯の抜歯即時埋入症例</h3>
+          <p>歯が腫れてきて近医を受診したところ、大臼歯の2本の歯根の間に病変があり保存は困難で抜歯してインプラントを勧められたそうです。</p>
+          <div class="chips"><span>下顎</span><span>大臼歯</span><span>CT診断</span></div>
+        </div>
+      </a>
+      <a href="https://kasuyashika.com/case20261009/" class="c-card fade">
+        <div class="ph"><img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_consultation_img02.jpg" alt="" style="object-position:right"><span class="tag">骨造成</span><span class="rep">パノラマ/CT画像に差し替え</span></div>
+        <div class="bd">
+          <time>2026.10.09</time>
+          <h3>右上顎、サイナスリフト症例</h3>
+          <p>インプラント治療を希望されて来院されました。CTを撮影しレントゲン写真から分かるように骨が薄い状態で、サイナスリフトを行いました。</p>
+          <div class="chips"><span>上顎</span><span>サイナスリフト</span></div>
+        </div>
+      </a>
+      <div class="c-card all fade">
+        <p class="en">ALL CASES</p>
+        <b>約400<small>症例</small></b>
+        <p>部位・術式別に、これまでの症例を<br>ご覧いただけます。</p>
+        <a href="https://kasuyashika.com/case" class="btn btn-line">症例一覧を見る</a>
+      </div>
+    </div>
+    <p class="case-note">※治療内容・費用・期間・リスクは各症例ページに記載します。</p>
+  </div>
+</section>
+
+<!-- ============ 11. 無料相談（下部の大CTA） ============ -->
+<section class="cta note-wrap">
+  <div class="note">No.11 無料相談（下部の大CTA）</div>
+  <div class="inner cta-in">
+    <div>
+      <p class="en">COUNSELING</p>
+      <h2>インプラント無料相談を毎日受付</h2>
+      <ul class="cta-pts">
+        <li>レントゲン・CT撮影も無料</li>
+        <li>ご予約はお電話で</li>
+        <li>セカンドオピニオン可</li>
+      </ul>
+    </div>
+    <div>
+      <a href="tel:0528513788" class="cta-tel">
+        <span class="ico"><svg><use href="#i-tel"/></svg></span>
+        <span><small>お電話で無料相談を予約</small><b>052-851-3788</b></span>
+      </a>
+      <div class="cta-mini">
+        <table class="tbl">
+          <thead><tr><th>相談枠</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日祝</th></tr></thead>
+          <tbody>
+            <tr><th>昼</th><td class="o">12:15</td><td class="o">12:15</td><td class="o">12:15</td><td class="x">休</td><td class="o">12:15</td><td class="o">12:15</td><td class="x">休</td></tr>
+            <tr><th>夜</th><td class="o">18:45</td><td class="o">18:45</td><td class="o">18:45</td><td class="x">休</td><td class="o">18:45</td><td class="o">16:45</td><td class="x">休</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 12. よくある質問 ============ -->
+<section class="faq sec note-wrap" id="faq">
+  <div class="note">No.12 よくある質問（FAQPage構造化データ実装）</div>
+  <div class="inner">
+    <div class="sec-ttl">
+      <span class="en">FAQ</span>
+      <h2>よくある質問（痛み・寿命・リスク）</h2>
+    </div>
+    <div class="faq-list">
+      <details open>
+        <summary><span class="q">Q</span>インプラント治療を行うのに痛みはありますか？</summary>
+        <div class="a-in"><span class="a">A</span><p>インプラント手術は、麻酔をかけたうえで行い、生体モニターなどを用いて、痛みのコントロールを行ったりもしますので、抜歯と同じ程度でほとんど痛みはありません。手術後の痛みや腫れには個人差がありますが、鎮痛薬と抗生剤を服用することで数日から1週間でおさまります。</p></div>
+      </details>
+      <details>
+        <summary><span class="q">Q</span>インプラントはどの程度、持ちますか？</summary>
+        <div class="a-in"><span class="a">A</span><p>インプラント自体はチタンという金属製なので半永久的に機能します。しかし、メンテナンスがしっかりできていないとインプラント周囲の骨が痩せてきて動いてしまいます。長く機能させるためにも、メンテナンスが重要です。</p></div>
+      </details>
+      <details>
+        <summary><span class="q">Q</span>インプラント治療は歯周病でも大丈夫ですか？</summary>
+        <div class="a-in"><span class="a">A</span><p>インプラントのリスクは歯周病とも言われるように、基本的には不適応です。しかし、ブラッシング指導を受け、歯石を取って歯周病治療をしっかり行い、歯周病のコントロールをすることで、治療が可能になります。もちろん、完治された後の治療が望ましいです。</p></div>
+      </details>
+    </div>
+    <div class="faq-foot"><a href="https://kasuyashika.com/qanda" class="btn btn-line">よくある質問一覧</a></div>
+  </div>
+</section>
+
+<!-- ============ 13. 感染症対策・医療安全対策 ============ -->
+<section class="safety-links note-wrap">
+  <div class="note" style="top:-14px">No.13 感染症対策・医療安全対策</div>
+  <div class="inner in">
+    <h2>感染症対策・医療安全対策</h2>
+    <a href="https://kasuyashika.com/corona">感染症対策について</a>
+    <a href="https://kasuyashika.com/anzen">医療安全対策について</a>
+  </div>
+</section>
+
+<!-- ============ 14. アクセス・診療時間 ============ -->
+<section class="access sec note-wrap" id="access">
+  <div class="note">No.14 アクセス・診療時間（Dentist構造化データ実装）</div>
+  <div class="inner">
+    <div class="sec-ttl">
+      <span class="en">ACCESS</span>
+      <h2>アクセス・診療時間</h2>
+    </div>
+    <div class="acc-grid">
+      <div class="map"><iframe src="https://maps.google.com/maps?q=%E5%90%8D%E5%8F%A4%E5%B1%8B%E5%B8%82%E7%91%9E%E7%A9%82%E5%8C%BA%E6%83%A3%E4%BD%9C%E7%94%BA3-67&z=16&output=embed" loading="lazy" title="かすや歯科医院の地図"></iframe></div>
+      <div class="acc-info">
+        <img class="ex" src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/index_access.jpg" alt="かすや歯科医院の外観">
+        <dl>
+          <dt>所在地</dt><dd>〒467-0831 名古屋市瑞穂区惣作町3-67</dd>
+          <dt>電話番号</dt><dd><a href="tel:0528513788" style="color:var(--blue);font-weight:700">052-851-3788</a></dd>
+          <dt>電車</dt><dd>地下鉄「妙音通」駅から徒歩7分<br>名鉄「堀田」駅から徒歩12分<br>地下鉄「新瑞橋」「瑞穂運動場西」駅から徒歩12分</dd>
+          <dt>駐車場</dt><dd>5台あり（新瑞橋交差点を北へ、信号2つ目交差点を左折、約500m左手）</dd>
+        </dl>
+        <table class="tbl">
+          <thead><tr><th>診療時間</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日/祝</th></tr></thead>
+          <tbody>
+            <tr><th>09:30～12:30</th><td class="o">●</td><td class="o">●</td><td class="o">●</td><td class="o">■</td><td class="o">●</td><td class="o">●</td><td class="x">／</td></tr>
+            <tr><th>14:00～19:00</th><td class="o">●</td><td class="o">●</td><td class="o">●</td><td class="o">■</td><td class="o">●</td><td class="o">▲</td><td class="x">／</td></tr>
+          </tbody>
+        </table>
+        <p class="tbl-cap">■…手術日（一般診療は休診）／▲…17:00まで　休診日…日曜日・祝日</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="ft-cta">
+  <div class="inner in">
+    <p>インプラント無料相談を毎日受付（レントゲン・CT撮影も無料）</p>
+    <a href="tel:0528513788"><span>ご予約・ご相談</span>052-851-3788</a>
+  </div>
+</div>
+<footer class="ft">
+  <div class="inner">
+    <div class="ft-grid">
+      <div>
+        <span class="ft-logo"><img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/logo.svg" alt="かすや歯科医院"></span>
+        <address>〒467-0831 名古屋市瑞穂区惣作町3-67<br>TEL 052-851-3788<br>休診日：日曜日・祝日</address>
+      </div>
+      <nav class="ft-nav">
+        <div><h4>お悩みから探す</h4><ul><li><a href="https://kasuyashika.com/denture-problems">入れ歯が合わない・入れ歯にしたくない</a></li><li><a href="https://kasuyashika.com/damaged-teeth-treatment">歯がボロボロ・多くの歯を失った</a></li></ul></div>
+        <div><h4>当院の治療</h4><ul><li><a href="https://kasuyashika.com/treatment">当院のインプラント治療の特長</a></li><li><a href="https://kasuyashika.com/surgery">骨造成・骨移植</a></li><li><a href="https://kasuyashika.com/regeneration">再生医療・CGF</a></li><li><a href="https://kasuyashika.com/immediate">抜歯即時インプラント埋入術</a></li><li><a href="https://kasuyashika.com/scanner">口腔内スキャナー</a></li><li><a href="https://kasuyashika.com/plastic">インプラント義歯</a></li></ul></div>
+        <div><h4>費用と保証</h4><ul><li><a href="https://kasuyashika.com/costs">費用・保証期間</a></li><li><a href="https://kasuyashika.com/reason">1歯35万円（税込38万5000円）のわけ</a></li><li><a href="https://kasuyashika.com/maker">インプラントメーカーについて</a></li></ul></div>
+        <div><h4>症例・医院案内</h4><ul><li><a href="https://kasuyashika.com/case">インプラント治療・症例コラム</a></li><li><a href="https://kasuyashika.com/introduction">当院について</a></li><li><a href="https://kasuyashika.com/qanda">よくある質問</a></li><li><a href="https://kasuyashika.com/access">アクセス</a></li><li><a href="https://kasuyashika.com/contact">お問い合わせ</a></li></ul></div>
+      </nav>
+    </div>
+    <p class="copy">&copy; 2026 インプラント治療なら名古屋のかすや歯科医院</p>
+  </div>
+</footer>
+
+<!-- SP下部固定 -->
+<div class="sp-fix">
+  <a href="#access" class="a1">アクセス<small>妙音通駅 徒歩7分</small></a>
+  <a href="tel:0528513788" class="a2">電話で無料相談<small>CT撮影も無料・毎日受付</small></a>
+</div>
+
+<button class="note-toggle" id="noteToggle">構成No.を隠す</button>
+
+<script>
+// ヘッダー：スクロールで追従バーに切替
+const hd=document.getElementById('hd');
+addEventListener('scroll',()=>hd.classList.toggle('is-scrolled',scrollY>400),{passive:true});
+
+// 構成No.ラベルの表示切替（確認用）
+const nt=document.getElementById('noteToggle');
+nt.addEventListener('click',()=>{const on=document.body.classList.toggle('show-note');nt.textContent=on?'構成No.を隠す':'構成No.を表示'});
+
+// 治療の特徴：PCタブ／SPアコーディオン
+const tabs=[...document.querySelectorAll('.tab')],items=[...document.querySelectorAll('.acc-item')];
+function openFeature(i){
+  tabs.forEach((t,j)=>t.setAttribute('aria-selected',j===i));
+  items.forEach((it,j)=>{it.classList.toggle('is-open',j===i);it.querySelector('.panel').classList.toggle('is-active',j===i)});
+}
+tabs.forEach(t=>t.addEventListener('click',()=>openFeature(+t.dataset.i)));
+items.forEach((it,i)=>it.querySelector('.acc-head').addEventListener('click',()=>{
+  if(it.classList.contains('is-open')){it.classList.remove('is-open');it.querySelector('.panel').classList.remove('is-active')}else openFeature(i);
+}));
+// お悩みカード①から「入れ歯を安定させるインプラント」を開いた状態で移動
+document.querySelectorAll('[data-open]').forEach(a=>a.addEventListener('click',()=>openFeature(+a.dataset.open)));
+
+// スクロールフェード
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
