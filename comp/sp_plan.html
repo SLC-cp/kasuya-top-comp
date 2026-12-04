@@ -71,6 +71,21 @@ p,li,summary{line-break:strict;text-wrap:pretty}
 .ft-sns a{min-height:36px;display:flex;align-items:center}
 .ft-bot{margin-top:8px;display:flex;justify-content:space-between;font-size:12px;color:#9FB6CE}
 </style>
+<style id="case-shourei">
+/* 症例カード（治療前後の写真と、主訴・内容・期間・費用・リスク） */
+.cs{display:block;color:#333}
+.cs-ph{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.cs-ph figure{margin:0;position:relative}
+.cs-ph img{width:100%;height:150px;object-fit:cover;display:block}
+.cs-ph figcaption{position:absolute;right:0;bottom:0;background:rgba(15,47,87,.82);color:#fff;font-size:12px;padding:2px 10px}
+.cs-ph .tag{position:absolute;left:0;top:0;padding:4px 12px}
+.cs h3{margin:10px 0 0;font-size:17px;line-height:1.6}
+.cs-dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:8px 0 0;font-size:13px;line-height:1.7}
+.cs-dl dt{color:#1574BD;font-weight:700;white-space:nowrap}
+.cs-dl dd{margin:0}
+.cs-risk{margin:10px 0 0;padding:8px 12px;background:#F3F6F9;font-size:11.5px;line-height:1.7;color:#555}
+.cs-risk b{display:block;color:#333;font-size:12px}
+</style>
 </head>
 <body>
 <div style="position:sticky;top:0;z-index:999;background:#fff6d6;color:#7a5600;font-size:12px;text-align:center;padding:4px 8px;border-bottom:1px solid #e8d48a;font-family:sans-serif">【制作中カンプ】かすや歯科医院 TOPページリニューアル案（確認用・実際のサイトではありません）</div>
@@ -491,9 +506,9 @@ d.addEventListener('click',function(e){if(e.target.tagName==='A'){d.classList.re
 <section id="case" style="padding:56px 16px 56px">
   <h2 class="hd">インプラント治療症例<span class="en">Case</span></h2>
   <div style="display:flex;flex-direction:column;gap:24px;margin-top:30px">
-    <a href="https://kasuyashika.com/case20261204/" style="display:block"><div style="position:relative"><img src="img/ab757836f53658154d7d3ea171b7db32.webp" alt="パノラマ・CT画像（仮）" style="width:100%;height:190px;object-fit:cover;display:block"><span class="tag" style="position:absolute;left:0;top:0">CASE 01</span></div><div class="num" style="margin-top:10px;font-size:15px;color:#1574BD;letter-spacing:.06em">2026.12.04</div><h3 class="mi" style="margin:2px 0 0;font-size:17px;line-height:1.6">■ 下顎大臼歯の骨造成症例</h3><p style="margin:2px 0 0;font-size:13px;color:#555">入れ歯は避けたいとのご希望でご来院。CTで骨の幅が狭いことがわかったため、骨造成で骨の幅を増やしてからインプラントを埋入する計画としました。</p></a>
-    <a href="https://kasuyashika.com/case20261127/" style="display:block"><div style="position:relative"><img src="img/ab757836f53658154d7d3ea171b7db32.webp" alt="パノラマ・CT画像（仮）" style="width:100%;height:190px;object-fit:cover;display:block"><span class="tag" style="position:absolute;left:0;top:0">CASE 02</span></div><div class="num" style="margin-top:10px;font-size:15px;color:#1574BD;letter-spacing:.06em">2026.11.27</div><h3 class="mi" style="margin:2px 0 0;font-size:17px;line-height:1.6">■ 下顎第一大臼歯の抜歯即時埋入症例</h3><p style="margin:2px 0 0;font-size:13px;color:#555">痛みや腫れを繰り返し、他院で抜歯を勧められた方です。抜歯するならインプラントにしたいとのご希望だったため、抜歯即時埋入をご提案しました。</p></a>
-    <a href="#" style="display:flex;align-items:center;justify-content:space-between;background:#1574BD;color:#fff;min-height:88px;padding:0 22px"><span><span class="mi" style="font-size:19px;display:block">症例一覧を見る</span><span style="font-size:12.500px">約400症例を掲載</span></span><span style="font-size:20px" aria-hidden="true">▸</span></a>
+    <a class="cs" href="https://kasuyashika.com/shourei/"><div class="cs-ph"><figure><img src="img/shourei_5_1.jpg" alt="骨造成、自家骨移植症例 治療前" loading="lazy"><figcaption>治療前</figcaption></figure><figure><img src="img/shourei_5_2.jpg" alt="骨造成、自家骨移植症例 治療後" loading="lazy"><figcaption>治療後</figcaption></figure><span class="tag">CASE 01</span></div><h3 class="mi">■ 骨造成・自家骨移植症例</h3><dl class="cs-dl"><dt>主訴</dt><dd>左下顎奥歯に歯を入れたい</dd><dt>治療内容</dt><dd>左下顎臼歯部に自家骨移植術を行い骨造成。3本のインプラントを埋入し、上部構造をセラミック冠で作製・装着。</dd><dt>治療期間</dt><dd>10か月</dd><dt>費用（総額）</dt><dd>1,375,000円（税込）</dd></dl><p class="cs-risk"><b>治療に伴うリスク</b>インプラント治療は自由診療です。外科治療のため、腫れ・痛みが出る可能性があります。細菌に感染すると失敗になることがあります（当院では滅菌操作を徹底しています）。治療後はインプラント周囲炎を防ぐため、丁寧なブラッシングと定期メンテナンスが必要です。</p></a>
+    <a class="cs" href="https://kasuyashika.com/shourei/"><div class="cs-ph"><figure><img src="img/shourei_4_1.jpg" alt="サイナスリフト症例 治療前" loading="lazy"><figcaption>治療前</figcaption></figure><figure><img src="img/shourei_4_2.jpg" alt="サイナスリフト症例 治療後" loading="lazy"><figcaption>治療後</figcaption></figure><span class="tag">CASE 02</span></div><h3 class="mi">■ サイナスリフト症例</h3><dl class="cs-dl"><dt>主訴</dt><dd>右上顎奥歯に歯を入れたい</dd><dt>治療内容</dt><dd>右上顎臼歯部にサイナスリフトを行い骨造成。3本のインプラントを埋入し、上部構造をセラミック冠で作製・装着。</dd><dt>治療期間</dt><dd>10か月</dd><dt>費用（総額）</dt><dd>1,375,000円（税込）</dd></dl><p class="cs-risk"><b>治療に伴うリスク</b>インプラント治療は自由診療です。外科治療のため、腫れ・痛みが出る可能性があります。細菌に感染すると失敗になることがあります（当院では滅菌操作を徹底しています）。治療後はインプラント周囲炎を防ぐため、丁寧なブラッシングと定期メンテナンスが必要です。</p></a>
+    <a href="https://kasuyashika.com/shourei/" style="display:flex;align-items:center;justify-content:space-between;background:#1574BD;color:#fff;min-height:88px;padding:0 22px"><span><span class="mi" style="font-size:19px;display:block">症例一覧を見る</span><span style="font-size:12.500px">治療前後の写真と費用・期間を掲載</span></span><span style="font-size:20px" aria-hidden="true">▸</span></a>
   </div>
   <div style="margin-top:36px">
     <div style="display:flex;align-items:center;gap:10px"><span class="mi" style="font-size:17px">最新の症例コラム</span><span class="en bl" style="font-size:15px">News</span><span style="flex:1;height:1px;background:#9CC4E4" aria-hidden="true"></span></div>
@@ -503,7 +518,7 @@ d.addEventListener('click',function(e){if(e.target.tagName==='A'){d.classList.re
       <li><a href="https://kasuyashika.com/case20261106/" style="display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px dotted #9CC4E4;min-height:44px"><span class="num" style="flex:0 0 78px;font-size:13.5px;color:#1574BD">2026.11.06</span><span style="flex:1;font-size:14px;line-height:1.5">右上顎第一大臼歯のワイドインプラント症例</span><span class="bl" aria-hidden="true">▸</span></a></li>
       <li><a href="https://kasuyashika.com/case20261030/" style="display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px dotted #9CC4E4;min-height:44px"><span class="num" style="flex:0 0 78px;font-size:13.5px;color:#1574BD">2026.10.30</span><span style="flex:1;font-size:14px;line-height:1.5">左上顎第一大臼歯のワイドインプラント症例</span><span class="bl" aria-hidden="true">▸</span></a></li>
     </ul>
-    <div style="text-align:right;margin-top:8px"><a class="more" href="#">症例一覧を見る ▸</a></div>
+    <div style="text-align:right;margin-top:8px"><a class="more" href="https://kasuyashika.com/case/">症例コラム一覧を見る ▸</a></div>
   </div>
 </section>
 
