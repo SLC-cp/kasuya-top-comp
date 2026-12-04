@@ -117,12 +117,14 @@ p,li,summary{line-break:strict;text-wrap:pretty}
 
 <!-- 2 MV -->
 <section id="top" style="position:relative">
-  <div style="position:relative;height:340px;overflow:hidden;background:#0F2F57">
-    <img src="img/109c87e3754f6b064f558abeaac13961.webp" alt="院長 粕谷幸生" style="position:absolute;left:0;top:0;width:50%;height:100%;object-fit:cover;object-position:50% 12%;display:block">
-    <img src="img/surgery_wide.jpg" alt="インプラント手術の様子" style="position:absolute;right:0;top:0;width:50%;height:100%;object-fit:cover;object-position:28% 20%;display:block">
-    <div style="position:absolute;inset:0;background:rgba(10,45,90,.5)" aria-hidden="true"></div>
-    <div style="position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(to bottom,rgba(255,255,255,0),#fff)" aria-hidden="true"></div>
-    <div style="position:absolute;left:0;right:0;top:38px;text-align:center;color:#fff;padding:0 12px">
+  <div style="position:relative;overflow:hidden;background:#0F2F57">
+    <!-- 写真は上、文字は下に分けて、先生の顔に文字が重ならないようにする -->
+    <div style="position:relative;height:220px">
+      <img src="img/109c87e3754f6b064f558abeaac13961.webp" alt="院長 粕谷幸生" style="position:absolute;left:0;top:0;width:50%;height:100%;object-fit:cover;object-position:50% 12%;display:block">
+      <img src="img/surgery_wide.jpg" alt="インプラント手術の様子" style="position:absolute;right:0;top:0;width:50%;height:100%;object-fit:cover;object-position:28% 20%;display:block">
+      <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,45,90,.1) 0%,rgba(10,45,90,.3) 60%,#0F2F57 100%)" aria-hidden="true"></div>
+    </div>
+    <div style="position:relative;text-align:center;color:#fff;padding:0 12px 92px;margin-top:-28px">
       <h1 style="margin:0;font-weight:500">
         <span class="mi" style="display:block;font-size:15px;letter-spacing:.08em">名古屋でインプラントの専門治療なら</span>
         <span class="mi" style="display:block;font-size:min(32px,8.4vw);line-height:1.35;letter-spacing:.02em;margin-top:4px;white-space:nowrap">「かすや歯科医院」</span>
@@ -130,6 +132,7 @@ p,li,summary{line-break:strict;text-wrap:pretty}
       </h1>
       <p class="mi" style="margin:16px 0 0;font-size:15px;letter-spacing:.06em;line-height:1.8">口腔外科部長を務めた医学博士が、<br>全症例を執刀します。</p>
     </div>
+    <div style="position:absolute;left:0;right:0;bottom:0;height:80px;background:linear-gradient(to bottom,rgba(255,255,255,0),#fff)" aria-hidden="true"></div>
   </div>
   <div style="padding:0 16px;margin-top:-64px;position:relative">
     <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px">
