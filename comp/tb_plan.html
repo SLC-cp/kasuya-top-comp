@@ -69,19 +69,28 @@ summary::-webkit-details-marker{display:none}
 @media (max-width:1099px){.ft-map{grid-template-columns:repeat(3,minmax(0,1fr))}.ft-map>div:nth-child(2){grid-row:span 2}}
 </style>
 <style id="case-shourei">
-/* 症例カード（治療前後の写真と、主訴・内容・期間・費用・リスク） */
-.cs{display:block;color:#333}
-.cs-ph{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:4px}
-.cs-ph figure{margin:0;position:relative}
-.cs-ph img{width:100%;height:190px;object-fit:cover;display:block}
-.cs-ph figcaption{position:absolute;right:0;bottom:0;background:rgba(15,47,87,.82);color:#fff;font-size:12px;padding:2px 10px}
-.cs-ph .tag{position:absolute;left:0;top:0;padding:4px 18px}
-.cs h3{margin:14px 0 0;font-size:19px;line-height:1.6}
+/* 症例カード：治療前後をドラッグで見比べるスライダー＋主訴・内容・期間・費用・リスク */
+.cs{display:flex;flex-direction:column;color:#333}
+.ba{position:relative;aspect-ratio:3/2;overflow:hidden;background:#eee;user-select:none}
+#case .ba img{position:absolute;inset:0;width:100%;height:100%!important;object-fit:cover;display:block;pointer-events:none}
+.ba-b{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.ba-t{position:absolute;top:0;background:rgba(255,255,255,.92);color:#13305A;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:12.5px;letter-spacing:.12em;padding:3px 10px;pointer-events:none}
+.ba-tl{left:0}.ba-tr{right:0}
+.ba::before{content:"";position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:#fff;z-index:2;pointer-events:none;box-shadow:0 0 6px rgba(0,0,0,.25)}
+.ba-h{position:absolute;top:50%;left:var(--p);z-index:3;width:46px;height:46px;margin:-23px 0 0 -23px;background:#1574BD;border:2px solid #fff;box-shadow:0 4px 12px rgba(0,30,70,.35);pointer-events:none}
+.ba-h::before,.ba-h::after{content:"";position:absolute;top:50%;margin-top:-6px;border:6px solid transparent}
+.ba-h::before{left:8px;border-right:7px solid #fff;border-left:0}
+.ba-h::after{right:8px;border-left:7px solid #fff;border-right:0}
+.ba input{position:absolute;inset:0;z-index:4;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.ba:focus-within .ba-h{outline:3px solid #FFE98A;outline-offset:2px}
+.cs h3{margin:16px 0 0;font-size:19px;line-height:1.6;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cs-no{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:14px;letter-spacing:.1em;color:#fff;background:#1574BD;padding:2px 10px;line-height:1.5}
 .cs-dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:8px 0 0;font-size:13.5px;line-height:1.7}
 .cs-dl dt{color:#1574BD;font-weight:700;white-space:nowrap}
 .cs-dl dd{margin:0}
 .cs-risk{margin:10px 0 0;padding:8px 12px;background:#F3F6F9;font-size:12px;line-height:1.7;color:#555}
 .cs-risk b{display:block;color:#333;font-size:12.5px}
+.cs-more{margin-top:auto;padding-top:12px;text-align:right}
 /* タブレット縦向き：項目名と内容を縦に並べる */
 @media (max-width:899px){.cs-dl{grid-template-columns:1fr;gap:0}.cs-dl dd{margin-bottom:6px}}
 </style>
@@ -209,12 +218,12 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})
 
 <!-- 2b 【追加案】実績・技術・金額＋院長の経歴＋症例欄（ODC型・明るい青） -->
 <style>
-.pl{position:relative;background:linear-gradient(160deg,#1E86D2 0%,#2E9BE2 45%,#55B6EE 100%);color:#fff;overflow:hidden}
+.pl{position:relative;background:linear-gradient(160deg,#D9ECFA 0%,#E8F3FC 50%,#F4F9FE 100%);color:#13305A;overflow:hidden}
 .pl *{box-sizing:border-box}
 .pl-flag{position:absolute;left:0;top:0;z-index:5;background:#E84A7F;color:#fff;font-size:12px;font-weight:700;padding:4px 12px}
 .pl-hero{position:relative;overflow:hidden;display:flex;justify-content:flex-end;padding:36px max(40px,calc(50% - 540px)) 48px}
 .pl-hero img{position:absolute;left:0;top:0;width:66%;height:100%;object-fit:cover;object-position:0 30%;-webkit-mask-image:linear-gradient(90deg,#000 55%,transparent 98%);mask-image:linear-gradient(90deg,#000 55%,transparent 98%)}
-.pl-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 72%,#1E86D2 100%);pointer-events:none}
+.pl-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 72%,#D9ECFA 100%);pointer-events:none}
 .pl-v{position:relative;z-index:2;display:flex;flex-direction:row-reverse;align-items:flex-start;gap:14px}
 .pl-v span{writing-mode:vertical-rl;font-family:"Shippori Mincho",serif;font-weight:700;font-size:31px;letter-spacing:.04em;line-height:1;padding:16px 12px;box-shadow:0 14px 30px -16px rgba(0,40,80,.6)}
 .pl-v .a{background:rgba(255,255,255,.94);color:#0F2F57}
@@ -222,10 +231,10 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})
 .pl-v .c{background:rgba(255,255,255,.94);color:#0F2F57;margin-top:52px}
 .pl-v b{color:#1574BD;font-size:1.12em}.pl-v .b b{color:#FFE98A}
 .pl-in{position:relative;max-width:1160px;margin:0 auto;padding:0 40px 100px}
-.pl-ttl{text-align:center;font-family:"Shippori Mincho",serif;font-weight:500;font-size:36px;line-height:1.75;letter-spacing:.12em;margin:-10px 0 0;text-shadow:0 2px 14px rgba(0,50,110,.3)}
-.pl-ttl em{font-style:normal;font-size:1.2em;color:#FFE98A}
+.pl-ttl{text-align:center;font-family:"Shippori Mincho",serif;font-weight:500;font-size:36px;line-height:1.75;letter-spacing:.12em;margin:-10px 0 0;color:#13305A}
+.pl-ttl em{font-style:normal;font-size:1.2em;color:#1574BD}
 .pl-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px}
-.pl-card{background:#fff;color:#333;padding:18px 18px 28px;display:flex;flex-direction:column;box-shadow:0 24px 50px -30px rgba(0,40,90,.6)}
+.pl-card{background:#fff;color:#333;padding:18px 18px 28px;display:flex;flex-direction:column;box-shadow:0 20px 44px -28px rgba(0,40,90,.35)}
 .pl-card .ph{aspect-ratio:16/10;overflow:hidden}.pl-card .ph img{width:100%;height:100%;object-fit:cover;display:block}
 .pl-card .lb{margin:18px 0 0;text-align:center;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:16px;letter-spacing:.14em;color:#4C9AD6}
 .pl-card h3{margin:2px 0 0;text-align:center;font-family:"Shippori Mincho",serif;font-weight:500;font-size:19px;line-height:1.6;color:#1574BD;padding-bottom:16px;min-height:5.2em;display:flex;flex-direction:column;justify-content:center;border-bottom:1px solid #D6E6F4}
@@ -233,7 +242,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})
 .pl-card p.t{margin:16px 0 0;font-size:15px;line-height:2;flex:1}
 .pl-mk{background:linear-gradient(transparent 62%,#CFE6FB 62%);font-weight:700;color:#0F2F57}
 .pl-more{margin-top:18px;align-self:center;font-size:14px;font-weight:700;color:#1574BD;border-bottom:1px solid #1574BD}
-.pl-doc{margin-top:32px;background:#fff;color:#333;display:grid;grid-template-columns:180px 1fr auto;gap:32px;align-items:center;padding:26px 36px;box-shadow:0 24px 50px -30px rgba(0,40,90,.6)}
+.pl-doc{margin-top:32px;background:#fff;color:#333;display:grid;grid-template-columns:180px 1fr auto;gap:32px;align-items:center;padding:26px 36px;box-shadow:0 20px 44px -28px rgba(0,40,90,.35)}
 .pl-doc img{width:180px;height:180px;object-fit:cover;object-position:50% 15%;display:block}
 .pl-doc .en{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:16px;color:#4C9AD6;letter-spacing:.14em;margin:0}
 .pl-doc .nm{font-family:"Shippori Mincho",serif;font-size:26px;color:#0F2F57;letter-spacing:.14em;margin:2px 0 10px}
@@ -243,7 +252,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})
 .pl-doc li::before{content:"";position:absolute;left:0;top:.75em;width:7px;height:7px;background:#1574BD;transform:rotate(45deg)}
 .pl-btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;background:#1574BD;color:#fff!important;font-weight:700;padding:14px 30px;font-size:15px;line-height:1.4;white-space:nowrap}
 .pl-btn small{font-size:11px;font-weight:500}
-.pl-case{margin-top:24px;background:#fff;color:#333;display:grid;grid-template-columns:190px 1fr auto;gap:24px 36px;align-items:center;padding:26px 36px;box-shadow:0 24px 50px -30px rgba(0,40,90,.6)}
+.pl-case{margin-top:24px;background:#fff;color:#333;display:grid;grid-template-columns:190px 1fr auto;gap:24px 36px;align-items:center;padding:26px 36px;box-shadow:0 20px 44px -28px rgba(0,40,90,.35)}
 .pl-case .en{font-family:"Cormorant Garamond",serif;font-size:42px;line-height:1;letter-spacing:.12em;color:#1E86D2;margin:0}
 .pl-case h3{font-family:"Shippori Mincho",serif;font-weight:500;font-size:17px;color:#0F2F57;margin:6px 0 0}
 .pl-case ul{margin:0;padding:0;list-style:none}
@@ -252,7 +261,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})
 .pl-case time{font-family:"Cormorant Garamond",serif;font-size:17px;color:#4C9AD6;font-feature-settings:"lnum"}
 .pl-case .tg{font-size:11px;font-weight:700;color:#fff;background:#1E86D2;padding:2px 10px;justify-self:start}
 .pl-case .tt{font-weight:700;color:#0F2F57}
-.pl-note{text-align:right;font-size:12px;color:rgba(255,255,255,.9);margin:10px 0 0}
+.pl-note{text-align:right;font-size:12px;color:#5A6B80;margin:10px 0 0}
 @media (max-width:767px){
  .pl-hero{padding:16px 10px 28px}.pl-hero img{width:100%;object-position:0 30%;-webkit-mask-image:linear-gradient(90deg,#000 45%,rgba(0,0,0,.35) 100%);mask-image:linear-gradient(90deg,#000 45%,rgba(0,0,0,.35) 100%)}
  .pl-v{gap:7px}.pl-v span{font-size:20px;letter-spacing:.03em;padding:10px 7px}
@@ -630,8 +639,8 @@ document.querySelectorAll('.ft-tab').forEach(function(b){
   <div class="wrap">
     <div style="text-align:center"><h2 class="hd">インプラント治療症例<span class="en">Case</span></h2></div>
     <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px;margin-top:52px;align-items:stretch">
-      <a class="cs" href="https://kasuyashika.com/shourei/"><div class="cs-ph"><figure><img src="img/shourei_5_1.jpg" alt="骨造成、自家骨移植症例 治療前" loading="lazy"><figcaption>治療前</figcaption></figure><figure><img src="img/shourei_5_2.jpg" alt="骨造成、自家骨移植症例 治療後" loading="lazy"><figcaption>治療後</figcaption></figure><span class="tag">CASE 01</span></div><h3 class="mi">■ 骨造成・自家骨移植症例</h3><dl class="cs-dl"><dt>主訴</dt><dd>左下顎奥歯に歯を入れたい</dd><dt>治療内容</dt><dd>左下顎臼歯部に自家骨移植術を行い骨造成。3本のインプラントを埋入し、上部構造をセラミック冠で作製・装着。</dd><dt>治療期間</dt><dd>10か月</dd><dt>費用（総額）</dt><dd>1,375,000円（税込）</dd></dl><p class="cs-risk"><b>治療に伴うリスク</b>インプラント治療は自由診療です。外科治療のため、腫れ・痛みが出る可能性があります。細菌に感染すると失敗になることがあります（当院では滅菌操作を徹底しています）。治療後はインプラント周囲炎を防ぐため、丁寧なブラッシングと定期メンテナンスが必要です。</p></a>
-      <a class="cs" href="https://kasuyashika.com/shourei/"><div class="cs-ph"><figure><img src="img/shourei_4_1.jpg" alt="サイナスリフト症例 治療前" loading="lazy"><figcaption>治療前</figcaption></figure><figure><img src="img/shourei_4_2.jpg" alt="サイナスリフト症例 治療後" loading="lazy"><figcaption>治療後</figcaption></figure><span class="tag">CASE 02</span></div><h3 class="mi">■ サイナスリフト症例</h3><dl class="cs-dl"><dt>主訴</dt><dd>右上顎奥歯に歯を入れたい</dd><dt>治療内容</dt><dd>右上顎臼歯部にサイナスリフトを行い骨造成。3本のインプラントを埋入し、上部構造をセラミック冠で作製・装着。</dd><dt>治療期間</dt><dd>10か月</dd><dt>費用（総額）</dt><dd>1,375,000円（税込）</dd></dl><p class="cs-risk"><b>治療に伴うリスク</b>インプラント治療は自由診療です。外科治療のため、腫れ・痛みが出る可能性があります。細菌に感染すると失敗になることがあります（当院では滅菌操作を徹底しています）。治療後はインプラント周囲炎を防ぐため、丁寧なブラッシングと定期メンテナンスが必要です。</p></a>
+      <article class="cs"><div class="ba" style="--p:50%"><img src="img/shourei_5_2.jpg" alt="骨造成、自家骨移植症例 治療後" loading="lazy"><div class="ba-b"><img src="img/shourei_5_1.jpg" alt="骨造成、自家骨移植症例 治療前" loading="lazy"></div><span class="ba-t ba-tl">BEFORE</span><span class="ba-t ba-tr">AFTER</span><span class="ba-h" aria-hidden="true"></span><input type="range" min="0" max="100" value="50" aria-label="CASE 01 治療前と治療後の比較（左右に動かして見比べられます）"></div><h3 class="mi"><span class="cs-no">CASE 01</span>骨造成・自家骨移植症例</h3><dl class="cs-dl"><dt>主訴</dt><dd>左下顎奥歯に歯を入れたい</dd><dt>治療内容</dt><dd>左下顎臼歯部に自家骨移植術を行い骨造成。3本のインプラントを埋入し、上部構造をセラミック冠で作製・装着。</dd><dt>治療期間</dt><dd>10か月</dd><dt>費用（総額）</dt><dd>1,375,000円（税込）</dd></dl><p class="cs-risk"><b>治療に伴うリスク</b>インプラント治療は自由診療です。外科治療のため、腫れ・痛みが出る可能性があります。細菌に感染すると失敗になることがあります（当院では滅菌操作を徹底しています）。治療後はインプラント周囲炎を防ぐため、丁寧なブラッシングと定期メンテナンスが必要です。</p><div class="cs-more"><a class="more" href="https://kasuyashika.com/shourei/">この症例を詳しく見る ▸</a></div></article>
+      <article class="cs"><div class="ba" style="--p:50%"><img src="img/shourei_4_2.jpg" alt="サイナスリフト症例 治療後" loading="lazy"><div class="ba-b"><img src="img/shourei_4_1.jpg" alt="サイナスリフト症例 治療前" loading="lazy"></div><span class="ba-t ba-tl">BEFORE</span><span class="ba-t ba-tr">AFTER</span><span class="ba-h" aria-hidden="true"></span><input type="range" min="0" max="100" value="50" aria-label="CASE 02 治療前と治療後の比較（左右に動かして見比べられます）"></div><h3 class="mi"><span class="cs-no">CASE 02</span>サイナスリフト症例</h3><dl class="cs-dl"><dt>主訴</dt><dd>右上顎奥歯に歯を入れたい</dd><dt>治療内容</dt><dd>右上顎臼歯部にサイナスリフトを行い骨造成。3本のインプラントを埋入し、上部構造をセラミック冠で作製・装着。</dd><dt>治療期間</dt><dd>10か月</dd><dt>費用（総額）</dt><dd>1,375,000円（税込）</dd></dl><p class="cs-risk"><b>治療に伴うリスク</b>インプラント治療は自由診療です。外科治療のため、腫れ・痛みが出る可能性があります。細菌に感染すると失敗になることがあります（当院では滅菌操作を徹底しています）。治療後はインプラント周囲炎を防ぐため、丁寧なブラッシングと定期メンテナンスが必要です。</p><div class="cs-more"><a class="more" href="https://kasuyashika.com/shourei/">この症例を詳しく見る ▸</a></div></article>
       <a href="https://kasuyashika.com/shourei/" style="display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;background:#1574BD;color:#fff;min-height:290px;text-align:center"><span class="en" style="font-size:20px;color:#CFE6FA">Case List</span><span class="mi" style="font-size:25px;letter-spacing:.06em">症例一覧を見る</span><span style="font-size:14px">治療前後の写真と費用・期間を掲載</span><span style="font-size:22px" aria-hidden="true">▸</span></a>
     </div>
     <div style="margin-top:56px;max-width:860px;margin-left:auto;margin-right:auto">
@@ -929,5 +938,9 @@ footer nav{gap:0 36px!important}
 }
 </style>
 
+<script id="case-ba">
+// 治療前後スライダー：つまみの位置を変数 --p に反映する
+document.querySelectorAll('.ba input').forEach(function(r){function f(){r.parentNode.style.setProperty('--p',r.value+'%')}r.addEventListener('input',f);f()});
+</script>
 </body>
 </html>
