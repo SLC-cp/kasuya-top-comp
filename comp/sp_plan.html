@@ -85,14 +85,14 @@ p,li,summary{line-break:strict;text-wrap:pretty}
 .pl{position:relative;background:linear-gradient(160deg,#1E86D2 0%,#2E9BE2 45%,#55B6EE 100%);color:#fff;overflow:hidden}
 .pl *{box-sizing:border-box}
 .pl-flag{position:absolute;left:0;top:0;z-index:5;background:#E84A7F;color:#fff;font-size:12px;font-weight:700;padding:4px 12px}
-.pl-hero{position:relative;height:700px;overflow:hidden}
+.pl-hero{position:relative;height:470px;overflow:hidden}
 .pl-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
 .pl-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,100,175,.15) 0%,rgba(20,120,200,.35) 55%,rgba(20,125,205,.75) 100%),linear-gradient(180deg,transparent 70%,#1E86D2 100%)}
-.pl-v{position:absolute;z-index:2;right:max(40px,calc(50% - 540px));top:56px;display:flex;flex-direction:row-reverse;gap:16px}
-.pl-v span{writing-mode:vertical-rl;font-family:"Shippori Mincho",serif;font-weight:700;font-size:30px;letter-spacing:.12em;line-height:1;padding:20px 12px;box-shadow:0 14px 30px -16px rgba(0,40,80,.6)}
+.pl-v{position:absolute;z-index:2;right:max(40px,calc(50% - 540px));top:32px;display:flex;flex-direction:row-reverse;gap:10px}
+.pl-v span{writing-mode:vertical-rl;font-family:"Shippori Mincho",serif;font-weight:700;font-size:21px;letter-spacing:.06em;line-height:1;padding:14px 9px;box-shadow:0 14px 30px -16px rgba(0,40,80,.6)}
 .pl-v .a{background:rgba(255,255,255,.94);color:#0F2F57}
-.pl-v .b{background:#1574BD;color:#fff;margin-top:60px}
-.pl-v .c{background:rgba(255,255,255,.94);color:#0F2F57;margin-top:120px}
+.pl-v .b{background:#1574BD;color:#fff;margin-top:28px}
+.pl-v .c{background:rgba(255,255,255,.94);color:#0F2F57;margin-top:56px}
 .pl-v b{color:#1574BD;font-size:1.12em}.pl-v .b b{color:#FFE98A}
 .pl-in{position:relative;max-width:1160px;margin:0 auto;padding:0 40px 100px}
 .pl-ttl{text-align:center;font-family:"Shippori Mincho",serif;font-weight:500;font-size:36px;line-height:1.75;letter-spacing:.12em;margin:-10px 0 0;text-shadow:0 2px 14px rgba(0,50,110,.3)}
@@ -127,9 +127,9 @@ p,li,summary{line-break:strict;text-wrap:pretty}
 .pl-case .tt{font-weight:700;color:#0F2F57}
 .pl-note{text-align:right;font-size:12px;color:rgba(255,255,255,.9);margin:10px 0 0}
 @media (max-width:767px){
- .pl-hero{height:380px}
- .pl-v{top:20px;right:14px;gap:7px}.pl-v span{font-size:19px;padding:12px 7px}
- .pl-v .b{margin-top:34px}.pl-v .c{margin-top:68px}
+ .pl-hero{height:310px}
+ .pl-v{top:14px;right:12px;gap:6px}.pl-v span{font-size:14px;letter-spacing:.04em;padding:9px 6px}
+ .pl-v .b{margin-top:18px}.pl-v .c{margin-top:36px}
  .pl-in{padding:0 16px 56px}
  .pl-ttl{font-size:21px;letter-spacing:.06em;margin-top:8px}
  .pl-cards{grid-template-columns:1fr;gap:18px;margin-top:30px}
@@ -491,7 +491,7 @@ p,li,summary{line-break:strict;text-wrap:pretty}
 
 <!-- FOOTER -->
 <footer style="background:#0F2F57;color:#CFDDEC;padding:36px 20px 96px">
-  <img src="https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/logo.svg" alt="かすや歯科医院" style="filter:brightness(0) invert(1);height:44px;width:auto;display:block">
+  <img src="img/logo_white.svg" alt="かすや歯科医院" style="height:44px;width:auto;display:block">
   <nav aria-label="フッターメニュー" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;font-size:14px;margin-top:18px">
     <div><div class="mi" style="color:#fff;font-size:14.5px;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:4px">■ 治療を知る</div><a href="#reason" style="color:#CFDDEC;min-height:40px;display:flex;align-items:center">選ばれる理由</a><a href="#worry" style="color:#CFDDEC;min-height:40px;display:flex;align-items:center">お悩みから探す</a><a href="#feature" style="color:#CFDDEC;min-height:40px;display:flex;align-items:center">当院の治療</a><a href="#flow" style="color:#CFDDEC;min-height:40px;display:flex;align-items:center">治療の流れ</a></div>
     <div><div class="mi" style="color:#fff;font-size:14.5px;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:4px">■ 費用・ご相談</div><a href="#cost" style="color:#CFDDEC;min-height:40px;display:flex;align-items:center">費用と保証</a><a href="#consult" style="color:#CFDDEC;min-height:40px;display:flex;align-items:center">無料相談</a><a href="#faq" style="color:#CFDDEC;min-height:40px;display:flex;align-items:center">よくある質問</a></div>
