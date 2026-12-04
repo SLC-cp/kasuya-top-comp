@@ -40,6 +40,34 @@ summary{cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
 </style>
 
+<style id="ft-sitemap">
+/* フッター：サイトマップ */
+.ft{background:#0F2F57;color:#CFDDEC}
+.ft a{color:#CFDDEC}
+.ft a:hover{color:#fff;text-decoration:underline}
+.ft-top{display:flex;align-items:center;gap:20px 36px;flex-wrap:wrap}
+.ft-top address{font-style:normal;font-size:13.5px;line-height:1.8}
+.ft-tel .num{color:#fff;letter-spacing:.04em}
+.ft-tel small{display:block;font-size:12px;color:#9FB6CE}
+.ft-map h3{margin:0;color:#fff;font-size:14.5px;font-weight:500;letter-spacing:.04em;border-bottom:1px solid rgba(255,255,255,.35)}
+.ft-map ul{list-style:none;margin:0;padding:0}
+.ft-map li a{display:flex;gap:6px}
+.ft-map li a::before{content:"›";color:#7FA6CC;flex:none}
+.ft-sns{display:flex;gap:24px}
+</style>
+<style id="ft-sitemap-wide">
+.ft{padding:56px 0 36px}
+.ft-top{padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.2)}
+.ft-tel{margin-left:auto;text-align:right}
+.ft-tel .num{font-size:34px}
+.ft-map{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px 28px;margin-top:34px}
+.ft-map h3{padding-bottom:6px;margin-bottom:8px}
+.ft-map ul{font-size:13px;line-height:1.6}
+.ft-map li{padding:4px 0}
+.ft-bot{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.2);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:12.5px;color:#9FB6CE}
+/* タブレット幅では3列に */
+@media (max-width:1099px){.ft-map{grid-template-columns:repeat(3,minmax(0,1fr))}.ft-map>div:nth-child(2){grid-row:span 2}}
+</style>
 </head>
 <body>
 <div style="position:sticky;top:0;z-index:999;background:#fff6d6;color:#7a5600;font-size:12px;text-align:center;padding:4px 8px;border-bottom:1px solid #e8d48a;font-family:sans-serif">【制作中カンプ】かすや歯科医院 TOPページリニューアル案（確認用・実際のサイトではありません）</div>
@@ -696,20 +724,23 @@ document.querySelectorAll('.ft-tab').forEach(function(b){
 </section>
 
 <!-- FOOTER -->
-<footer style="background:#0F2F57;color:#CFDDEC;padding:56px 0 40px">
-  <div class="wrap" style="display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:center">
+<footer class="ft">
+  <div class="wrap ft-top">
     <img src="img/logo_white.svg" alt="かすや歯科医院" style="height:52px;width:auto;display:block">
-    <nav aria-label="フッターメニュー" style="display:grid;grid-template-columns:repeat(3,auto);gap:0 52px;font-size:14px;line-height:2.1">
-      <div><div class="mi" style="color:#fff;font-size:15px;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:4px;margin-bottom:6px">■ 治療を知る</div><a href="#reason" style="color:#CFDDEC;display:block">選ばれる理由</a><a href="#worry" style="color:#CFDDEC;display:block">お悩みから探す</a><a href="#feature" style="color:#CFDDEC;display:block">当院の治療</a><a href="#flow" style="color:#CFDDEC;display:block">治療の流れ</a></div>
-      <div><div class="mi" style="color:#fff;font-size:15px;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:4px;margin-bottom:6px">■ 費用・ご相談</div><a href="#cost" style="color:#CFDDEC;display:block">費用と保証</a><a href="#consult" style="color:#CFDDEC;display:block">無料相談</a><a href="#faq" style="color:#CFDDEC;display:block">よくある質問</a></div>
-      <div><div class="mi" style="color:#fff;font-size:15px;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:4px;margin-bottom:6px">■ 医院案内</div><a href="#doctor" style="color:#CFDDEC;display:block">院長紹介</a><a href="#case" style="color:#CFDDEC;display:block">症例</a><a href="#access" style="color:#CFDDEC;display:block">アクセス</a><a href="#" style="color:#CFDDEC;display:block">感染症対策・医療安全対策</a></div>
-    </nav>
-    <a href="tel:0528513788" class="num" style="color:#fff;font-size:34px;letter-spacing:.04em">052-851-3788</a>
+    <address>かすや歯科医院<br>〒467-0831 名古屋市瑞穂区惣作町3-67<br>休診日：日曜日・祝日（木曜は手術日のため一般診療は休診）</address>
+    <div class="ft-tel"><a href="tel:0528513788" class="num">052-851-3788</a><small>ご予約・ご相談はお電話で</small></div>
   </div>
-  <div class="wrap" style="margin-top:34px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:12.5px;color:#9FB6CE">
-    <div style="display:flex;gap:24px"><a href="#" style="color:#CFDDEC">Facebook</a><a href="#" style="color:#CFDDEC">Instagram</a><a href="#" style="color:#CFDDEC">LINE公式アカウント</a></div>
+  <nav class="wrap ft-map" aria-label="サイトマップ">
+    <div><h3 class="mi">当院について</h3><ul><li><a href="https://kasuyashika.com/">HOME</a></li><li><a href="https://kasuyashika.com/reason">選ばれる理由</a></li><li><a href="https://kasuyashika.com/reason#BUDGET">1歯35万円（税込38万5,000円）のわけ</a></li><li><a href="https://kasuyashika.com/reason#FEE">インプラント費用に対する考え</a></li><li><a href="https://kasuyashika.com/introduction">当院について</a></li></ul></div>
+    <div><h3 class="mi">治療の特長</h3><ul><li><a href="https://kasuyashika.com/treatment">治療の特長 一覧</a></li><li><a href="https://kasuyashika.com/causing">骨造成・骨移植</a></li><li><a href="https://kasuyashika.com/gingiva">インプラントを長期安定させるための歯肉について</a></li><li><a href="https://kasuyashika.com/regeneration">再生医療・CGF</a></li><li><a href="https://kasuyashika.com/immediate">抜歯即時インプラント埋入術</a></li><li><a href="https://kasuyashika.com/scanner">口腔内スキャナー</a></li></ul></div>
+    <div><h3 class="mi">インプラントについて</h3><ul><li><a href="https://kasuyashika.com/plastic">インプラント義歯</a></li><li><a href="https://kasuyashika.com/surgery">静脈内鎮静下手術</a></li><li><a href="https://kasuyashika.com/flowaround">インプラント治療の流れ</a></li><li><a href="https://kasuyashika.com/maker">インプラントメーカーについて</a></li></ul></div>
+    <div><h3 class="mi">症例・お悩みから探す</h3><ul><li><a href="https://kasuyashika.com/case">インプラント治療・症例コラム</a></li><li><a href="https://kasuyashika.com/shourei/">症例一覧</a></li><li><a href="https://kasuyashika.com/denture-problems">入れ歯が合わない・入れ歯にしたくない</a></li><li><a href="https://kasuyashika.com/damaged-teeth-treatment">歯がボロボロ・多くの歯を失った</a></li></ul></div>
+    <div><h3 class="mi">費用・医院案内</h3><ul><li><a href="https://kasuyashika.com/costs">費用・保証期間</a></li><li><a href="https://kasuyashika.com/qanda">よくある質問</a></li><li><a href="https://kasuyashika.com/access">アクセス</a></li><li><a href="https://kasuyashika.com/corona">感染症対策について</a></li><li><a href="https://kasuyashika.com/anzen">医療安全対策について</a></li><li><a href="https://kasuyashika.com/recruit">採用情報</a></li><li><a href="https://kasuyashika.com/contact">お問い合わせ</a></li></ul></div>
+  </nav>
+  <div class="wrap ft-bot">
+    <div class="ft-sns"><a href="https://www.facebook.com/kasuyadental/">Facebook</a><a href="https://www.instagram.com/kasuyashika/">Instagram</a><a href="https://lin.ee/hJ96ijU">LINE公式アカウント</a></div>
     <div>© かすや歯科医院</div>
-    <a href="#top" style="color:#CFDDEC">ページ先頭へ ▴</a>
+    <a href="#top">ページ先頭へ ▴</a>
   </div>
 </footer>
 
