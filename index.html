@@ -86,8 +86,9 @@ body{font-family:"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;background:#E9EEF
   function show(k,push){
     if(!V[k])k='pc';cur=k;
     btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v===k)});
-    if(fr.getAttribute('src')!==V[k].src)fr.src=V[k].src;
-    open.href=V[k].src;
+    // 古い表示が残らないよう、開くたびに末尾へ時刻を付けて最新版を読み込む
+    if(fr.dataset.k!==k){fr.dataset.k=k;fr.src=V[k].src+'?v='+Date.now();}
+    open.href=V[k].src+'?v='+Date.now();
     dev.style.marginLeft='';dev.style.marginBottom='';
     layout();
     if(push)history.replaceState(null,'','#'+k);
