@@ -61,7 +61,7 @@ fs.writeFileSync(path.join(D,'wp-custom.css'),'@import url("https://fonts.google
 @media (max-width:767px){#kt-ft .ftr-fix{position:fixed!important;left:0;right:0;bottom:0;z-index:999}body:has(#kt-ft){padding-bottom:68px}}
 `;
   fs.writeFileSync(path.join(D,'hf.css'),c);
-  const j=['header','footer'].map(n=>rd(path.join(P,n+'.js')).trim()).join('\n');
+  const j=['header','footer'].map(n=>rd(path.join(P,n+'.js')).trim()).join('\n').replace(/#kt-top /g,'#kt-ft ');
   fs.writeFileSync(path.join(D,'hf.js'),`(function(){
 ${j}
 /* 下層ページ：ログイン中は管理バーの下に固定。h1帯にはそのページの見出し（h1）の文言を出す（本文の h1 はヘッダーの下に隠れる位置にあるため） */

@@ -25,7 +25,7 @@
 })();
 // フッターのサイトマップ：スマホはアコーディオン（閉じた状態で開始）、PC・タブレットは常に開いた一覧にする
 (function(){
-  var ds=document.querySelectorAll('#kt-top .ft-map details');
+  var ds=document.querySelectorAll('#kt-ft .ft-map details');
   if(!ds.length)return;
   var mq=window.matchMedia('(max-width:767px)');
   function apply(){
