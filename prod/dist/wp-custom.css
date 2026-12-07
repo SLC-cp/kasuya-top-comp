@@ -21,6 +21,22 @@
 #kt-top a{color:#333;text-decoration:none}
 #kt-top button{font-family:inherit}
 
+/* --- 子テーマ（reset.css・nav.css）と Cocoon の指定が入り込むのを打ち消す ---
+   （テストページで実測して見つかったもの。カンプはブラウザ標準の値で作っている） */
+#kt-top{margin:0;font-weight:400;letter-spacing:normal;overflow-wrap:normal}
+#kt-top *{overflow-wrap:normal}
+#kt-top img{width:auto}                                   /* reset.css：img{width:100%} */
+#kt-top section{overflow:visible}                         /* reset.css：section{overflow:hidden} */
+#kt-top p{line-height:inherit}                            /* reset.css：p{line-height:2} */
+#kt-top li{margin:0}                                      /* Cocoon：.article ul li の余白 */
+#kt-top small{font-size:smaller;font-weight:inherit}      /* reset.css：small{font-size:90%} */
+#kt-top .b{font-weight:inherit}                           /* reset.css：.b{font-weight:bold} */
+#kt-top nav a,#kt-top nav p{display:revert;font-size:inherit;font-weight:inherit;letter-spacing:inherit;color:#333;transition:none}  /* nav.css */
+#kt-top table{width:auto;max-width:none;margin:0;border-collapse:separate;border-spacing:2px}
+#kt-top tr,#kt-top th,#kt-top td{background:none}         /* Cocoon：表の縞模様 */
+#kt-top th,#kt-top td{border:0;padding:1px;position:static}
+#kt-top th{font-weight:bold}
+
 /* --- 共通部品 --- */
 #kt-top .wrap{max-width:1160px;margin:0 auto;padding:0 40px}
 #kt-top .mi{font-family:"Shippori Mincho","Yu Mincho",serif;font-weight:500}
@@ -39,6 +55,9 @@
 #kt-top .btn:hover{color:#fff;background:#9F3E08}
 #kt-top .btnb{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#1574BD;color:#fff;font-weight:700;border-radius:3px;padding:0 30px;height:54px;font-size:16px}
 #kt-top .btnb:hover{color:#fff;background:#0F5F9F}
+/* Cocoon の .btn（枠線・行の高さ・ホバーで半透明）を打ち消す */
+#kt-top .btn{border:0;line-height:inherit;margin:0}
+#kt-top .btn:hover{opacity:1}
 #kt-top .more{display:inline-flex;align-items:center;gap:8px;font-size:14px;border-bottom:1px solid #1574BD;color:#1574BD;font-weight:700;padding-bottom:1px}
 #kt-top .tbl{border-collapse:collapse;width:100%;font-size:13.5px}
 #kt-top .tbl th,#kt-top .tbl td{padding:8px 3px;text-align:center;border-bottom:1px solid #C9DDF0;font-weight:400;background:none}
