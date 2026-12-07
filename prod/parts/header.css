@@ -6,7 +6,7 @@
 #kt-top .h1bar .hrs b{color:#1574BD;margin-right:6px}
 
 /* ---------- PCヘッダー（メガメニュー） ---------- */
-#kt-top .gh{position:relative;z-index:50;background:#fff;box-shadow:0 6px 16px -12px rgba(15,47,87,.35)}
+#kt-top .gh{position:sticky;top:0;z-index:60;background:#fff;box-shadow:0 6px 16px -12px rgba(15,47,87,.35)}
 #kt-top .gh-in{max-width:1360px;margin:0 auto;padding:0 40px;height:84px;display:flex;align-items:center;gap:24px}
 #kt-top .gh-logo img{height:46px;width:auto;max-width:none;display:block}
 #kt-top .hdr-gnav{height:100%;margin-left:auto}
@@ -130,3 +130,8 @@
   #kt-top .dr summary,#kt-top .dr .one{padding:15px 4px;font-size:15.5px}
   #kt-top .dr ul a{padding:11px 14px;font-size:14px}
 }
+
+/* ---------- 追従：ログイン中は管理バーの下に止める（管理バーは783px以上で高さ32px、601〜782pxで46px、600px以下はスクロールで消える） ---------- */
+body.admin-bar #kt-top :is(.gh,.th){top:32px}
+@media (max-width:782px){body.admin-bar #kt-top .th{top:46px}}
+@media (max-width:600px){body.admin-bar #kt-top .th{top:0}}

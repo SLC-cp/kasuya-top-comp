@@ -37,6 +37,47 @@ ${toLocal(body)}
 `);
 // WordPress の「カスタムCSS」欄に貼る版（先頭でWebフォントを読み込む）
 fs.writeFileSync(path.join(D,'wp-custom.css'),'@import url("https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap");\n'+css+'\n'+rd(path.join(P,'wp-only.css')));
+// ===== 下層ページ用（子テーマのヘッダー・フッターに入れる版）=====
+//   hf-header.html … tmp/header-container.php に入れる（h1帯の h1 は p に。下層ページは本文に h1 があるため）
+//   hf-footer.html … footer.php の旧 <footer> の代わりに入れる（アクセス欄＋フッター＋スマホ固定電話）
+//   hf.css / hf.js … 上の2つ用。#kt-top を :is(#kt-hd,#kt-ft) に置き換えて同じスタイルを使う
+{
+  const TP='https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/top/';
+  const SITE='https://kasuyashika.com/';
+  const abs=s=>s.replace(/(["'(])img\//g,'$1'+TP).replace(/href="#(?!top")/g,'href="'+SITE+'#');
+  const hh=rd(path.join(P,'header.html')).trim().replace(/<h1>/g,'<p class="h1">').replace(/<\/h1>/g,'</p>');
+  const fh=rd(path.join(P,'access.html')).trim()+'\n'+rd(path.join(P,'footer.html')).trim();
+  fs.writeFileSync(path.join(D,'hf-header.html'),abs(`<div id="kt-hd">\n${hh}\n</div>`)+'\n');
+  fs.writeFileSync(path.join(D,'hf-footer.html'),abs(`<div id="kt-ft">\n${fh}\n</div>`)+'\n');
+  let c=['base','header','access','footer'].map(n=>rd(path.join(P,n+'.css'))).join('\n');
+  c=c.replace(/\.h1bar h1/g,'.h1bar .h1').replace(/#kt-top/g,':is(#kt-hd,#kt-ft)').replace(/body\.admin-bar :is\(#kt-hd,#kt-ft\)/g,'body.admin-bar #kt-hd');
+  c+=`
+/* ===== 下層ページだけ：ヘッダー全体を追従（h1帯はスクロールで隠れ、その下のヘッダーが上に残る。top は hf.js で設定） ===== */
+#kt-hd{position:sticky;top:-34px;z-index:1000}
+#kt-hd :is(.gh,.th){position:relative!important;top:auto!important}
+:is(#kt-hd,#kt-ft) .h1bar .h1{margin:0}
+#kt-ft{clear:both}
+/* スマホの固定電話ボタン：下層ページではフッターが短いので画面下に固定し、そのぶん本文の下に余白をとる */
+@media (max-width:767px){#kt-ft .ftr-fix{position:fixed!important;left:0;right:0;bottom:0;z-index:999}body:has(#kt-ft){padding-bottom:68px}}
+`;
+  fs.writeFileSync(path.join(D,'hf.css'),c);
+  const j=['header','footer'].map(n=>rd(path.join(P,n+'.js')).trim()).join('\n');
+  fs.writeFileSync(path.join(D,'hf.js'),`(function(){
+${j}
+/* 下層ページ：h1帯の高さぶん上にずらして止める（ログイン中は管理バーの下） */
+(function(){
+  var hd=document.getElementById('kt-hd');if(!hd)return;
+  var hb=hd.querySelector('.h1bar');
+  function upd(){
+    var ab=document.getElementById('wpadminbar');
+    var abh=(ab&&getComputedStyle(ab).position==='fixed')?ab.offsetHeight:0;
+    hd.style.top=(abh-(hb?hb.offsetHeight:0))+'px';
+  }
+  upd();window.addEventListener('resize',upd);window.addEventListener('load',upd);
+})();
+})();
+`);
+}
 // 使っている画像を dist/img/top にまとめる（子テーマの img/top/ へアップロードする分）
 const used=[...new Set((body.match(/["'(]img\/([^"')?]+)/g)||[]).map(s=>s.slice(5)))];
 const ID=path.join(D,'img','top');fs.rmSync(path.join(D,'img'),{recursive:true,force:true});fs.mkdirSync(ID,{recursive:true});
