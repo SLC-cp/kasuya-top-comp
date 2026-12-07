@@ -49,3 +49,14 @@
 - 画像：子テーマ `wp-content/themes/cocoon-child-master/img/top/` にFTPでアップロード（24点）。本文・CSSの `[tp]/img/top/` を `https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/top/` に置き換えて貼り付け。
 - 旧TOPのバックアップ：非公開ページ post=7569、post=2 のリビジョン、リポジトリの `backup/2026-12-07_top-before/`。
 - テストページ post=7560 はゴミ箱へ移動、メディアライブラリの `top2026_` 画像23点は削除済み（2026-12-07）。
+
+## 8. 下層ページのヘッダー・フッター（2026-12-07）
+- 子テーマの `tmp/header-container.php` と `footer.php` を書き換え（管理画面のテーマファイルエディター）。
+  - 先頭で `$GLOBALS['kt_hf']` を決め、true のページだけ新デザイン（`dist/hf-header.html`／`hf-footer.html`／`hf.css`／`hf.js` を埋め込み）。元のコードは `else` 側にそのまま残している。
+  - TOP（フロントページ）とページタイプ「本文のみ」のページは対象外（TOPは本文側に新ヘッダー・フッターがある）。
+  - **現在は管理者（ログイン中）にだけ表示**。全員に出すときは条件の `current_user_can('manage_options')` を `true` にする。
+- 下層の新ヘッダーは旧ヘッダーと同じく画面上部に固定（各テンプレートが旧ヘッダーの高さぶん上に余白をとっているため）。h1帯にはそのページの h1 の文言を表示。
+- フッターの上に「アクセス・診療時間」欄（TOPと同じ）を表示。旧フッター（アクセス欄・スマホ下部メニュー含む）は出さない。
+- TOPもPCヘッダーを追従（sticky）に変更。
+- 変更前のPHP：非公開ページ post=7595「【バックアップ】子テーマPHP（2026-12-07 ヘッダー・フッター変更前）」（header-container.php／footer.php／functions.php／footer-javascript.php）。
+- 元に戻す：上のバックアップの中身をテーマファイルエディターで貼り戻す（または条件を `false` にすれば旧ヘッダー・フッターに戻る）。
