@@ -26,8 +26,9 @@
 #kt-top{margin:0;font-weight:400;letter-spacing:normal;overflow-wrap:normal}
 #kt-top *{overflow-wrap:normal}
 #kt-top img{width:auto}                                   /* reset.css：img{width:100%} */
-#kt-top section{overflow:visible}                         /* reset.css：section{overflow:hidden} */
-#kt-top p{line-height:inherit}                            /* reset.css：p{line-height:2} */
+#kt-top section{overflow:visible;padding:0}              /* reset.css：section{overflow:hidden;padding:5rem 0} */
+#kt-top p{line-height:inherit;font-size:inherit}          /* reset.css：p{line-height:2} ／ style.css（TOP用）：1199px以下で body p{font-size:1.4rem} */
+#kt-top :is(em,cite,address,dfn,var){font-style:italic}  /* reset.css：font-style:normal */
 #kt-top li{margin:0}                                      /* Cocoon：.article ul li の余白 */
 #kt-top small{font-size:smaller;font-weight:inherit}      /* reset.css：small{font-size:90%} */
 #kt-top .b{font-weight:inherit}                           /* reset.css：.b{font-weight:bold} */
