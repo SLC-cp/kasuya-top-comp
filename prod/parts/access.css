@@ -1,0 +1,58 @@
+/* アクセス・診療時間：左に地図と外観写真、右に青地の医院情報 */
+#kt-top #access{background:#EAF3FB;padding:100px 0 110px}
+#kt-top #access .ac-ttl{text-align:center}
+#kt-top #access .ac-body{display:flex;gap:44px;margin-top:52px;align-items:stretch;flex-wrap:wrap}
+#kt-top #access .ac-left{flex:1 1 520px;display:flex;flex-direction:column;gap:20px}
+#kt-top #access .ac-map{height:320px;background:#D4DFEA}
+#kt-top #access .ac-map iframe{border:0;display:block;width:100%;height:100%;margin:0}
+#kt-top #access .ac-photo{width:100%;height:190px;object-fit:cover;object-position:50% 40%;display:block}
+/* 医院情報（青地・白文字） */
+#kt-top #access .ac-info{flex:1 1 460px;background:#1574BD;color:#fff;padding:40px 40px 34px}
+#kt-top #access .ac-name{font-size:24px;letter-spacing:.08em}
+#kt-top #access .ac-addr{margin:10px 0 0;font-size:15px}
+/* 最寄り駅（2列）＋駐車場 */
+#kt-top #access .ac-sts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+#kt-top #access .ac-st{border:1px solid rgba(255,255,255,.4);padding:10px 14px;display:flex;justify-content:space-between;align-items:center}
+#kt-top #access .ac-st-l{font-size:11.5px;color:#CFE6FA;line-height:1.5}
+#kt-top #access .ac-st-n{font-size:17px}
+#kt-top #access .ac-st-w{display:flex;align-items:flex-end;gap:2px}
+#kt-top #access .ac-st-w span{font-size:12px;padding-bottom:4px}
+#kt-top #access .ac-st-w .num{font-size:36px;padding-bottom:0}
+#kt-top #access .ac-park{grid-column:1 / -1;background:rgba(255,255,255,.14);padding:8px 14px;font-size:14px;text-align:center}
+/* 診療時間の表（白文字・半透明の罫線） */
+#kt-top #access .ac-tb{margin-top:22px;color:#fff}
+#kt-top #access .ac-tb th,#kt-top #access .ac-tb td{border-color:rgba(255,255,255,.4);color:#fff}
+#kt-top #access .ac-tb .ac-tl{text-align:left}
+#kt-top #access .ac-note{margin:10px 0 0;font-size:12.5px;color:#DCE8F5}
+#kt-top #access .ac-tel{display:block;background:#fff;text-align:center;font-size:36px;letter-spacing:.05em;padding:12px 0;margin-top:22px}
+
+/* --- タブレット（地図・情報は縦に並ぶ） --- */
+@media (max-width:1279px){
+  #kt-top #access{padding:72px 0 76px}
+  #kt-top #access .ac-body{gap:24px}
+}
+
+/* --- スマホ --- */
+@media (max-width:767px){
+  #kt-top #access{padding:56px 0 60px}
+  #kt-top #access .ac-body{display:block;margin-top:28px}
+  #kt-top #access .ac-left{display:block}
+  #kt-top #access .ac-map{height:200px}
+  #kt-top #access .ac-photo{height:150px;margin-top:12px}
+  #kt-top #access .ac-info{padding:26px 20px 22px;margin-top:12px}
+  #kt-top #access .ac-name{font-size:20px;letter-spacing:.06em}
+  #kt-top #access .ac-addr{margin-top:6px;font-size:14px}
+  #kt-top #access .ac-sts{gap:8px;margin-top:12px}
+  #kt-top #access .ac-st{padding:8px 10px}
+  #kt-top #access .ac-st-l{font-size:10.5px;line-height:1.4}
+  #kt-top #access .ac-st-n{font-size:14px}
+  #kt-top #access .ac-st:nth-child(4) .ac-st-n{font-size:13px}
+  #kt-top #access .ac-st-w{gap:1px}
+  #kt-top #access .ac-st-w span{font-size:10px;padding-bottom:3px}
+  #kt-top #access .ac-st-w .num{font-size:28px}
+  #kt-top #access .ac-park{padding:6px 10px;font-size:13px}
+  #kt-top #access .ac-tb{margin-top:16px;font-size:11.5px}
+  #kt-top #access .ac-note{margin-top:8px;font-size:11.5px}
+  /* スマホは画面下に固定の電話ボタンがあるため、ここの電話番号は出さない */
+  #kt-top #access .ac-tel{display:none}
+}

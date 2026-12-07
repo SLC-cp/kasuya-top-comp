@@ -1,0 +1,100 @@
+/* ---------- 実績・技術・金額（PC） ---------- */
+#kt-top #pillars{position:relative;background:linear-gradient(160deg,#D9ECFA 0%,#E8F3FC 50%,#F4F9FE 100%);color:#13305A;overflow:hidden}
+/* 上部：手術写真＋縦書きのコピー3本 */
+#kt-top #pillars .pl-hero{position:relative;overflow:hidden;display:flex;justify-content:flex-end;padding:36px max(40px,calc(50% - 540px)) 48px}
+#kt-top #pillars .pl-hero img{position:absolute;left:0;top:0;width:66%;max-width:none;height:100%;object-fit:cover;object-position:0 30%;-webkit-mask-image:linear-gradient(90deg,#000 55%,transparent 98%);mask-image:linear-gradient(90deg,#000 55%,transparent 98%)}
+#kt-top #pillars .pl-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 72%,#D9ECFA 100%);pointer-events:none}
+#kt-top #pillars .pl-v{position:relative;z-index:2;display:flex;flex-direction:row-reverse;align-items:flex-start;gap:14px}
+#kt-top #pillars .pl-v span{writing-mode:vertical-rl;font-family:"Shippori Mincho","Yu Mincho",serif;font-weight:700;font-size:31px;letter-spacing:.04em;line-height:1;padding:16px 12px;box-shadow:0 14px 30px -16px rgba(0,40,80,.6)}
+#kt-top #pillars .pl-v .a{background:rgba(255,255,255,.94);color:#0F2F57}
+#kt-top #pillars .pl-v .b{background:#1574BD;color:#fff;margin-top:26px}
+#kt-top #pillars .pl-v .c{background:rgba(255,255,255,.94);color:#0F2F57;margin-top:52px}
+#kt-top #pillars .pl-v b{color:#1574BD;font-size:1.12em}
+#kt-top #pillars .pl-v .b b{color:#FFE98A}
+/* 本文エリア */
+#kt-top #pillars .pl-in{position:relative;max-width:1160px;margin:0 auto;padding:0 40px 100px}
+#kt-top #pillars .pl-ttl{text-align:center;font-family:"Shippori Mincho","Yu Mincho",serif;font-weight:500;font-size:36px;line-height:1.75;letter-spacing:.12em;margin:-10px 0 0;color:#13305A}
+#kt-top #pillars .pl-ttl em{font-style:normal;font-size:1.2em;color:#1574BD}
+/* 3枚のカード */
+#kt-top #pillars .pl-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:52px}
+#kt-top #pillars .pl-card{background:#fff;color:#333;padding:18px 18px 28px;display:flex;flex-direction:column;box-shadow:0 20px 44px -28px rgba(0,40,90,.35)}
+#kt-top #pillars .pl-card .ph{aspect-ratio:16/10;overflow:hidden}
+#kt-top #pillars .pl-card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+#kt-top #pillars .pl-card .lb{margin:18px 0 0;text-align:center;font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;font-size:16px;letter-spacing:.14em;color:#4C9AD6}
+#kt-top #pillars .pl-card h3{margin:2px 0 0;text-align:center;font-family:"Shippori Mincho","Yu Mincho",serif;font-weight:500;font-size:19px;line-height:1.6;color:#1574BD;padding-bottom:16px;min-height:5.2em;display:flex;flex-direction:column;justify-content:center;border-bottom:1px solid #D6E6F4}
+#kt-top #pillars .pl-card h3 b{font-size:1.25em;color:#A67C2E}
+#kt-top #pillars .pl-card .pl-tax{font-size:.75em}
+#kt-top #pillars .pl-card p.t{margin:16px 0 0;font-size:15px;line-height:2;flex:1}
+#kt-top #pillars .pl-mk{background:linear-gradient(transparent 62%,#CFE6FB 62%);font-weight:700;color:#0F2F57}
+#kt-top #pillars .pl-more{margin-top:18px;align-self:center;font-size:14px;font-weight:700;color:#1574BD;border-bottom:1px solid #1574BD}
+/* 院長の経歴 */
+#kt-top #pillars .pl-doc{margin-top:32px;background:#fff;color:#333;display:grid;grid-template-columns:180px 1fr auto;gap:32px;align-items:center;padding:26px 36px;box-shadow:0 20px 44px -28px rgba(0,40,90,.35)}
+#kt-top #pillars .pl-doc img{width:180px;height:180px;object-fit:cover;object-position:50% 15%;display:block}
+#kt-top #pillars .pl-doc .en{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:16px;color:#4C9AD6;letter-spacing:.14em;margin:0}
+#kt-top #pillars .pl-doc .nm{font-family:"Shippori Mincho","Yu Mincho",serif;font-size:26px;color:#0F2F57;letter-spacing:.14em;margin:2px 0 10px}
+#kt-top #pillars .pl-doc .nm small{font-size:14px;color:#666;margin-right:10px;letter-spacing:.06em}
+#kt-top #pillars .pl-doc ul{display:grid;gap:4px}
+#kt-top #pillars .pl-doc li{font-size:15px;padding-left:18px;position:relative}
+#kt-top #pillars .pl-doc li::before{content:"";position:absolute;left:0;top:.75em;width:7px;height:7px;background:#1574BD;transform:rotate(45deg)}
+#kt-top #pillars .pl-btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;background:#1574BD;color:#fff;font-weight:700;padding:14px 30px;font-size:15px;line-height:1.4;white-space:nowrap}
+
+/* ---------- タブレット（横向きの並び＝3列カードが基本） ---------- */
+@media (max-width:1279px){
+  #kt-top #pillars .pl-hero{padding:28px 24px 36px}
+  #kt-top #pillars .pl-hero img{width:72%}
+  #kt-top #pillars .pl-v{gap:10px}
+  #kt-top #pillars .pl-v span{font-size:25px;padding:13px 9px;letter-spacing:.04em}
+  #kt-top #pillars .pl-v .b{margin-top:20px}
+  #kt-top #pillars .pl-v .c{margin-top:40px}
+  #kt-top #pillars .pl-in{padding:0 32px 72px}
+  #kt-top #pillars .pl-ttl{font-size:26px;letter-spacing:.08em;margin-top:0}
+  #kt-top #pillars .pl-cards{gap:18px;margin-top:36px}
+  #kt-top #pillars .pl-card{padding:16px 16px 24px}
+  #kt-top #pillars .pl-card .lb{margin-top:14px}
+  #kt-top #pillars .pl-card h3{font-size:18px;min-height:4.6em;padding-bottom:10px}
+  #kt-top #pillars .pl-card p.t{margin-top:10px;font-size:14.5px;line-height:1.9}
+  /* リンクは右寄せ */
+  #kt-top #pillars .pl-more{align-self:flex-end;margin-top:10px}
+  #kt-top #pillars .pl-doc{grid-template-columns:150px 1fr auto;gap:14px 24px;padding:22px 26px}
+  #kt-top #pillars .pl-doc img{width:150px;height:150px}
+  #kt-top #pillars .pl-doc .nm{font-size:22px}
+  #kt-top #pillars .pl-doc li{font-size:14px}
+  #kt-top #pillars .pl-btn{justify-self:center;padding:12px 40px}
+}
+
+/* ---------- タブレット縦向き：カードを横長（写真左・文章右）にして1列 ---------- */
+@media (max-width:899px){
+  #kt-top #pillars .pl-cards{grid-template-columns:1fr}
+  #kt-top #pillars .pl-card{display:grid;grid-template-columns:250px 1fr;grid-template-rows:auto auto 1fr auto;column-gap:26px;padding:18px 24px 18px 18px}
+  #kt-top #pillars .pl-card .ph{grid-row:1/5;aspect-ratio:auto;height:100%;min-height:200px}
+  #kt-top #pillars .pl-card .lb{margin-top:4px;text-align:left}
+  #kt-top #pillars .pl-card h3{text-align:left;min-height:0;font-size:19px}
+  #kt-top #pillars .pl-more{align-self:start;justify-self:end}
+  #kt-top #pillars .pl-doc{grid-template-columns:130px 1fr}
+  #kt-top #pillars .pl-doc img{width:130px;height:130px}
+  #kt-top #pillars .pl-btn{grid-column:1/-1}
+}
+
+/* ---------- スマホ（タブレットの指定を打ち消す） ---------- */
+@media (max-width:767px){
+  #kt-top #pillars .pl-hero{padding:16px 10px 28px}
+  #kt-top #pillars .pl-hero img{width:100%;object-position:0 30%;-webkit-mask-image:linear-gradient(90deg,#000 45%,rgba(0,0,0,.35) 100%);mask-image:linear-gradient(90deg,#000 45%,rgba(0,0,0,.35) 100%)}
+  #kt-top #pillars .pl-v{gap:7px}
+  #kt-top #pillars .pl-v span{font-size:20px;letter-spacing:.03em;padding:10px 7px}
+  #kt-top #pillars .pl-v .b{margin-top:16px}
+  #kt-top #pillars .pl-v .c{margin-top:32px}
+  #kt-top #pillars .pl-in{padding:0 16px 56px}
+  #kt-top #pillars .pl-ttl{font-size:21px;letter-spacing:.06em;margin-top:8px}
+  #kt-top #pillars .pl-cards{grid-template-columns:1fr;gap:18px;margin-top:30px}
+  #kt-top #pillars .pl-card{display:flex;padding:18px 18px 28px;column-gap:normal}
+  #kt-top #pillars .pl-card .ph{grid-row:auto;aspect-ratio:16/10;height:auto;min-height:0}
+  #kt-top #pillars .pl-card .lb{margin-top:18px;text-align:center}
+  #kt-top #pillars .pl-card h3{text-align:center;font-size:19px;min-height:5.2em;padding-bottom:16px}
+  #kt-top #pillars .pl-card p.t{margin-top:16px;font-size:15px;line-height:2}
+  #kt-top #pillars .pl-more{align-self:center;justify-self:auto;margin-top:18px}
+  #kt-top #pillars .pl-doc{grid-template-columns:96px 1fr;gap:16px;padding:20px}
+  #kt-top #pillars .pl-doc img{width:96px;height:96px}
+  #kt-top #pillars .pl-doc .nm{font-size:20px}
+  #kt-top #pillars .pl-doc li{font-size:13.5px}
+  #kt-top #pillars .pl-btn{grid-column:1/-1;justify-self:stretch;padding:14px 30px}
+}

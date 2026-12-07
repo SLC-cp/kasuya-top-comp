@@ -1,0 +1,78 @@
+/* 院長紹介（PC：写真帯＋白い箱。院長の写真は箱の右に重ねる） */
+#kt-top #doctor{position:relative;padding-bottom:100px}
+/* 上の写真帯 */
+#kt-top #doctor .dc-hero{position:relative;height:340px;overflow:hidden;background:#0F2F57}
+#kt-top #doctor .dc-hero img{position:absolute;top:0;width:50%;height:100%;max-width:none;object-fit:cover;display:block}
+#kt-top #doctor .dc-hero-l{left:0;object-position:50% 50%}
+#kt-top #doctor .dc-hero-r{right:0;object-position:50% 40%}
+#kt-top #doctor .dc-hero-ov{position:absolute;inset:0;background:rgba(10,45,90,.38)}
+#kt-top #doctor .dc-hero-en{position:absolute;left:0;right:0;top:92px;text-align:center;font-size:48px;letter-spacing:.2em;color:#CFE6FA}
+#kt-top #doctor .dc-hero-ja{position:absolute;left:0;right:0;top:162px;text-align:center;font-size:19px;letter-spacing:.2em;color:#fff}
+/* 白い箱（カンプは content-box で min-height:480px＋上下余白116px＝596px） */
+#kt-top #doctor .dc-wrap{position:relative;margin-top:-90px}
+#kt-top #doctor .dc-box{position:relative;background:#fff;padding:60px 60px 56px;display:flex;gap:46px;min-height:596px;overflow:hidden;box-shadow:0 0 0 1px #E1ECF6}
+/* 左の縦書き飾り */
+#kt-top #doctor .dc-deco{position:relative;flex:0 0 150px;height:420px}
+#kt-top #doctor .dc-deco-h{position:absolute;left:0;top:60px;width:56px;height:360px}
+#kt-top #doctor .dc-deco-bg,#kt-top #doctor .dc-deco-in{position:absolute;left:38px;top:0;width:108px;height:380px}
+#kt-top #doctor .dc-deco-bg{background:#D6E8F8}
+#kt-top #doctor .dc-deco-in{display:flex;align-items:center;justify-content:center}
+#kt-top #doctor .dc-deco-in p{writing-mode:vertical-rl;font-size:30px;letter-spacing:.18em;line-height:1.6;white-space:nowrap}
+/* 文章 */
+#kt-top #doctor .dc-txt{flex:1;max-width:440px;position:relative}
+#kt-top #doctor .dc-ttl{font-size:28px;line-height:1.65;letter-spacing:.05em;width:542px}
+#kt-top #doctor .dc-name{margin-top:16px;font-size:19px}
+#kt-top #doctor .dc-name span{font-size:13px;margin-left:12px;color:#555}
+#kt-top #doctor .dc-lead{margin-top:12px;font-size:15px;line-height:1.95}
+#kt-top #doctor .dc-acc{margin-top:20px;background:#F1F7FD;padding:12px 18px}
+#kt-top #doctor .dc-acc summary{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:14.5px;cursor:pointer;list-style:none}
+#kt-top #doctor .dc-acc summary::-webkit-details-marker{display:none}
+#kt-top #doctor .dc-acc-ic{font-size:22px;line-height:1}
+#kt-top #doctor .dc-acc p{margin-top:8px;font-size:13.5px}
+#kt-top #doctor .dc-btn{margin-top:24px}
+/* 院長の写真（斜めに切って箱の右に重ねる） */
+#kt-top #doctor .dc-photo{position:absolute;right:1px;top:135px;z-index:2;width:438px;height:458px}
+#kt-top #doctor .dc-photo img{width:100%;height:100%;object-fit:cover;object-position:15% 50%;clip-path:polygon(34% 0,100% 0,100% 100%,0 100%);display:block}
+#kt-top #doctor .dc-photo-h{display:none}
+
+/* タブレット（横・縦共通）：写真は箱の下に回す */
+@media (max-width:1279px){
+  #kt-top #doctor{padding-bottom:72px}
+  #kt-top #doctor .dc-hero{height:280px}
+  #kt-top #doctor .dc-hero-en{font-size:34px;top:78px;letter-spacing:.14em}
+  #kt-top #doctor .dc-hero-ja{top:132px}
+  #kt-top #doctor .dc-wrap{margin-top:-70px}
+  #kt-top #doctor .dc-box{min-height:0;flex-wrap:wrap;gap:28px 32px;padding:40px 36px}
+  #kt-top #doctor .dc-deco{flex:0 0 130px;height:380px}
+  #kt-top #doctor .dc-txt{max-width:none;flex:1 1 0}
+  #kt-top #doctor .dc-ttl{width:auto;font-size:24px}
+  #kt-top #doctor .dc-photo{position:static;width:100%;height:320px;flex:0 0 100%}
+  #kt-top #doctor .dc-photo img{clip-path:none;object-position:30% 40%}
+}
+
+/* スマホ：飾りは消し、写真は本文と「院内の安全管理」の間に置く */
+@media (max-width:767px){
+  #kt-top #doctor{padding-bottom:56px}
+  #kt-top #doctor .dc-hero{height:250px}
+  #kt-top #doctor .dc-hero-r{object-position:50% 50%}
+  #kt-top #doctor .dc-hero-ov{background:rgba(10,45,90,.42)}
+  #kt-top #doctor .dc-hero-en{top:64px;font-size:27px;letter-spacing:.12em}
+  #kt-top #doctor .dc-hero-ja{top:152px;font-size:14px}
+  #kt-top #doctor .dc-wrap{margin-top:-50px}
+  #kt-top #doctor .dc-box{display:flex;flex-direction:column;flex-wrap:nowrap;gap:0;padding:28px 20px 24px;overflow:visible}
+  #kt-top #doctor .dc-deco{display:none}
+  /* 文章の箱をほどいて、写真を途中に差し込めるようにする */
+  #kt-top #doctor .dc-txt{display:contents}
+  #kt-top #doctor .dc-ttl{font-size:22px;letter-spacing:.04em}
+  #kt-top #doctor .dc-name{margin-top:12px;font-size:17px}
+  #kt-top #doctor .dc-name span{font-size:12px;margin-left:10px}
+  #kt-top #doctor .dc-lead{margin-top:8px;font-size:14px;line-height:inherit}
+  #kt-top #doctor .dc-photo{order:1;position:relative;top:auto;right:auto;flex:none;width:auto;height:210px;margin-top:14px;overflow:hidden;z-index:auto}
+  #kt-top #doctor .dc-photo img{position:absolute;right:0;bottom:0;max-width:none;width:270px;height:210px;object-position:15% 50%;clip-path:polygon(34% 0,100% 0,100% 100%,0 100%)}
+  #kt-top #doctor .dc-photo-h{display:block;position:absolute;left:0;bottom:0;width:60px;height:150px}
+  #kt-top #doctor .dc-acc{order:2;margin-top:14px;padding:10px 16px}
+  #kt-top #doctor .dc-acc summary{font-size:14px;min-height:32px}
+  #kt-top #doctor .dc-acc-ic{font-size:20px}
+  #kt-top #doctor .dc-acc p{margin-top:6px;font-size:13px}
+  #kt-top #doctor .dc-btn{order:2;margin-top:16px}
+}

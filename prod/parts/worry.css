@@ -1,0 +1,45 @@
+/* --- 5 お悩みから選ぶ（左に縦書き見出し・右に2×2のカード） --- */
+#kt-top #worry{padding:110px 0}
+#kt-top #worry .wr-in{display:flex;gap:56px;align-items:flex-start}
+/* 縦書きの見出し：斜線の帯と水色の帯を重ねる */
+#kt-top #worry .wr-head{position:relative;flex:0 0 170px;height:560px}
+#kt-top #worry .wr-hatch{position:absolute;left:0;top:75px;width:70px;height:525px}
+#kt-top #worry .wr-bg{position:absolute;left:46px;top:0;width:120px;height:585px;background:#D6E8F8}
+#kt-top #worry .wr-ttl{position:absolute;left:46px;top:-2px;width:120px;height:578px;writing-mode:vertical-rl;font-size:38px;letter-spacing:.2em;line-height:1.35;color:#333;display:flex;align-items:center;justify-content:center;padding:0}
+/* カード2×2 */
+#kt-top #worry .wr-list{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+#kt-top #worry .wr-card{display:flex;flex-direction:column;padding:34px 32px 30px}
+#kt-top #worry .wr-no{font-size:20px}
+#kt-top #worry .wr-h3{margin-top:6px;font-size:23px;line-height:1.6}
+#kt-top #worry .wr-txt{margin-top:10px;font-size:14.5px}
+#kt-top #worry .wr-more{margin-top:auto;padding-top:14px;text-align:right}
+
+/* タブレット（横・縦共通）：縦書きの見出しを横書きにして上に置く */
+@media (max-width:1279px){
+  #kt-top #worry{padding-top:72px;padding-bottom:76px}
+  #kt-top #worry .wr-in{flex-direction:column;gap:28px}
+  #kt-top #worry .wr-head{flex:none;height:auto;width:100%}
+  #kt-top #worry .wr-hatch,#kt-top #worry .wr-bg{display:none}
+  #kt-top #worry .wr-ttl{position:static;width:auto;height:auto;writing-mode:horizontal-tb;font-size:32px;letter-spacing:.1em}
+  #kt-top #worry .wr-list{width:100%;gap:18px}
+  #kt-top #worry .wr-card{padding:26px 24px 22px}
+  #kt-top #worry .wr-h3{font-size:20px}
+}
+
+/* スマホ：見出しを横長の帯に、カードは縦1列 */
+@media (max-width:767px){
+  #kt-top #worry{padding:56px 0}
+  #kt-top #worry .wr-in{display:block}
+  #kt-top #worry .wr-head{height:96px;margin:0 0 20px}
+  #kt-top #worry .wr-hatch{display:block;left:0;top:14px;width:100%;height:82px}
+  #kt-top #worry .wr-bg{display:block;left:18px;right:0;top:0;width:auto;height:82px}
+  #kt-top #worry .wr-ttl{position:absolute;left:18px;right:0;top:0;height:82px;flex-direction:column;font-size:25px;letter-spacing:.1em;line-height:1.5;text-align:center}
+  #kt-top #worry .wr-list{display:flex;flex-direction:column;gap:14px}
+  #kt-top #worry .wr-card{display:block;padding:22px 22px 18px}
+  #kt-top #worry .wr-no{font-size:16px}
+  #kt-top #worry .wr-h3{margin-top:2px;font-size:19px}
+  #kt-top #worry .wr-txt{margin-top:6px;font-size:13.5px}
+  #kt-top #worry .wr-more{margin-top:8px;padding-top:0}
+  /* カンプの .more は枠線込みで高さ33px（base.css は32px）なので合わせる */
+  #kt-top #worry .more{min-height:33px}
+}

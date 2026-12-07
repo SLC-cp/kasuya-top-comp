@@ -1,0 +1,33 @@
+/* 治療の流れ（PC：6列＋横の点線） */
+#kt-top #flow{padding:100px 0 104px}
+#kt-top #flow .fl-head{text-align:center}
+#kt-top #flow .fl-body{position:relative;margin-top:60px}
+#kt-top #flow .fl-line{position:absolute;left:5%;right:5%;top:30px;height:0;border-top:2px dotted #9CC4E4}
+#kt-top #flow .fl-list{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;position:relative;text-align:center}
+#kt-top #flow .fl-no{width:60px;height:60px;border-radius:50%;background:#1574BD;color:#fff;font-size:30px;display:flex;align-items:center;justify-content:center;margin:0 auto}
+#kt-top #flow h3{margin:16px 0 0;font-size:19px;color:#1574BD}
+#kt-top #flow p{margin:6px 0 0;font-size:13.5px;line-height:1.75;text-align:left}
+
+/* タブレット横向き（900〜1279px）：6列のまま詰める */
+@media (max-width:1279px){
+  #kt-top #flow{padding:72px 0 76px}
+  #kt-top #flow .fl-list{gap:16px}
+  #kt-top #flow h3{font-size:16px}
+}
+/* タブレット縦向き：3列×2段、点線は消す */
+@media (max-width:899px){
+  #kt-top #flow .fl-line{display:none}
+  #kt-top #flow .fl-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 24px}
+  #kt-top #flow h3{font-size:19px}
+}
+/* スマホ：縦1列（番号左・文章右）＋縦の点線 */
+@media (max-width:767px){
+  #kt-top #flow{padding:56px 0}
+  #kt-top #flow .fl-body{margin-top:30px}
+  #kt-top #flow .fl-line{display:block;left:23px;right:auto;top:24px;bottom:24px;width:0;height:auto;border-top:0;border-left:2px dotted #9CC4E4}
+  #kt-top #flow .fl-list{display:flex;flex-direction:column;gap:22px;text-align:left}
+  #kt-top #flow .fl-list li{display:flex;gap:16px}
+  #kt-top #flow .fl-no{flex:0 0 48px;width:48px;height:48px;font-size:24px;margin:0}
+  #kt-top #flow h3{margin:2px 0 0;font-size:18px}
+  #kt-top #flow p{margin:2px 0 0;line-height:inherit}
+}

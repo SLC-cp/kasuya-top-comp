@@ -1,0 +1,63 @@
+/* ---------- フッター：サイトマップ（基本＝PC） ---------- */
+#kt-top .ft{background:#0F2F57;color:#CFDDEC;padding:56px 0 36px}
+#kt-top .ft a{color:#CFDDEC}
+#kt-top .ft a:hover{color:#fff;text-decoration:underline}
+/* ロゴ・住所・電話 */
+#kt-top .ft-top{display:flex;align-items:center;gap:20px 36px;flex-wrap:wrap;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.2)}
+#kt-top .ftr-logo{height:52px;width:auto;display:block}
+#kt-top .ft-top address{font-style:normal;font-size:13.5px;line-height:1.8}
+#kt-top .ft-tel{margin-left:auto;text-align:right}
+#kt-top .ft-tel .num{color:#fff;letter-spacing:.04em;font-size:34px}
+#kt-top .ft-tel small{display:block;font-size:12px;color:#9FB6CE}
+/* サイトマップ：PC・タブレットは常に開いた状態（開閉はJSで制御）で5列に並べる */
+#kt-top .ft-map{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px 28px;margin-top:34px}
+#kt-top .ft-map summary{display:block;list-style:none;cursor:default}
+#kt-top .ft-map summary::-webkit-details-marker{display:none}
+#kt-top .ft-map h3{margin:0 0 8px;padding-bottom:6px;color:#fff;font-size:14.5px;font-weight:500;letter-spacing:.04em;border-bottom:1px solid rgba(255,255,255,.35)}
+#kt-top .ft-map ul{list-style:none;margin:0;padding:0;font-size:13px;line-height:1.6}
+#kt-top .ft-map li{padding:4px 0}
+#kt-top .ft-map li a{display:flex;gap:6px}
+#kt-top .ft-map li a::before{content:"›";color:#7FA6CC;flex:none}
+/* 最下段：SNS・コピーライト・先頭へ */
+#kt-top .ft-bot{margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.2);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:12.5px;color:#9FB6CE}
+#kt-top .ft-sns{display:flex;gap:24px}
+/* スマホ専用の固定電話ボタン（PC・タブレットでは出さない） */
+#kt-top .ftr-fix{display:none}
+
+/* ---------- タブレット：サイトマップの行間をなくす ---------- */
+@media (max-width:1279px){
+  #kt-top .ft-map{gap:0 36px}
+}
+/* 幅が狭いタブレットでは3列に（2列目は縦に2行分使う） */
+@media (max-width:1099px){
+  #kt-top .ft-map{grid-template-columns:repeat(3,minmax(0,1fr))}
+  #kt-top .ft-map>details:nth-child(2){grid-row:span 2}
+}
+
+/* ---------- スマホ：縦積み＋サイトマップはアコーディオン ---------- */
+@media (max-width:767px){
+  #kt-top .ft{padding:32px 20px 96px}
+  #kt-top .ft .wrap{padding:0}
+  #kt-top .ft-top{flex-direction:column;align-items:flex-start;gap:12px;padding-bottom:0;border-bottom:0}
+  #kt-top .ftr-logo{height:44px}
+  #kt-top .ft-top address{font-size:13px}
+  #kt-top .ft-tel{margin-left:0;text-align:left}
+  #kt-top .ft-tel .num{font-size:28px}
+  #kt-top .ft-map{display:block;margin-top:22px;border-top:1px solid rgba(255,255,255,.25)}
+  #kt-top .ft-map>details:nth-child(2){grid-row:auto}
+  #kt-top .ft-map details{border-bottom:1px solid rgba(255,255,255,.25)}
+  #kt-top .ft-map summary{display:flex;align-items:center;justify-content:space-between;min-height:50px;cursor:pointer}
+  #kt-top .ft-map summary::after{content:"＋";color:#7FA6CC;font-size:16px}
+  #kt-top .ft-map details[open] summary::after{content:"－"}
+  #kt-top .ft-map h3{margin:0;padding-bottom:0;border:0;font-size:14.5px}
+  #kt-top .ft-map ul{padding:0 0 12px;font-size:14px;line-height:inherit}
+  #kt-top .ft-map li{padding:0}
+  #kt-top .ft-map li a{min-height:40px;align-items:center}
+  /* SNSを1段目、コピーライトと「ページ先頭へ」を2段目に */
+  #kt-top .ft-bot{margin-top:18px;padding-top:0;border-top:0;gap:8px 0;align-items:stretch;font-size:12px}
+  #kt-top .ft-sns{flex:0 0 100%;font-size:13px}
+  #kt-top .ft-sns a{min-height:36px;display:flex;align-items:center}
+  /* 画面下に固定する電話ボタン */
+  #kt-top .ftr-fix{display:block;position:sticky;bottom:0;background:#fff;padding:8px 12px;box-shadow:0 -2px 14px rgba(15,47,87,.16)}
+  #kt-top .ftr-fix .btn{min-height:52px;font-size:16px}
+}

@@ -1,0 +1,61 @@
+/* 治療の特徴（PC：左にタブ縦並び・右にパネル）
+   ※フッターが .ft-〜 のクラスを使うため、必ず #feature の中に限定する */
+#kt-top #feature{background:#EAF3FB;padding:100px 0 104px}
+#kt-top #feature .fe-head{text-align:center}
+#kt-top #feature .fe-body{display:flex;gap:36px;margin-top:52px;align-items:stretch}
+/* タブ */
+#kt-top #feature .fe-tabs{flex:0 0 330px;display:flex;flex-direction:column;gap:8px}
+#kt-top #feature .ft-tab{appearance:none;-webkit-appearance:none;margin:0;border:0;border-radius:0;box-shadow:none;width:auto;min-height:44px;padding:17px 22px;font-size:15px;font-weight:400;line-height:inherit;letter-spacing:normal;text-align:left;cursor:pointer;background:#fff;color:#1574BD}
+#kt-top #feature .ft-tab:focus-visible{outline:2px solid #1574BD;outline-offset:2px}
+#kt-top #feature .ft-tab[aria-selected="true"]{background:#1574BD;color:#fff;font-weight:700}
+/* パネル（PC・タブレットは選択中のタブ＝.is-sel だけ表示） */
+#kt-top #feature .fe-panels{flex:1;min-width:0;display:flex;flex-direction:column}
+#kt-top #feature .fe-acc{display:none}
+#kt-top #feature .ft-panel{display:none;flex:1;padding:44px 46px;gap:36px;align-items:center}
+#kt-top #feature .ft-panel.is-sel{display:flex}
+#kt-top #feature .fe-txt{flex:1}
+#kt-top #feature .ft-panel h3{font-size:27px;line-height:1.6}
+#kt-top #feature .ft-panel p{margin-top:12px;font-size:15px}
+#kt-top #feature .fe-more{margin-top:18px}
+/* 「この治療について」を span で分けたため、.more の gap で隙間が空かないようにする */
+#kt-top #feature .fe-more .more{gap:0}
+#kt-top #feature .ft-panel img{flex:0 0 230px;width:230px;height:210px;object-fit:cover;display:block}
+
+/* タブレット横向き（900〜1279px）：タブは左に縦並びのまま幅を詰める */
+@media (max-width:1279px){
+  #kt-top #feature{padding:72px 0 76px}
+  #kt-top #feature .fe-body{gap:20px;margin-top:40px}
+  #kt-top #feature .fe-tabs{flex:0 0 250px}
+  #kt-top #feature .ft-tab{display:flex;align-items:center;justify-content:flex-start;padding:12px 16px;font-size:14px}
+  #kt-top #feature .ft-panel{padding:32px;gap:28px}
+  #kt-top #feature .ft-panel h3{font-size:23px}
+  #kt-top #feature .ft-panel img{flex:0 0 200px;width:200px;height:200px}
+}
+/* タブレット縦向き：タブを上に横並び（折り返しあり） */
+@media (max-width:899px){
+  #kt-top #feature .fe-body{flex-direction:column}
+  #kt-top #feature .fe-tabs{flex:none;flex-direction:row;flex-wrap:wrap}
+  #kt-top #feature .ft-tab{flex:1 1 auto;white-space:nowrap;justify-content:center}
+}
+
+/* スマホ：アコーディオン（開いているもの＝.is-open を表示。複数開ける） */
+@media (max-width:767px){
+  #kt-top #feature{padding:56px 0}
+  #kt-top #feature .fe-body{display:block;margin-top:28px}
+  #kt-top #feature .fe-tabs{display:none}
+  #kt-top #feature .fe-panels{display:block}
+  #kt-top #feature .fe-acc{appearance:none;-webkit-appearance:none;margin:8px 0 0;border:0;border-radius:0;box-shadow:none;width:100%;display:flex;justify-content:space-between;align-items:center;gap:0;min-height:72px;padding:12px 18px;background:#fff;color:#1574BD;font-size:15px;font-weight:400;line-height:inherit;letter-spacing:normal;text-align:left;cursor:pointer}
+  /* 開閉ボタンの高さ：カンプは content-box の min-height:48px＋上下余白24px＝72px */
+  #kt-top #feature .fe-acc:first-child{margin-top:0}
+  #kt-top #feature .fe-acc:focus-visible{outline:2px solid #1574BD;outline-offset:-2px}
+  #kt-top #feature .fe-acc-ic::before{content:"＋";font-size:20px}
+  #kt-top #feature .fe-acc[aria-expanded="true"]{background:#1574BD;color:#fff;font-weight:700}
+  #kt-top #feature .fe-acc[aria-expanded="true"] .fe-acc-ic::before{content:"－"}
+  #kt-top #feature .ft-panel,#kt-top #feature .ft-panel.is-sel{display:none}
+  #kt-top #feature .ft-panel.is-open{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:16px 18px 18px;clip-path:none;border-bottom:4px solid #1574BD}
+  #kt-top #feature .fe-txt{flex:none}
+  #kt-top #feature .ft-panel h3{display:none}
+  #kt-top #feature .ft-panel img{order:-1;flex:none;width:100%;height:150px}
+  #kt-top #feature .ft-panel p{margin-top:10px;font-size:14px}
+  #kt-top #feature .fe-more{margin-top:6px}
+}

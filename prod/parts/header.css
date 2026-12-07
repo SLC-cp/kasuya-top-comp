@@ -1,0 +1,132 @@
+/* ---------- h1帯（PC：h1＋相談受付時間を横並び） ---------- */
+#kt-top .h1bar{background:#EAF3FB;border-bottom:1px solid #D6E6F4}
+#kt-top .h1bar-in{max-width:1360px;margin:0 auto;padding:0 40px;height:34px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+#kt-top .h1bar h1{margin:0;font-size:12.5px;line-height:1.85;font-weight:500;color:#0F2F57;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#kt-top .h1bar .hrs{margin:0;font-size:12px;color:#4A5766;white-space:nowrap}
+#kt-top .h1bar .hrs b{color:#1574BD;margin-right:6px}
+
+/* ---------- PCヘッダー（メガメニュー） ---------- */
+#kt-top .gh{position:relative;z-index:50;background:#fff;box-shadow:0 6px 16px -12px rgba(15,47,87,.35)}
+#kt-top .gh-in{max-width:1360px;margin:0 auto;padding:0 40px;height:84px;display:flex;align-items:center;gap:24px}
+#kt-top .gh-logo img{height:46px;width:auto;max-width:none;display:block}
+#kt-top .hdr-gnav{height:100%;margin-left:auto}
+#kt-top .gnav{display:flex;align-items:stretch;height:100%;margin:0;padding:0}
+#kt-top .gnav>li{list-style:none;position:static;display:flex}
+#kt-top .gnav>li>a{display:flex;align-items:center;gap:6px;padding:0 12px;font-size:14.5px;font-weight:700;color:#0F2F57;position:relative;white-space:nowrap}
+/* ホバー時の下線 */
+#kt-top .gnav>li>a::after{content:"";position:absolute;left:12px;right:12px;bottom:18px;height:2px;background:#1574BD;transform:scaleX(0);transition:transform .2s}
+#kt-top .gnav>li:hover>a::after{transform:scaleX(1)}
+#kt-top .gnav>li>a .ar{width:7px;height:7px;border-right:2px solid #4C9AD6;border-bottom:2px solid #4C9AD6;transform:rotate(45deg);margin-top:-4px}
+/* メガメニュー：ヘッダー幅いっぱいに開く */
+#kt-top .gnav .mega{position:absolute;left:0;right:0;top:100%;background:#fff;border-top:3px solid #1574BD;box-shadow:0 20px 30px -20px rgba(15,47,87,.45);opacity:0;visibility:hidden;transition:.18s}
+#kt-top .gnav>li:hover .mega,#kt-top .gnav>li:focus-within .mega{opacity:1;visibility:visible}
+#kt-top .mega-in{max-width:1160px;margin:0 auto;padding:28px 40px 32px;display:grid;grid-template-columns:240px 1fr;gap:40px}
+#kt-top .mega-ttl{margin:0;font-family:"Shippori Mincho",serif;font-size:22px;color:#0F2F57;font-weight:500}
+#kt-top .mega-ttl+p{margin:6px 0 0;font-size:13px;color:#555;line-height:1.7}
+#kt-top .mega ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:4px 28px;align-content:start}
+#kt-top .mega li a{display:block;padding:10px 0 10px 16px;border-bottom:1px solid #E1ECF7;font-size:14.5px;position:relative}
+#kt-top .mega li a::before{content:"";position:absolute;left:0;top:50%;width:6px;height:6px;border-top:2px solid #1574BD;border-right:2px solid #1574BD;transform:translateY(-50%) rotate(45deg)}
+#kt-top .mega li a:hover{color:#1574BD}
+#kt-top .gh-cta{display:flex;align-items:center;gap:12px;margin-left:8px}
+#kt-top .gh-tel{line-height:1.2;text-align:right}
+#kt-top .gh-tel small{display:block;font-size:11px;color:#555}
+#kt-top .gh-tel a{font-family:"Shippori Mincho",serif;font-size:24px;color:#1574BD;letter-spacing:.02em;font-feature-settings:"lnum"}
+
+/* ---------- 相談ボタン：無料相談（主役）＋LINE（控えめ）。PC・タブレット共通 ---------- */
+#kt-top .cta-c{display:flex;align-items:center;gap:10px;height:52px;padding:0 14px;background:#B8480A;color:#fff!important;border-radius:2px;box-shadow:0 8px 16px -10px rgba(184,72,10,.8);transition:background .2s}
+#kt-top .cta-c:hover{background:#9F3E08}
+#kt-top .cta-c svg{flex:none;width:24px;height:24px}
+#kt-top .cta-c span{display:flex;flex-direction:column;line-height:1.3;font-weight:700;font-size:15.5px;letter-spacing:.08em}
+#kt-top .cta-c small{font-size:10.5px;font-weight:500;letter-spacing:.04em;color:#FFE3CF}
+#kt-top .cta-c i{font-style:normal;font-size:20px;line-height:1;margin-left:6px;padding-left:10px;border-left:1px solid rgba(255,255,255,.35);opacity:.9}
+#kt-top .cta-l{display:flex;align-items:center;gap:7px;height:52px;padding:0 14px;border:1px solid #06C755;border-radius:2px;background:#fff;color:#0A8F3C!important;font-weight:700;font-size:13.5px;letter-spacing:.04em;line-height:1.25;transition:background .2s}
+#kt-top .cta-l:hover{background:#EEFAF2}
+#kt-top .cta-l svg{flex:none;width:24px;height:24px}
+#kt-top .cta-c,#kt-top .cta-l,#kt-top .gh-tel{flex:none;white-space:nowrap}
+
+/* カンプは content-box（最大幅＋左右余白、枠線ぶん高くなる）なので合わせる */
+#kt-top .h1bar-in,#kt-top .gh-in,#kt-top .mega-in,#kt-top .cta-l,#kt-top .gnav .ar{box-sizing:content-box}
+
+/* ---------- タブレット・スマホ用ヘッダーとメニューパネル（PCでは隠す） ---------- */
+#kt-top .th,#kt-top .dr,#kt-top .dr-bg{display:none}
+
+/* 1520px未満：メニューの間隔を詰めて、ボタン類が窮屈にならないようにする（PCヘッダーのみ） */
+@media (max-width:1519px){
+  #kt-top .gh-in{gap:14px;padding:0 24px}
+  #kt-top .gnav>li>a{padding:0 8px;font-size:14px}
+  #kt-top .gnav>li>a::after{left:8px;right:8px}
+  #kt-top .gh-cta{gap:10px;margin-left:0}
+  #kt-top .gh-tel a{font-size:21px}
+  #kt-top .gh .cta-c{padding:0 16px}
+  #kt-top .gh .cta-c i{display:none}
+}
+
+/* ---------- タブレット（横・縦共通）：PCヘッダーを隠し、上に固定するヘッダー＋ハンバーガーに切り替え ---------- */
+@media (max-width:1279px){
+  #kt-top .gh{display:none}
+  /* h1帯：h1だけを折り返して表示 */
+  #kt-top .h1bar{padding:6px 24px}
+  #kt-top .h1bar-in{display:block;max-width:none;margin:0;padding:0;height:auto}
+  #kt-top .h1bar h1{font-size:12px;line-height:1.5;letter-spacing:.02em;white-space:normal;overflow:visible}
+  #kt-top .h1bar .hrs{display:none}
+
+  #kt-top .th{position:sticky;top:0;z-index:60;height:76px;background:#fff;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 12px 0 24px;box-shadow:0 6px 14px -12px rgba(15,47,87,.4)}
+  #kt-top .hdr-logo img{height:48px;width:auto;max-width:none;display:block}
+  #kt-top .th-r{display:flex;align-items:center;gap:10px}
+  #kt-top .th-tel{display:flex;flex-direction:column;align-items:flex-end;line-height:1.2;color:#1574BD}
+  #kt-top .th-tel b{display:flex;align-items:center;gap:4px;font-family:"Shippori Mincho",serif;font-size:24px;font-weight:600;letter-spacing:.03em}
+  #kt-top .th-tel small{font-size:10.5px;color:#555}
+  /* メニュー・電話のアイコンボタン */
+  #kt-top .sh-ic{all:unset;box-sizing:border-box;width:58px;height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10.5px;font-weight:700;color:#1574BD;cursor:pointer}
+  #kt-top .sh-ic svg{width:22px;height:22px}
+  #kt-top .sh-ic .bars{display:flex;flex-direction:column;gap:5px;margin-bottom:2px}
+  #kt-top .sh-ic .bars span{display:block;width:24px;height:2px;background:#1574BD;transition:.2s}
+  #kt-top .th.open .bars span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  #kt-top .th.open .bars span:nth-child(2){opacity:0}
+  #kt-top .th.open .bars span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  /* 電話アイコンはスマホだけ */
+  #kt-top .th .hdr-tel-ic{display:none}
+
+  /* メニュー：右側から出るパネル（背景は半透明で暗くする） */
+  #kt-top .dr-bg{display:block;position:fixed;inset:0;z-index:58;background:rgba(15,47,87,.35);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+  #kt-top .dr-bg.open{opacity:1;visibility:visible}
+  #kt-top .dr{display:block;position:fixed;right:0;left:auto;top:76px;bottom:0;z-index:59;width:min(420px,100%);margin:0;background:#fff;overflow-y:auto;padding:8px 20px 40px;transform:translateX(100%);visibility:hidden;transition:transform .25s,visibility .25s;box-shadow:-8px 0 24px -12px rgba(15,47,87,.4)}
+  #kt-top .dr.open{transform:none;visibility:visible}
+  #kt-top .dr details{border-bottom:1px solid #D6E6F4}
+  #kt-top .dr summary,#kt-top .dr .one{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:16px 4px;font-weight:700;font-size:16px;color:#0F2F57;cursor:pointer}
+  #kt-top .dr summary::-webkit-details-marker{display:none}
+  #kt-top .dr summary::after{content:"＋";color:#1574BD;font-weight:500}
+  #kt-top .dr details[open] summary::after{content:"－"}
+  #kt-top .dr .one{border-bottom:1px solid #D6E6F4}
+  #kt-top .dr .one::after{content:"›";color:#1574BD;font-size:20px;line-height:1}
+  #kt-top .dr ul{margin:0 0 12px;padding:0;list-style:none;background:#F1F7FD}
+  #kt-top .dr ul a{display:block;padding:12px 14px;font-size:14.5px;border-bottom:1px solid #fff}
+  #kt-top .dr-cta{display:grid;gap:10px;margin-top:20px}
+  #kt-top .dr-cta a{display:flex;align-items:center;justify-content:center;height:54px;border-radius:3px;color:#fff;font-weight:700;font-size:15.5px}
+  #kt-top .dr-cta .hdr-dr-tel{background:#B8480A}
+  #kt-top .dr-cta .hdr-dr-line{background:#06C755}
+  #kt-top .dr-hrs{margin:12px 0 0;font-size:12px;color:#555;text-align:center;line-height:1.7}
+}
+
+/* ---------- タブレット縦向き：電話番号を隠し、ボタンだけにする ---------- */
+@media (max-width:899px){
+  #kt-top .th-tel{display:none}
+}
+
+/* ---------- スマホ：ロゴ＋電話アイコン＋メニューだけの低いヘッダー ---------- */
+@media (max-width:767px){
+  #kt-top .h1bar{padding:5px 14px}
+  #kt-top .h1bar h1{font-size:10.5px}
+  #kt-top .th{height:60px;gap:0;padding:0 6px 0 14px}
+  #kt-top .hdr-logo img{height:38px}
+  #kt-top .th-r{gap:4px}
+  #kt-top .th .cta-c,#kt-top .th .cta-l{display:none}
+  #kt-top .th .hdr-tel-ic{display:flex}
+  #kt-top .sh-ic{width:50px;height:50px;gap:2px;font-size:9.5px}
+  #kt-top .sh-ic .bars span{width:22px}
+  /* メニュー：画面幅いっぱいのパネル（背景の暗幕はなし） */
+  #kt-top .dr-bg{display:none}
+  #kt-top .dr{left:0;right:0;top:60px;width:auto;padding:8px 16px 120px;box-shadow:none}
+  #kt-top .dr summary,#kt-top .dr .one{padding:15px 4px;font-size:15.5px}
+  #kt-top .dr ul a{padding:11px 14px;font-size:14px}
+}

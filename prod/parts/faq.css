@@ -1,0 +1,40 @@
+/* よくある質問：開閉できるQ&A（details/summary） */
+#kt-top #faq{padding:100px 0 90px}
+#kt-top #faq .fq-in{max-width:960px}
+#kt-top #faq .fq-ttl{text-align:center}
+#kt-top #faq .fq-list{display:flex;flex-direction:column;gap:14px;margin-top:48px}
+#kt-top #faq .fq-item{padding:22px 36px;margin:0}
+/* 質問行：左にQマーク＋質問、右に開閉記号 */
+#kt-top #faq .fq-q{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:17px;cursor:pointer;list-style:none;padding:0;margin:0;background:none}
+#kt-top #faq .fq-q::-webkit-details-marker{display:none}
+#kt-top #faq .fq-q::marker{content:""}
+#kt-top #faq .fq-qt{display:flex;align-items:center;gap:14px}
+#kt-top #faq .fq-mk{flex:none;width:36px;height:36px;border-radius:50%;background:#1574BD;color:#fff;font-size:20px;display:flex;align-items:center;justify-content:center}
+/* 開閉記号：閉じている時は「＋」、開いている時は「－」 */
+#kt-top #faq .fq-ic{flex:none;font-size:24px;line-height:1}
+#kt-top #faq .fq-ic::before{content:"＋"}
+#kt-top #faq .fq-item[open] .fq-ic::before{content:"－"}
+#kt-top #faq .fq-a{margin:12px 0 0 50px;font-size:15px}
+#kt-top #faq .fq-more{text-align:center;margin-top:32px}
+
+/* --- タブレット --- */
+@media (max-width:1279px){
+  #kt-top #faq{padding:72px 0 76px;scroll-margin-top:90px}
+  #kt-top #faq .fq-item{padding:20px 26px}
+  #kt-top #faq .fq-q{font-size:16px;gap:12px}
+}
+
+/* --- スマホ --- */
+@media (max-width:767px){
+  #kt-top #faq{padding:56px 0 48px;scroll-margin-top:0}
+  #kt-top #faq .fq-list{gap:12px;margin-top:28px}
+  #kt-top #faq .fq-item{padding:14px 18px}
+  #kt-top #faq .fq-q{gap:10px;font-size:14.5px;min-height:36px}
+  #kt-top #faq .fq-qt{gap:10px}
+  #kt-top #faq .fq-mk{width:30px;height:30px;font-size:16px}
+  #kt-top #faq .fq-ic{font-size:20px}
+  #kt-top #faq .fq-a{margin:8px 0 0 40px;font-size:13.5px}
+  #kt-top #faq .fq-more{margin-top:18px}
+  /* カンプは .more の高さ＝32px＋下線1px（content-box）のため合わせる */
+  #kt-top #faq .fq-more .more{min-height:33px}
+}

@@ -1,0 +1,76 @@
+/* 症例：治療前後をドラッグで見比べるスライダー＋主訴・内容・期間・費用・リスク
+   （医療広告ガイドライン上、写真の近くに主訴・治療内容・期間・費用・リスクを必ず表示） */
+#kt-top #case{padding:100px 0 104px}
+#kt-top #case .cs-ttl{text-align:center}
+/* 症例カードの並び（PCは2列） */
+#kt-top #case .cs-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:52px;align-items:stretch}
+
+#kt-top #case .cs{display:flex;flex-direction:column;color:#333}
+/* 比較スライダー本体：--p（つまみ位置）はJSで書き換える */
+#kt-top #case .ba{position:relative;aspect-ratio:3/2;overflow:hidden;background:#eee;user-select:none;-webkit-user-select:none}
+#kt-top #case .ba img{position:absolute;inset:0;width:100%;max-width:none;height:100%!important;object-fit:cover;display:block;pointer-events:none}
+#kt-top #case .ba-b{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+#kt-top #case .ba-t{position:absolute;top:0;background:rgba(255,255,255,.92);color:#13305A;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:12.5px;letter-spacing:.12em;padding:3px 10px;pointer-events:none}
+#kt-top #case .ba-tl{left:0}
+#kt-top #case .ba-tr{right:0}
+/* 境目の白い線 */
+#kt-top #case .ba::before{content:"";position:absolute;top:0;bottom:0;left:var(--p);width:2px;margin-left:-1px;background:#fff;z-index:2;pointer-events:none;box-shadow:0 0 6px rgba(0,0,0,.25)}
+/* つまみ（左右の三角つき） */
+#kt-top #case .ba-h{position:absolute;top:50%;left:var(--p);z-index:3;width:46px;height:46px;margin:-23px 0 0 -23px;background:#1574BD;border:2px solid #fff;box-shadow:0 4px 12px rgba(0,30,70,.35);pointer-events:none}
+#kt-top #case .ba-h::before,#kt-top #case .ba-h::after{content:"";position:absolute;top:50%;margin-top:-6px;border:6px solid transparent}
+#kt-top #case .ba-h::before{left:8px;border-right:7px solid #fff;border-left:0}
+#kt-top #case .ba-h::after{right:8px;border-left:7px solid #fff;border-right:0}
+/* 操作用の透明なスライダー（全面に重ねる） */
+#kt-top #case .ba input{position:absolute;inset:0;z-index:4;width:100%;height:100%;margin:0;padding:0;border:0;opacity:0;cursor:ew-resize;touch-action:pan-y;-webkit-appearance:none;appearance:none;background:none}
+#kt-top #case .ba:focus-within .ba-h{outline:3px solid #FFE98A;outline-offset:2px}
+
+/* 症例タイトル */
+#kt-top #case .cs h3{margin:16px 0 0;font-size:19px;line-height:1.6;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#kt-top #case .cs-no{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:14px;letter-spacing:.1em;color:#fff;background:#1574BD;padding:2px 10px;line-height:1.5}
+/* 主訴・治療内容・期間・費用の表 */
+#kt-top #case .cs-tb{width:100%;border-collapse:collapse;margin:12px 0 0;font-size:14px;line-height:1.7;border:0;border-top:1px solid #C9DDF0}
+#kt-top #case .cs-tb th,#kt-top #case .cs-tb td{border:0;border-bottom:1px solid #C9DDF0;padding:10px 14px;vertical-align:top;text-align:left;background:none;font-size:inherit;line-height:inherit}
+#kt-top #case .cs-tb th{box-sizing:content-box;width:7em;background:#EEF5FC;color:#13305A;font-weight:700;white-space:nowrap}
+#kt-top #case .cs-tb td{font-weight:400;color:#333}
+#kt-top #case .cs-tb tr:last-child td{font-weight:700;color:#13305A}
+/* リスク表記 */
+#kt-top #case .cs-risk{margin:10px 0 0;padding:8px 12px;background:#F3F6F9;font-size:12px;line-height:1.7;color:#555}
+#kt-top #case .cs-risk b{display:block;color:#333;font-size:12.5px}
+#kt-top #case .cs-more{margin-top:auto;padding-top:12px;text-align:right}
+
+/* 「症例一覧を見る」ボタン */
+#kt-top #case .cs-all{margin-top:44px;text-align:center}
+#kt-top #case .cs-btn{display:inline-grid;grid-template-columns:1fr auto;align-items:center;column-gap:18px;min-width:420px;background:#1574BD;color:#fff;padding:16px 30px;text-align:left;box-shadow:0 10px 24px -14px rgba(0,40,90,.6)}
+#kt-top #case .cs-btn span{font-size:20px;letter-spacing:.08em}
+#kt-top #case .cs-btn small{grid-row:2;font-size:12.5px;color:#DCEBF8}
+#kt-top #case .cs-btn i{grid-row:1/3;grid-column:2;font-style:normal;font-size:18px}
+#kt-top #case .cs-btn:hover{background:#0F5F9E;color:#fff}
+
+/* --- タブレット --- */
+@media (max-width:1279px){
+  #kt-top #case{padding:72px 0 76px}
+  #kt-top #case .cs-list{gap:18px;margin-top:40px}
+  #kt-top #case .cs h3{font-size:16.5px}
+}
+
+/* --- スマホ：1列に --- */
+@media (max-width:767px){
+  #kt-top #case{padding:56px 0}
+  #kt-top #case .cs-list{display:flex;flex-direction:column;gap:24px;margin-top:30px}
+  #kt-top #case .ba-t{font-size:11px;padding:3px 8px}
+  #kt-top #case .ba-h{width:40px;height:40px;margin:-20px 0 0 -20px}
+  #kt-top #case .ba-h::before{left:6px}
+  #kt-top #case .ba-h::after{right:6px}
+  #kt-top #case .cs h3{margin-top:12px;font-size:17px}
+  #kt-top #case .cs-no{font-size:13px}
+  #kt-top #case .cs-tb{font-size:13.5px}
+  #kt-top #case .cs-tb th,#kt-top #case .cs-tb td{padding:9px 10px}
+  #kt-top #case .cs-tb th{width:6.2em}
+  #kt-top #case .cs-risk{font-size:11.5px}
+  #kt-top #case .cs-risk b{font-size:12px}
+  /* カンプは .more の高さ＝32px＋下線1px（content-box）のため合わせる */
+  #kt-top #case .cs-more .more{min-height:33px}
+  #kt-top #case .cs-all{margin-top:28px}
+  #kt-top #case .cs-btn{min-width:100%;padding:14px 20px}
+  #kt-top #case .cs-btn span{font-size:18px}
+}

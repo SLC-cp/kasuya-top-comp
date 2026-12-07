@@ -1,0 +1,29 @@
+/* ご来院される患者様へ（感染症対策・医療安全対策への案内） */
+#kt-top .sf{padding:0 0 90px}
+#kt-top .sf-in{max-width:960px}
+/* 枠の中：左に受付の写真、右に文章とボタン */
+#kt-top .sf-box{display:grid;grid-template-columns:400px 1fr;gap:44px;align-items:center;padding:28px 44px 28px 28px}
+#kt-top .sf-img{width:100%;aspect-ratio:10/7;object-fit:cover;display:block}
+#kt-top .sf-en{margin:0;font-size:17px;letter-spacing:.08em}
+#kt-top .sf-ttl{margin:4px 0 0;font-size:28px;color:#0F2F57;letter-spacing:.08em}
+#kt-top .sf-lead{margin:14px 0 0;font-size:15px;line-height:1.9}
+#kt-top .sf-btns{display:flex;gap:14px;margin-top:22px;flex-wrap:wrap}
+#kt-top .sf-btns .btnb{flex:1;min-width:200px}
+
+/* --- タブレット --- */
+@media (max-width:1279px){
+  #kt-top .sf{padding-bottom:72px}
+  #kt-top .sf-box{grid-template-columns:260px 1fr;gap:28px;padding:24px 28px 24px 24px}
+  #kt-top .sf-ttl{font-size:24px}
+}
+
+/* --- スマホ：写真の下に文章、ボタンは縦に並べる --- */
+@media (max-width:767px){
+  #kt-top .sf{padding-bottom:48px}
+  #kt-top .sf-box{display:block;padding:18px 18px 22px}
+  #kt-top .sf-en{margin-top:16px;font-size:15px;text-align:center}
+  #kt-top .sf-ttl{margin-top:2px;font-size:22px;letter-spacing:.06em;text-align:center}
+  #kt-top .sf-lead{margin-top:10px;font-size:14px;line-height:1.85}
+  #kt-top .sf-btns{flex-direction:column;flex-wrap:nowrap;gap:10px;margin-top:16px}
+  #kt-top .sf-btns .btnb{flex:none;min-width:0}
+}

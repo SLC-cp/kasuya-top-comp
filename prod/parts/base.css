@@ -1,0 +1,84 @@
+/* ==========================================================
+   かすや歯科医院 TOP（2026リニューアル・追加案）共通スタイル
+   ・すべて #kt-top の中だけに効かせる（Cocoon・子テーマのCSSとぶつけないため）
+   ・画面幅の区切り（大きい画面から順に上書き）
+       基本        ：PC（1280px以上）
+       1279px以下  ：タブレット（横向き・縦向き共通）
+       899px以下   ：タブレット縦向き
+       767px以下   ：スマホ
+   ========================================================== */
+
+/* --- テーマ側の見出し・段落の装飾を打ち消す --- */
+#kt-top{color:#333;font-family:"Zen Kaku Gothic New",YuGothic,"Hiragino Sans",Meiryo,sans-serif;line-height:1.85;font-size:16px;background:#fff;text-align:left}
+#kt-top *,#kt-top *::before,#kt-top *::after{box-sizing:border-box}
+#kt-top :is(h1,h2,h3,h4,h5,h6){background:none;border:0;padding:0;margin:0;color:inherit;font-size:inherit;line-height:inherit;font-weight:inherit;box-shadow:none;border-radius:0}
+#kt-top :is(h1,h2,h3,h4,h5,h6)::before,#kt-top :is(h1,h2,h3,h4,h5,h6)::after{content:none}
+#kt-top p{margin:0}
+#kt-top ul,#kt-top ol{margin:0;padding:0;list-style:none}
+#kt-top img{max-width:100%;height:auto;vertical-align:bottom}
+#kt-top table{margin:0}
+#kt-top a{color:#333;text-decoration:none}
+#kt-top button{font-family:inherit}
+
+/* --- 共通部品 --- */
+#kt-top .wrap{max-width:1160px;margin:0 auto;padding:0 40px}
+#kt-top .mi{font-family:"Shippori Mincho","Yu Mincho",serif;font-weight:500}
+#kt-top .en{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600}
+#kt-top .num{font-family:"Shippori Mincho","Yu Mincho",serif;font-weight:500;line-height:1;font-feature-settings:"lnum"}
+#kt-top .gold{color:#A67C2E}
+#kt-top .bl{color:#1574BD}
+#kt-top .mk{background:linear-gradient(transparent 62%,#FFE98A 62%)}
+#kt-top .ph{background:#DCE5EE;color:#4A5766;display:flex;align-items:center;justify-content:center;text-align:center;font-size:14px;padding:16px}
+#kt-top .frame{background:#fff;border:1px solid #9CC4E4;outline:1px solid #9CC4E4;outline-offset:-8px}
+#kt-top .hatch{background-image:repeating-linear-gradient(135deg,rgba(21,116,189,.16) 0 2px,transparent 2px 7px)}
+#kt-top .chamf{clip-path:polygon(36px 0,100% 0,100% 100%,0 100%,0 36px);background:#fff;border-bottom:6px solid #1574BD}
+#kt-top .tag{display:inline-block;background:#1574BD;color:#fff;font-weight:700;font-size:14px;padding:3px 20px;letter-spacing:.06em}
+#kt-top .dots{height:18px;background-image:radial-gradient(circle,#A9C6E2 1.3px,transparent 1.8px);background-size:9px 9px}
+#kt-top .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#B8480A;color:#fff;font-weight:700;border-radius:3px;padding:0 30px;height:64px;font-size:18px;letter-spacing:.04em}
+#kt-top .btn:hover{color:#fff;background:#9F3E08}
+#kt-top .btnb{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#1574BD;color:#fff;font-weight:700;border-radius:3px;padding:0 30px;height:54px;font-size:16px}
+#kt-top .btnb:hover{color:#fff;background:#0F5F9F}
+#kt-top .more{display:inline-flex;align-items:center;gap:8px;font-size:14px;border-bottom:1px solid #1574BD;color:#1574BD;font-weight:700;padding-bottom:1px}
+#kt-top .tbl{border-collapse:collapse;width:100%;font-size:13.5px}
+#kt-top .tbl th,#kt-top .tbl td{padding:8px 3px;text-align:center;border-bottom:1px solid #C9DDF0;font-weight:400;background:none}
+#kt-top .tbl th{font-size:13px;font-weight:500}
+#kt-top .hd{font-family:"Shippori Mincho","Yu Mincho",serif;font-weight:500;color:#1574BD;font-size:38px;letter-spacing:.08em;margin:0;line-height:1.4}
+#kt-top .hd .en{font-size:22px;color:#6B8FB0;margin-left:14px;letter-spacing:.06em}
+#kt-top .ck{display:flex;gap:10px;align-items:flex-start}
+#kt-top .ck svg{flex:none;margin-top:6px}
+
+/* 画面幅で出し分ける（どうしても文言・構造が違う所だけに使う） */
+#kt-top .u-sp{display:none!important}
+
+/* --- タブレット --- */
+@media (max-width:1279px){
+  #kt-top .wrap{padding:0 32px}
+  #kt-top .hd{font-size:32px}
+  #kt-top .hd .en{font-size:19px}
+}
+
+/* --- スマホ --- */
+@media (max-width:767px){
+  #kt-top{line-height:1.8;font-size:15px}
+  #kt-top .wrap{padding:0 16px}
+  #kt-top .ph{font-size:13px;padding:12px}
+  #kt-top .frame{outline-offset:-6px}
+  #kt-top .hatch{background-image:repeating-linear-gradient(135deg,rgba(21,116,189,.16) 0 2px,transparent 2px 6px)}
+  #kt-top .chamf{clip-path:polygon(26px 0,100% 0,100% 100%,0 100%,0 26px);border-bottom-width:5px}
+  #kt-top .tag{font-size:13px;padding:2px 16px;letter-spacing:.05em}
+  #kt-top .dots{height:14px;background-image:radial-gradient(circle,#A9C6E2 1.2px,transparent 1.7px);background-size:8px 8px}
+  #kt-top .btn{display:flex;gap:8px;height:auto;min-height:60px;font-size:16px;text-align:center;padding:0 16px;letter-spacing:normal}
+  #kt-top .btnb{gap:0;padding:0 24px;height:auto;min-height:48px;font-size:15px}
+  #kt-top .more{gap:0;min-height:33px;font-size:13.5px;padding-bottom:0}
+  #kt-top .tbl{font-size:12px}
+  #kt-top .tbl th,#kt-top .tbl td{padding:7px 1px}
+  #kt-top .tbl th{font-size:inherit;font-weight:400}
+  #kt-top .hd{font-size:27px;letter-spacing:.06em;line-height:1.45;text-align:center}
+  #kt-top .hd .en{display:block;font-size:17px;margin-left:0;margin-top:0}
+  #kt-top .ck{gap:8px}
+  #kt-top .ck svg{margin-top:5px}
+  #kt-top :is(h1,h2,h3,.mi){word-break:auto-phrase;text-wrap:balance}
+  #kt-top :is(p,li,summary){line-break:strict;text-wrap:pretty}
+  #kt-top .u-pc{display:none!important}
+  #kt-top .u-sp{display:revert!important}
+}
