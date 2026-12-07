@@ -24,7 +24,6 @@
 #kt-top #reason .rs-stat-l{font-size:13px;padding-bottom:5px}
 #kt-top #reason .rs-stat-n{font-size:36px}
 #kt-top #reason .rs-stat-r{font-size:14px;padding-bottom:5px}
-#kt-top #reason .rs-stat-note{font-size:11px;color:#777;margin-top:2px}
 /* 厚労省への届出（水色の帯） */
 #kt-top #reason .rs-chk{margin-top:12px;background:#EEF5FC;padding:8px 14px;font-size:13px;align-items:center}
 #kt-top #reason .rs-chk svg{margin-top:0}
@@ -68,7 +67,6 @@
   #kt-top #reason .rs-stat-l{font-size:12px;padding-bottom:4px}
   #kt-top #reason .rs-stat-n{font-size:32px}
   #kt-top #reason .rs-stat-r{font-size:13px;padding-bottom:4px}
-  #kt-top #reason .rs-stat-note{font-size:10.5px}
   #kt-top #reason .rs-chk{margin-top:10px;padding:8px 12px;font-size:12.5px}
   #kt-top #reason .rs-chk svg{width:16px;height:16px}
   #kt-top #reason .rs-msg{margin:32px 0 0;max-width:none;text-align:left;font-size:17px;letter-spacing:.03em}
