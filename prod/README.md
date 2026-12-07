@@ -48,4 +48,4 @@
 - 固定ページ「TOP」（post=2）に反映。ページタイプ「本文のみ（フルワイド）」。SEO項目は変更なし。
 - 画像：子テーマ `wp-content/themes/cocoon-child-master/img/top/` にFTPでアップロード（24点）。本文・CSSの `[tp]/img/top/` を `https://kasuyashika.com/wp-content/themes/cocoon-child-master/img/top/` に置き換えて貼り付け。
 - 旧TOPのバックアップ：非公開ページ post=7569、post=2 のリビジョン、リポジトリの `backup/2026-12-07_top-before/`。
-- テストページ post=7560（非公開）は残してある。メディアライブラリの `top2026_` 画像23点は未使用。
+- テストページ post=7560 はゴミ箱へ移動、メディアライブラリの `top2026_` 画像23点は削除済み（2026-12-07）。
