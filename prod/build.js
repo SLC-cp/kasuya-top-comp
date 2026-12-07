@@ -36,7 +36,7 @@ ${toLocal(body)}
 </body></html>
 `);
 // WordPress の「カスタムCSS」欄に貼る版（先頭でWebフォントを読み込む）
-fs.writeFileSync(path.join(D,'wp-custom.css'),'@import url("https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap");\n'+css);
+fs.writeFileSync(path.join(D,'wp-custom.css'),'@import url("https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap");\n'+css+'\n'+rd(path.join(P,'wp-only.css')));
 // 使っている画像を dist/img/top にまとめる（子テーマの img/top/ へアップロードする分）
 const used=[...new Set((body.match(/["'(]img\/([^"')?]+)/g)||[]).map(s=>s.slice(5)))];
 const ID=path.join(D,'img','top');fs.rmSync(path.join(D,'img'),{recursive:true,force:true});fs.mkdirSync(ID,{recursive:true});

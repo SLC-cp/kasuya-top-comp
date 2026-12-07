@@ -1267,3 +1267,10 @@
   #kt-top .ftr-fix{display:block;position:sticky;bottom:0;background:#fff;padding:8px 12px;box-shadow:0 -2px 14px rgba(15,47,87,.16)}
   #kt-top .ftr-fix .btn{min-height:52px;font-size:16px}
 }
+
+/* ===== WordPress用：テーマ側の部品を隠す（このページのカスタムCSSにだけ入る） ===== */
+/* 子テーマ独自のフッター（アクセス・固定ボタン）は「本文のみ」でも出るため隠す */
+body.content-only #footer.l_footer{display:none}
+/* 本文の外側の余白をなくし、画面幅いっぱいに表示する */
+body.content-only #content,body.content-only #content-in,body.content-only #main,body.content-only .article,body.content-only .entry-content{margin:0;padding:0;max-width:none;width:auto;border:0;background:none}
+body.content-only .article-header,body.content-only .article-footer{display:none}
