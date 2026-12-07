@@ -364,8 +364,8 @@ body.admin-bar #kt-hd :is(.gh,.th){top:32px}
   :is(#kt-hd,#kt-ft) .ftr-fix .btn{min-height:52px;font-size:16px}
 }
 
-/* ===== 下層ページだけ：ヘッダー全体を追従（h1帯はスクロールで隠れ、その下のヘッダーが上に残る。top は hf.js で設定） ===== */
-#kt-hd{position:sticky;top:-34px;z-index:1000}
+/* ===== 下層ページだけ：ヘッダーを画面上部に固定（旧ヘッダーと同じく本文に重ねる。下層の各テンプレートは旧ヘッダーの高さぶん上に余白をとっているため）。ログイン中の top は hf.js で管理バーの下に ===== */
+#kt-hd{position:fixed;top:0;left:0;right:0;z-index:1000}
 #kt-hd :is(.gh,.th){position:relative!important;top:auto!important}
 :is(#kt-hd,#kt-ft) .h1bar .h1{margin:0}
 #kt-ft{clear:both}

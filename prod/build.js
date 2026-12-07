@@ -52,8 +52,8 @@ fs.writeFileSync(path.join(D,'wp-custom.css'),'@import url("https://fonts.google
   let c=['base','header','access','footer'].map(n=>rd(path.join(P,n+'.css'))).join('\n');
   c=c.replace(/\.h1bar h1/g,'.h1bar .h1').replace(/#kt-top/g,':is(#kt-hd,#kt-ft)').replace(/body\.admin-bar :is\(#kt-hd,#kt-ft\)/g,'body.admin-bar #kt-hd');
   c+=`
-/* ===== 下層ページだけ：ヘッダー全体を追従（h1帯はスクロールで隠れ、その下のヘッダーが上に残る。top は hf.js で設定） ===== */
-#kt-hd{position:sticky;top:-34px;z-index:1000}
+/* ===== 下層ページだけ：ヘッダーを画面上部に固定（旧ヘッダーと同じく本文に重ねる。下層の各テンプレートは旧ヘッダーの高さぶん上に余白をとっているため）。ログイン中の top は hf.js で管理バーの下に ===== */
+#kt-hd{position:fixed;top:0;left:0;right:0;z-index:1000}
 #kt-hd :is(.gh,.th){position:relative!important;top:auto!important}
 :is(#kt-hd,#kt-ft) .h1bar .h1{margin:0}
 #kt-ft{clear:both}
@@ -64,14 +64,14 @@ fs.writeFileSync(path.join(D,'wp-custom.css'),'@import url("https://fonts.google
   const j=['header','footer'].map(n=>rd(path.join(P,n+'.js')).trim()).join('\n');
   fs.writeFileSync(path.join(D,'hf.js'),`(function(){
 ${j}
-/* 下層ページ：h1帯の高さぶん上にずらして止める（ログイン中は管理バーの下） */
+/* 下層ページ：ログイン中は管理バーの下に固定。h1帯にはそのページの見出し（h1）の文言を出す（本文の h1 はヘッダーの下に隠れる位置にあるため） */
 (function(){
   var hd=document.getElementById('kt-hd');if(!hd)return;
-  var hb=hd.querySelector('.h1bar');
+  var h1=document.querySelector('#main h1, .main h1'),p=hd.querySelector('.h1bar .h1');
+  if(h1&&p&&h1.textContent.trim())p.textContent=h1.textContent.trim();
   function upd(){
     var ab=document.getElementById('wpadminbar');
-    var abh=(ab&&getComputedStyle(ab).position==='fixed')?ab.offsetHeight:0;
-    hd.style.top=(abh-(hb?hb.offsetHeight:0))+'px';
+    hd.style.top=((ab&&getComputedStyle(ab).position==='fixed')?ab.offsetHeight:0)+'px';
   }
   upd();window.addEventListener('resize',upd);window.addEventListener('load',upd);
 })();

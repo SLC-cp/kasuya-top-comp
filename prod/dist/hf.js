@@ -41,14 +41,14 @@
     if(s)s.addEventListener('click',function(e){if(!mq.matches)e.preventDefault()});
   }
 })();
-/* 下層ページ：h1帯の高さぶん上にずらして止める（ログイン中は管理バーの下） */
+/* 下層ページ：ログイン中は管理バーの下に固定。h1帯にはそのページの見出し（h1）の文言を出す（本文の h1 はヘッダーの下に隠れる位置にあるため） */
 (function(){
   var hd=document.getElementById('kt-hd');if(!hd)return;
-  var hb=hd.querySelector('.h1bar');
+  var h1=document.querySelector('#main h1, .main h1'),p=hd.querySelector('.h1bar .h1');
+  if(h1&&p&&h1.textContent.trim())p.textContent=h1.textContent.trim();
   function upd(){
     var ab=document.getElementById('wpadminbar');
-    var abh=(ab&&getComputedStyle(ab).position==='fixed')?ab.offsetHeight:0;
-    hd.style.top=(abh-(hb?hb.offsetHeight:0))+'px';
+    hd.style.top=((ab&&getComputedStyle(ab).position==='fixed')?ab.offsetHeight:0)+'px';
   }
   upd();window.addEventListener('resize',upd);window.addEventListener('load',upd);
 })();
