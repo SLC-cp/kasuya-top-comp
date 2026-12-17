@@ -528,14 +528,19 @@ body.admin-bar #kt-top :is(.gh,.th){top:32px}
   #kt-top #reason .rs-msg{font-size:19px;margin-top:44px}
 }
 
-/* タブレット縦向き：3列だと細長くなるので、1枚ずつ横長（左に写真・右に文章）にする */
-@media (min-width:768px) and (max-width:899px){
+/* タブレット（縦・横）：3列だと細長くなるので、1枚ずつ横長（左に写真・右に文章）にする */
+@media (min-width:768px) and (max-width:1279px){
   #kt-top #reason .rs-cards{grid-template-columns:1fr;gap:20px}
   #kt-top #reason .rs-card{display:grid;grid-template-columns:250px minmax(0,1fr)}
   #kt-top #reason .rs-img{height:100%;min-height:230px}
   #kt-top #reason .rs-body{padding:18px 24px}
   #kt-top #reason .rs-h3{font-size:20px}
   #kt-top #reason .rs-txt{font-size:15px}
+}
+/* 横向き（900px以上）は写真を少し広く */
+@media (min-width:900px) and (max-width:1279px){
+  #kt-top #reason .rs-card{grid-template-columns:320px minmax(0,1fr)}
+  #kt-top #reason .rs-body{padding:20px 32px}
 }
 
 /* スマホ：カードを縦1列に */
