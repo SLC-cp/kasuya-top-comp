@@ -827,6 +827,13 @@ document.querySelectorAll('.ft-tab').forEach(function(b){
 #reason .chamf .num.gold{font-size:38px!important}
 #reason .chamf h3{font-size:18px!important}
 #reason .chamf p{font-size:14px!important}
+/* 縦向きタブレットでは3列だと細長くなるので、1枚ずつ横長（左に写真・右に文章）にする */
+#reason .wrap>div:nth-child(2){grid-template-columns:1fr!important;gap:20px!important}
+#reason .chamf{display:grid;grid-template-columns:250px minmax(0,1fr)}
+#reason .chamf img{height:100%!important;min-height:230px}
+#reason .chamf>div{padding:18px 24px 18px!important}
+#reason .chamf h3{font-size:20px!important}
+#reason .chamf p{font-size:15px!important}
 #reason .wrap>p.mi{font-size:19px!important;margin-top:44px!important}
 
 /* --- お悩み：縦書きの見出しを横書きにして上に置く --- */
